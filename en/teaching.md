@@ -33,6 +33,8 @@ Introduction to large-scale data processing systems and distributed computing.
 *Third-year engineering — Télécom SudParis*  
 How to build reliable, scalable, production-ready machine learning systems.  
 **Topics:** pipelines, data management, serving, monitoring, reliability
+**Course page:** <https://www-inf.telecom-sudparis.eu/COURS/CSC8613/Supports/>
+
 
 ---
 
@@ -48,6 +50,7 @@ Foundations of modern deep learning.
 *Third-year engineering — Télécom SudParis*  
 A deeper look at recent architectures and generative methods.  
 **Topics:** diffusion models, GANs, explainability, modern architectures
+**Course page:** <https://www-inf.telecom-sudparis.eu/COURS/CSC8608/Supports/>
 
 ---
 
@@ -57,6 +60,7 @@ A deeper look at recent architectures and generative methods.
 *Third-year engineering — Télécom SudParis*  
 How language models work and how to use them in modern applications.  
 **Topics:** embeddings, transformers, prompting, fine-tuning, evaluation
+**Course page:** <https://www-inf.telecom-sudparis.eu/COURS/CSC8614/Supports/>
 
 ---
 

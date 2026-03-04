@@ -33,6 +33,8 @@ Introduction aux systèmes de traitement de données massives et au calcul distr
 *3e année cycle ingénieur — Télécom SudParis*  
 Conception de systèmes de machine learning fiables, scalables et déployables en production.  
 **Thèmes :** pipelines, gestion des données, serving, monitoring, fiabilité
+**Page du cours :** <https://www-inf.telecom-sudparis.eu/COURS/CSC8613/Supports/>
+
 
 ---
 
@@ -48,6 +50,7 @@ Fondamentaux du deep learning moderne.
 *3e année cycle ingénieur — Télécom SudParis*  
 Concepts avancés et méthodes génératives récentes.  
 **Thèmes :** modèles de diffusion, GANs, explicabilité, architectures modernes
+**Page du cours :** <https://www-inf.telecom-sudparis.eu/COURS/CSC8608/Supports/>
 
 ---
 
@@ -57,6 +60,7 @@ Concepts avancés et méthodes génératives récentes.
 *3e année cycle ingénieur — Télécom SudParis*  
 Fonctionnement et utilisation des modèles de langue modernes.  
 **Thèmes :** embeddings, transformers, prompting, fine-tuning, évaluation
+**Page du cours :** <https://www-inf.telecom-sudparis.eu/COURS/CSC8614/Supports/>
 
 ---
 
