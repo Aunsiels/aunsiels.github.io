@@ -25,14 +25,18 @@ layout: default
     {% if page.hero_intro %}
       <p class="hero-intro">{{ page.hero_intro }}</p>
     {% endif %}
+	<div class="hero-buttons">
+	  <div class="hero-logos">
+	    <img src="{{ '/assets/img/logo-hi-paris.png' | relative_url }}" alt="Logo Hi! PARIS">
+	    <img src="{{ '/assets/img/france2030.png' | relative_url }}" alt="Logo France 2030">
+	  </div>
 
-    <div class="hero-buttons">
-      {% if is_fr %}
-        <a class="btn" href="{{ '/assets/pdf/cv-en.pdf' | relative_url }}">Télécharger mon CV (PDF)</a>
-      {% else %}
-        <a class="btn" href="{{ '/assets/pdf/cv-en.pdf' | relative_url }}">Download CV (PDF)</a>
-      {% endif %}
-    </div>
+	  {% if is_fr %}
+	    <a class="btn" href="{{ '/assets/pdf/cv-en.pdf' | relative_url }}">Télécharger mon CV (PDF)</a>
+	  {% else %}
+	    <a class="btn" href="{{ '/assets/pdf/cv-en.pdf' | relative_url }}">Download CV (PDF)</a>
+	  {% endif %}
+	</div>
   </div>
 
   <div class="hero-image">
