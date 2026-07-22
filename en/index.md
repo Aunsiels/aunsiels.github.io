@@ -94,12 +94,13 @@ hero_intro: "I work on AI systems that combine knowledge graphs, LLMs, and graph
   <h2>Latest news</h2>
 
   <ul class="news-list">
+    <li>🎓 Awarded a <a href="https://hi-paris.fr/">Hi! PARIS</a> Fellowship Grant for research on the project <strong>GRAIL</strong>: <em>Grounded Recommendation with Auditable Inference Links</em>.</li>
+    <li>🇪🇺 European project accepted (CETPartnership): <strong>Plenergy.AI</strong> — <em>A Federated, Explainable, and Semantic Aware Assistant for Planning and Operation of Distributed Digital Energy Services</em>.</li>
+    <li>📄 Paper accepted at RecSys 2026: <em>"JTH: A Dataset for Evaluating Cold-Start and Temporal Dynamics in Job Recommendation"</em> (<a href="https://github.com/Aunsiels/JTH">code & dataset</a>).</li>
     <li>🧠 New project on temporal reasoning in medical data (CIFRE with Aldebaran.care).</li>
     <li>📈 PhD project started on explainable joint reasoning over financial time series and news.</li>
     <li>📰 Recent article on adversarial learning published in <em>The Conversation</em>.</li>
   </ul>
-
-  <!-- You can edit the list above directly in en/index.md as your news evolve. -->
 </div>
 
 <div class="home-section">

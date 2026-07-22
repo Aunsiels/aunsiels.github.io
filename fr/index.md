@@ -99,12 +99,13 @@ hero_intro: "Je travaille sur des systèmes d’IA qui combinent graphes de conn
   <h2>Dernières nouvelles</h2>
 
   <ul class="news-list">
+    <li>🎓 Obtention d'une bourse de recherche (Fellowship Grant) de <a href="https://hi-paris.fr/">Hi! PARIS</a> pour le projet <strong>GRAIL</strong> : <em>Grounded Recommendation with Auditable Inference Links</em>.</li>
+    <li>🇪🇺 Acceptation du projet européen (CETPartnership) <strong>Plenergy.AI</strong> : <em>A Federated, Explainable, and Semantic Aware Assistant for Planning and Operation of Distributed Digital Energy Services</em>.</li>
+    <li>📄 Article accepté à RecSys 2026 : <em>« JTH: A Dataset for Evaluating Cold-Start and Temporal Dynamics in Job Recommendation »</em> (<a href="https://github.com/Aunsiels/JTH">code & données</a>).</li>
     <li>🧠 Nouveau projet sur le raisonnement temporel en données médicales (CIFRE avec Aldebaran.care).</li>
     <li>📈 Démarrage d’une thèse sur le raisonnement explicable conjoint sur séries financières et articles de presse.</li>
     <li>📰 Article de vulgarisation sur l’apprentissage antagoniste publié dans <em>The Conversation</em>.</li>
   </ul>
-
-  <!-- Vous pouvez modifier cette liste directement dans fr/index.md au fil de l’actualité. -->
 </div>
 
 <div class="home-section">
