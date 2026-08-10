@@ -44,5 +44,25 @@ I supervise **several Master’s and engineering students each year**
 across topics such as natural language processing, knowledge graphs,  
 graph learning, and applied machine learning projects.
 
+
+Former students:
+* Matthias Hasler
+* Henon Mengitsu Lamboro
+* Ibtissem KHEDIM
+* Yasser Chouadra
+* Akramnaoufel Thabet
+* Abdernour Chaoui
+* Alexey Romanov
+* Andrei Bornea
+* Tom Djaaleb
+* Millet Yann
+* Yifei Wang
+* Yahia Ferarsa
+* Yahia Harireche
+* Chamel Nadir Bouacha
+* Antoine Ramel
+* Jacques Hayotte
+* Youssef Dhouib
+
 If you are interested in an internship or project, do not hesitate to reach out.
 

@@ -48,5 +48,24 @@ J’encadre **chaque année plusieurs étudiants** de master et du cycle ingéni
 sur des sujets liés au traitement du langage naturel, aux graphes de connaissances,  
 à l’apprentissage sur graphes et aux projets de machine learning appliqué.
 
+Anciens étudiants :
+* Matthias Hasler
+* Henon Mengitsu Lamboro
+* Ibtissem KHEDIM
+* Yasser Chouadra
+* Akramnaoufel Thabet
+* Abdernour Chaoui
+* Alexey Romanov
+* Andrei Bornea
+* Tom Djaaleb
+* Millet Yann
+* Yifei Wang
+* Yahia Ferarsa
+* Yahia Harireche
+* Chamel Nadir Bouacha
+* Antoine Ramel
+* Jacques Hayotte
+* Youssef Dhouib
+
 N’hésitez pas à me contacter si vous recherchez un stage ou un projet.
 
