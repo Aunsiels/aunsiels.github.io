@@ -5,6 +5,10 @@ title: "Publications"
 
 Below is a list of my main publications, ordered from the most recent to the oldest.
 
+### 2026
+
+- **Romero, J.**, Millet, Y., & Behar, É. (2026, September). *JTH: A Dataset for Evaluating Cold-Start and Temporal Dynamics in Job Recommendation* In Proceedings of the Twentieth ACM Conference on Recommender Systems (RecSys). ACM. [[GitHub]](https://github.com/Aunsiels/JTH)
+
 ### 2024
 
 - Behar, E., **Romero, J.**, Bouzeghoub, A., & Wegrzyn-Wolska, K. (2024, December). *Timbre: Efficient Job Recommendation on Heterogeneous Graphs for Professional Recruiters.* In 2024 IEEE/WIC International Conference on Web Intelligence and Intelligent Agent Technology (WI-IAT) (pp. 8–15). IEEE. **Best paper award** [[arXiv]](https://arxiv.org/abs/2411.15146)
