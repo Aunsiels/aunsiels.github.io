@@ -40,8 +40,8 @@ ainsi que les <strong>sujets ou domaines de recherche</strong> qui vous intéres
 ## Anciens doctorants
 
 <div class="entry">
-  <h3>Eric Béhar</h3>
-  <p class="meta">2022 – 2025 · CIFRE · Co-encadrement · Partenaires : EFREI, EasyPartner · Soutenance : décembre 2025</p>
+  <h3>Dr Eric Béhar</h3>
+  <p class="meta">2022 – 2025 · CIFRE · Co-encadrement · Partenaires : EFREI, EasyPartner · Thèse soutenue en décembre 2025</p>
   <p><strong>Sujet :</strong> Systèmes de recommandation sur graphes pour recruteurs professionnels<br>
   Eric a travaillé sur les graphes hétérogènes appliqués à la recommandation d’emploi, notamment les scénarios
   de démarrage à froid et les modèles de classement augmentés par graphes (<em>TIMBRE</em>, prix du meilleur

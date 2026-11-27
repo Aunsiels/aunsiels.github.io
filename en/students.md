@@ -39,8 +39,8 @@ and the <strong>subjects or research areas</strong> you are most interested in.
 ## Past PhD students
 
 <div class="entry">
-  <h3>Eric Béhar</h3>
-  <p class="meta">2022 – 2025 · CIFRE · Co-supervised · Partners: EFREI, EasyPartner · Defense: December 2025</p>
+  <h3>Dr. Eric Béhar</h3>
+  <p class="meta">2022 – 2025 · CIFRE · Co-supervised · Partners: EFREI, EasyPartner · PhD defended December 2025</p>
   <p><strong>Topic:</strong> Graph recommender systems for professional recruiters<br>
   Eric's work focuses on heterogeneous graph representations for job recommendation, including cold-start
   challenges and graph-augmented ranking models (<em>TIMBRE</em>, best paper award at WI-IAT 2024).</p>

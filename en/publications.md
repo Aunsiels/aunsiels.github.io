@@ -9,7 +9,7 @@ title: "Publications"
 
 ### 2026
 
-- Hassani, M., **Romero, J.**, & Bouzeghoub, A. (2026, October). *TEMPS: Temporal Sentence Embeddings for Temporal Information Retrieval*. In Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP). ACL.
+- Hassani, M., **Romero, J.**, Bouzeghoub, A., & Jacquelinet, C. (2026, October). *TEMPS: Temporal Sentence Embeddings for Temporal Information Retrieval*. In Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP). ACL.
 
 - **Romero, J.**, Millet, Y., & Behar, É. (2026, September). *JTH: A Dataset for Evaluating Cold-Start and Temporal Dynamics in Job Recommendation*. In Proceedings of the Twentieth ACM Conference on Recommender Systems (RecSys). ACM. [[GitHub]](https://github.com/Aunsiels/JTH)
 
