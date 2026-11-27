@@ -505,3 +505,9 @@ th, td { border-bottom: 1px solid var(--border); padding: 8px 10px; text-align: 
   *, *::before, *::after { transition: none !important; animation: none !important; }
   .card:hover, .gallery img:hover { transform: none; }
 }
+
+/* Wide tables scroll horizontally on small screens */
+@media (max-width: 760px) {
+  .page table { display: block; overflow-x: auto; }
+}
+th { font-size: .85rem; color: var(--muted); font-weight: 600; }

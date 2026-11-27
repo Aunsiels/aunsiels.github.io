@@ -9,7 +9,7 @@ title: "Curriculum Vitae"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Julien Romero",
-  "jobTitle": "Maître de conférences en Intelligence Artificielle",
+  "jobTitle": "Maître de conférences en informatique",
   "affiliation": {
     "@type": "Organization",
     "name": "Télécom SudParis",
@@ -18,7 +18,6 @@ title: "Curriculum Vitae"
       "name": "Institut Polytechnique de Paris"
     }
   },
-  "email": "mailto:julien [DOT] romero [AT] telecom-sudparis [DOT] eu",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Paris",
@@ -41,142 +40,110 @@ title: "Curriculum Vitae"
 }
 </script>
 
-<p>
-  Vous pouvez télécharger une version PDF de mon CV ici :
+<p class="page-lead">
+Maître de conférences 1ère classe en informatique à Télécom SudParis, Institut Polytechnique de Paris.
 </p>
 
-<ul>
-  <li><a href="{{ '/assets/pdf/cv-fr.pdf' | relative_url }}">Télécharger le CV (PDF, français)</a></li>
-  <li><a href="{{ '/assets/pdf/cv-en.pdf' | relative_url }}">Download CV (PDF, English)</a></li>
-</ul>
+<div class="hero-buttons">
+  <a class="btn" href="{{ '/assets/pdf/cv-en.pdf' | relative_url }}">CV (PDF, en anglais)</a>
+  <a class="btn btn-ghost" href="{{ '/fr/publications/' | relative_url }}">Publications</a>
+</div>
 
----
+## Thèmes de recherche
 
-## Résumé
+Graphes de connaissances, grands modèles de langage et traitement automatique des langues, apprentissage sur graphes
+et systèmes de recommandation. Mes travaux combinent connaissances structurées et modèles de langage pour construire
+des systèmes d’IA à la fois performants et explicables, avec des applications au recrutement, à l’aide à la décision
+médicale et à la finance.
 
-Chercheur en machine learning / applied scientist avec plus de 9 ans d’expérience en  
-**LLMs & NLP**, **apprentissage sur graphes (GNNs)**, **information extraction**  
-et **systèmes de recommandation**.  
+## Parcours académique
 
-J’ai co-développé, avec des partenaires industriels, un assistant pour recruteurs et un système de recommandation d’emploi.  
-J’ai publié des travaux dépassant l’état de l’art dans des conférences telles que **EMNLP**, **RecSys**, **ISWC** et **CIKM**.  
-Je suis mainteneur open source de **Pyformlang**.  
+### Maître de conférences 1ère classe
+*09/2021 – aujourd’hui · Télécom SudParis, Institut Polytechnique de Paris*
 
-Je suis ouvert à des collaborations et opportunités, notamment dans la région parisienne,  
-où je peux transformer des méthodes de pointe en produits fiables.
+- Recherche sur les systèmes de recommandation sur graphes, le fine-tuning de LLMs et l’extraction d’information.
+- Responsable du programme en apprentissage MAIA (Modèles et Applications de l'IA), Télécom SudParis.
+- Co-responsable du master recherche DataAI, IP Paris.
 
----
+### Chercheur postdoctoral
+*10/2020 – 08/2021 · Max Planck Institute for Informatics, Sarrebruck, Allemagne*
 
-## Expérience
+Groupe D5 : Databases and Information Systems, avec Gerhard Weikum et Simon Razniewski.
 
-### Télécom SudParis — Maître de conférences 1ère classe (ML / IA appliquée)  
-*07/2021 – Présent · Paris, France*
+### Doctorant
+*09/2017 – 09/2020 · Télécom Paris, équipe DIG*
 
-- Co-développement avec un partenaire RH d’un assistant pour recruteurs et d’un système de recommandation d’emploi ; intégration dans le CRM client ; amélioration mesurable par rapport aux baselines et réduction du temps de présélection.
-- Conception d’un “resume augmenter” inférant et vérifiant des compétences techniques à partir de signaux d’activité publics ; meilleure découverte de compétences latentes et meilleure précision des matches.
-- Fine-tuning et évaluation de modèles de langue (Hugging Face Transformers) pour le question-answering temporel et le nettoyage de connaissances ; optimisation des prompts et de l’entraînement pour la latence et le coût.
-- Encadrement de 4 doctorants (dont 3 en cours), notamment sur des projets financés par Hi! PARIS (GRAIL) et l’IMT ; gestion de deux partenariats industriels de bout en bout (cadrage → livraison) ; collaboration étroite avec les équipes d’ingénierie et produit.
-- Responsable de programmes en IA à Télécom SudParis et à l’Institut Polytechnique de Paris.
-
----
-
-### Max Planck Institute for Informatics — Chercheur postdoctoral  
-*10/2020 – 08/2021 · Saarbrücken, Allemagne*
-
-- Passage à l’échelle de l’extraction d’information sur de grands crawls web ; mise en place de QA sur les triplets extraits.
-- Fine-tuning de LLMs pour la découverte et la validation de connaissances ; usage de signaux multimodaux pour la vérification.
-
----
-
-### Télécom Paris — Doctorant (Ph.D. en Informatique)  
-*09/2017 – 09/2020 · France*
-
-- Publications dans des conférences majeures, avec un focus sur l’extraction d’information, le NLP et les méthodes sur graphes.
-- Création de **Pyformlang**, une bibliothèque Python de qualité production pour la manipulation de langages formels, devenue la plus utilisée dans sa catégorie.
-
----
-
-### Haufe-Umantis — Junior Data Scientist  
-*01/2017 – 07/2017 · Saint-Gall, Suisse*
-
-- Prototypage de fonctionnalités de people analytics et de systèmes de recommandation dans une suite RH.
-- Présentation de solutions à des clients grands comptes (dont Daimler).
-
----
-
-## Projets sélectionnés
-
-- **Recommandation d’emploi explicable (GNN)**  
-  Construction d’un graphe hétérogène à partir de CV, offres d’emploi et signaux comportementaux ; apprentissage d’un modèle de ranking basé sur des GNNs avec explications par chemins ; performances supérieures aux baselines fortes ; déploiement en POC avec un partenaire RH.
-
-- **Génération et nettoyage de connaissances avec des LLMs**  
-  Utilisation de modèles de langue pour générer et nettoyer de la connaissance, avec une meilleure précision que la curation manuelle et une réduction de la charge opérationnelle.
-
-- **Séries temporelles financières et signaux exogènes**  
-  Intégration de news et de signaux de sentiment dans des modèles de prévision ; amélioration de l’explicabilité et de la robustesse sur des jeux de données de grande taille.
-
----
-
-## Service à la communauté & médiation
-
-- **Relecteur :** ACL Rolling Review (ARR), NeurIPS, AAAI, WWW, SIGIR, RecSys, CIKM, ICDM, ISWC, ESWC, BDA, IEEE TKDE.
-- **Participant invité :** séminaire Dagstuhl 26411 *Large Language Models Meet Knowledge Graphs* (2026).
-- **Formation :** fondamentaux de l’IA pour les journalistes de Radio France (2026).
-- **Médiation :** deux articles dans *The Conversation France* ; groupe de lecture Hi! PARIS sur l’IA générative (2024) ; podcast (2022).
-
----
-
-## Open source
-
-- **Pyformlang** — Mainteneur principal  
-  Environ 55 étoiles GitHub ; ~110k téléchargements par mois (PyPI / pypistats).  
-  Largement utilisé pour la manipulation de langages formels en Python ; adopté dans des cours et des travaux de recherche.
-
----
-
-## Compétences
-
-**ML & Recherche**  
-LLMs, NLP, Information Extraction, Graph Neural Networks (GNNs), systèmes de recommandation  
-
-**Frameworks & bibliothèques**  
-Python, PyTorch, Hugging Face Transformers, LangChain, vector stores  
-
-**Data & MLOps**  
-Airflow, Docker, Spark, Kafka, CI/CD, tests, monitoring, SQL / NoSQL  
-
-**Visualisation**  
-matplotlib, Plotly  
-
-**Collaboration**  
-Gestion de partenaires, mentorat, encadrement de doctorants et d’étudiants de master
-
----
+### Data scientist junior
+*01/2017 – 07/2017 · Haufe-Umantis, Saint-Gall, Suisse*
 
 ## Formation
 
-- **Ph.D. en Informatique** — Télécom Paris  
-  *2017 – 2020*
+- **Doctorat en informatique**, Télécom Paris (2017 – 2020).
+  *Harvesting commonsense and hidden knowledge from web services.* Direction : Fabian Suchanek et Nicoleta Preda.
+- **M.Sc. en informatique**, ETH Zürich (2015 – 2017).
+- **Diplôme d’ingénieur**, Télécom Paris (2013 – 2015).
 
-- **M.Sc. en Informatique** — ETH Zürich  
-  *2015 – 2017*
+## Prix & distinctions
 
-- **Diplôme d’ingénieur (Informatique)** — Télécom Paris  
-  *2013 – 2015*
+- **Prix du meilleur article**, IEEE/WIC WI-IAT 2024 (TIMBRE, avec le doctorant Eric Béhar).
+- **Fellowship Hi! PARIS**, 2026 (projet GRAIL).
+- Participant invité, **séminaire Dagstuhl 26411** *Large Language Models Meet Knowledge Graphs*, 2026.
 
----
+## Encadrement
+
+### Co-encadrement de thèses
+
+| Doctorant·e | Période | Taux | Sujet | Financement |
+|---|---|---|---|---|
+| Zeinab Ghamlouch | 2026 – | | Recommandation ancrée avec chemins d’inférence auditables (GRAIL) | Fellowship Hi! PARIS |
+| Tom Djaaleb | 2024 – | 75 % | Raisonnement explicable conjoint sur séries financières et textes | IMT Futur, Ruptures & Impacts |
+| Mourad Hassani | 2024 – | 45 % | Raisonnement temporel sur données médicales | CIFRE, Aldebaran.care |
+| Eric Béhar | 2022 – 2025 (soutenue) | 50 % | Recommandation sur graphes pour recruteurs | CIFRE, EasyPartner |
+
+À venir : un doctorant sur le projet européen Plenergy.AI (CETPartnership), encadrement à 75 %.
+
+### Autres encadrements et comités
+
+- Encadrement et co-encadrement de **17 stages** (master et cycle ingénieur), 2022 – 2026.
+- Comités de suivi individuel (CSI) : Wided Meflah (2025), Jules Risse (2025).
+- Jury de thèse : Shwetha Salimath (2026).
+- Formation « Encadrement des doctorants » (2026).
+
+## Financements & projets
+
+- **Porteur :** Fellowship Hi! PARIS 2026 (GRAIL) ; IMT Futur, Ruptures & Impacts 2024.
+- **Co-porteur :** CIFRE Aldebaran.care (2024) ; CIFRE EasyPartner (2022) ; collaboration Hi! PARIS avec Inria (2023).
+- **Participant :** projet européen CETPartnership Plenergy.AI (2026).
+
+## Enseignement & responsabilités
+
+- Responsable du programme en apprentissage **MAIA** (Télécom SudParis) et co-responsable du master recherche **DataAI** (IP Paris).
+- Cours : Deep Learning, Advanced Concepts in Deep Learning, Language Models, Natural Language Processing,
+  Machine Learning Systems, Big Data, Java & Algorithmique, Toolbox for Data Scientists, OS et Bash
+  (détails sur la page [Enseignement]({{ '/fr/enseignement/' | relative_url }})).
+- Membre élu du *Conseil d'école* et du *Conseil de discipline*, Télécom SudParis (2023 – 2024).
+- Membre de deux comités de sélection, Télécom SudParis.
+
+## Service à la communauté & médiation
+
+- **Relecteur (conférences) :** ACL Rolling Review (ARR), NeurIPS, AAAI, WWW, SIGIR, RecSys, CIKM, ICDM, ISWC, ESWC, BDA.
+- **Relecteur (revues) :** IEEE Transactions on Knowledge and Data Engineering (TKDE).
+- **Séminaires :** participant invité, séminaire Dagstuhl 26411 (octobre 2026).
+- **Médiation :** formation à l’IA des journalistes de Radio France (2026) ; deux articles dans *The Conversation France*
+  (2024, 2025) ; groupe de lecture Hi! PARIS sur l’IA générative (2024) ; Cité des sciences et de l'industrie (2024) ;
+  podcast (2022). Voir [Médias & Interventions]({{ '/fr/medias/' | relative_url }}).
+
+## Logiciel
+
+- **Pyformlang** (développeur principal) : bibliothèque Python de manipulation de langages formels, utilisée en
+  enseignement et en recherche. <https://github.com/Aunsiels/pyformlang>
+
+## Publications
+
+1 article de revue internationale, 8 articles de conférences internationales (EMNLP ×2, RecSys, WI-IAT, ISWC,
+SIGCSE, ESWC, CIKM), 4 articles de démonstration, d’atelier et de symposium, et une thèse de doctorat.
+Liste complète sur la page [Publications]({{ '/fr/publications/' | relative_url }}).
 
 ## Langues
 
-- **Français** — langue maternelle  
-- **Anglais** — courant  
-
----
-
-## Contact
-
-- 📍 Paris, France  
-- ✉️ <a href="mailto:julien [DOT] romero [AT] telecom-sudparis [DOT] eu">julien [DOT] romero [AT] telecom-sudparis [DOT] eu</a>  
-- LinkedIn : <https://linkedin.com/in/romerojulien>  
-- GitHub : <https://github.com/Aunsiels>
-
+Français (langue maternelle), anglais (courant).

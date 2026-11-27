@@ -24,6 +24,7 @@ Without Docker (Ruby installed): `gem install --user-install jekyll` then `jekyl
 - `en/*.md`, `fr/*.md`: pages. Each page has a `ref:` key linking it to its translation.
 - `_layouts/`, `_includes/`, `assets/css/style.css`: design.
 - `_posts/en`, `_posts/fr`: blog posts (`lang` and same file name to link translations).
-- `assets/pdf/cv-en.pdf`: compiled from `documents/cv.tex`, without the "Failed Proposals" line and the
-  "Teaching Volume" subsection.
+- `documents/cv.tex`: academic CV. In `documents/`, `make` builds the public version and copies it to
+  `assets/pdf/cv-en.pdf` (blocks wrapped in `\ifpublic\else ... \fi` are hidden); `make full` builds the
+  complete `cv.pdf`. The `documents/` folder is not published on the website (excluded in `_config.yml`).
 - `assets/talks/`: published slides.

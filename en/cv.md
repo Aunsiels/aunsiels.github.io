@@ -9,7 +9,7 @@ title: "Curriculum Vitae"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Julien Romero",
-  "jobTitle": "Associate Professor in Artificial Intelligence",
+  "jobTitle": "Associate Professor in Computer Science",
   "affiliation": {
     "@type": "Organization",
     "name": "Télécom SudParis",
@@ -18,7 +18,6 @@ title: "Curriculum Vitae"
       "name": "Institut Polytechnique de Paris"
     }
   },
-  "email": "mailto:julien [DOT] romero [AT] telecom-sudparis [DOT] eu",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Paris",
@@ -41,138 +40,110 @@ title: "Curriculum Vitae"
 }
 </script>
 
-<p>
-  You can download a PDF version of my CV here:
+<p class="page-lead">
+Associate Professor (<em>Maître de conférences 1ère classe</em>) in Computer Science at Télécom SudParis,
+Institut Polytechnique de Paris.
 </p>
 
-<ul>
-  <li><a href="{{ '/assets/pdf/cv-en.pdf' | relative_url }}">Download CV (PDF, English)</a></li>
-</ul>
+<div class="hero-buttons">
+  <a class="btn" href="{{ '/assets/pdf/cv-en.pdf' | relative_url }}">Download CV (PDF)</a>
+  <a class="btn btn-ghost" href="{{ '/en/publications/' | relative_url }}">Publications</a>
+</div>
 
----
+## Research interests
 
-## Summary
+Knowledge graphs, large language models and natural language processing, graph learning, and recommender systems.
+My work combines structured knowledge and language models to build AI systems that are both effective and
+explainable, with applications to recruitment, medical decision support, and finance.
 
-Applied scientist / ML researcher with 9+ years of experience in **LLMs & NLP**, **graph learning (GNNs)**, **information extraction**, and **recommender systems**.  
-Delivered an HR recruiter assistant and a job recommender with industry partners.  
-Published research in venues such as **EMNLP**, **RecSys**, **ISWC**, and **CIKM**.  
-Open-source maintainer of **Pyformlang**.  
+## Academic positions
 
-Currently open to **Paris-based industry collaborations and roles** where I can turn state-of-the-art methods into reliable products.
+### Associate Professor (*Maître de conférences 1ère classe*)
+*09/2021 – present · Télécom SudParis, Institut Polytechnique de Paris*
 
----
+- Research on graph recommender systems, LLM fine-tuning, and information extraction.
+- Director of the MAIA (Modèles et Applications de l'IA) apprenticeship program, Télécom SudParis.
+- Co-director of the DataAI research master, IP Paris.
 
-## Experience
+### Postdoctoral Researcher
+*10/2020 – 08/2021 · Max Planck Institute for Informatics, Saarbrücken, Germany*
 
-### Télécom SudParis — Associate Professor (*Maître de conférences 1ère classe*), Applied ML/AI  
-*07/2021 – Present · Paris, France*
+D5: Databases and Information Systems, with Gerhard Weikum and Simon Razniewski.
 
-- Co-delivered with an HR partner a recruiter assistant and a job recommender; integrated into client CRM; demonstrated measurable lifts over baselines and reduced time-to-shortlist.
-- Built a resume augmenter that infers and verifies technical skills from public activity signals; improved discovery of latent skills and downstream match precision.
-- Fine-tuned and evaluated language models (Hugging Face Transformers) for temporal QA and knowledge cleaning; optimized prompts/training for latency and cost.
-- Supervised 4 PhD students (3 ongoing), including projects funded by Hi! PARIS (GRAIL) and IMT; managed two industry partnerships end-to-end (scoping → delivery); collaborated closely with engineering and product stakeholders.
-- Head of AI programs at Télécom SudParis and Institut Polytechnique de Paris.
+### Ph.D. Candidate
+*09/2017 – 09/2020 · Télécom Paris, DIG team*
 
----
-
-### Max Planck Institute for Informatics — Postdoctoral Researcher  
-*10/2020 – 08/2021 · Saarbrücken, Germany*
-
-- Scaled information extraction over large web crawls; built QA over extracted triples.
-- Fine-tuned LLMs for knowledge discovery and validation; used multimodal signals for verification.
-
----
-
-### Télécom Paris — Doctoral Candidate (Ph.D. in Computer Science)  
-*09/2017 – 09/2020 · France*
-
-- Published in top venues focusing on information extraction, NLP, and graph-based methods.
-- Created **Pyformlang**, a production-quality Python library for formal language manipulation that became the most used in its category.
-
----
-
-### Haufe-Umantis — Junior Data Scientist  
-*01/2017 – 07/2017 · St. Gallen, Switzerland*
-
-- Prototyped people-analytics features and recommenders within the HR suite.
-- Presented solutions to enterprise clients (including Daimler).
-
----
-
-## Selected Projects
-
-- **Explainable Job Recommendation (GNN)**  
-  Built a heterogeneous graph from résumés, job posts, and behavioral signals; trained a GNN-based ranker with path-based explanations; outperformed strong baselines; deployed as a POC with an HR partner.
-
-- **Knowledge Generation & Cleaning with LLMs**  
-  Used LLMs to generate and clean knowledge, improving precision vs. manual curation and reducing operational overhead.
-
-- **Financial Time-Series with Exogenous Signals**  
-  Integrated news and sentiment features into forecasting models; improved explainability and robustness on large datasets.
-
----
-
-## Academic Service & Outreach
-
-- **Reviewer:** ACL Rolling Review (ARR), NeurIPS, AAAI, WWW, SIGIR, RecSys, CIKM, ICDM, ISWC, ESWC, BDA, IEEE TKDE.
-- **Invited participant:** Dagstuhl Seminar 26411 *Large Language Models Meet Knowledge Graphs* (2026).
-- **Training:** fundamentals of AI for Radio France journalists (2026).
-- **Outreach:** two articles in *The Conversation France*; Hi! PARIS reading group on generative AI (2024); podcast (2022).
-
----
-
-## Open Source
-
-- **Pyformlang** — Lead maintainer  
-  ~55 GitHub stars; ~110k downloads/month (PyPI / pypistats).  
-  Widely used for formal language manipulation in Python; adopted in coursework and research.
-
----
-
-## Skills
-
-**ML & Research**  
-LLMs, NLP, Information Extraction, Graph Neural Networks (GNNs), Recommender Systems  
-
-**Frameworks & Libraries**  
-Python, PyTorch, Hugging Face Transformers, LangChain, vector stores  
-
-**Data & MLOps**  
-Airflow, Docker, Spark, Kafka, CI/CD, testing, monitoring, SQL / NoSQL  
-
-**Visualization**  
-matplotlib, Plotly  
-
-**Collaboration**  
-Partner management, mentoring, supervising PhD and Master’s students
-
----
+### Junior Data Scientist
+*01/2017 – 07/2017 · Haufe-Umantis, St. Gallen, Switzerland*
 
 ## Education
 
-- **Ph.D. in Computer Science** — Télécom Paris  
-  *2017 – 2020*
+- **Ph.D. in Computer Science**, Télécom Paris (2017 – 2020).
+  *Harvesting commonsense and hidden knowledge from web services.* Advisors: Fabian Suchanek and Nicoleta Preda.
+- **M.Sc. in Computer Science**, ETH Zürich (2015 – 2017).
+- **M.Eng. in Computer Science**, Télécom Paris (2013 – 2015).
 
-- **M.Sc. in Computer Science** — ETH Zürich  
-  *2015 – 2017*
+## Awards & distinctions
 
-- **M.Eng. in Computer Science** — Télécom Paris  
-  *2013 – 2015*
+- **Best Paper Award**, IEEE/WIC WI-IAT 2024 (TIMBRE, with PhD student Eric Béhar).
+- **Hi! PARIS Fellowship**, 2026 (project GRAIL).
+- Invited participant, **Dagstuhl Seminar 26411** *Large Language Models Meet Knowledge Graphs*, 2026.
 
----
+## Supervision
+
+### PhD co-supervision
+
+| Student | Period | Supervision | Topic | Funding |
+|---|---|---|---|---|
+| Zeinab Ghamlouch | 2026 – | | Grounded recommendation with auditable inference links (GRAIL) | Hi! PARIS Fellowship |
+| Tom Djaaleb | 2024 – | 75% | Explainable joint reasoning on financial time series and text | IMT Futur, Ruptures & Impacts |
+| Mourad Hassani | 2024 – | 45% | Temporal reasoning on medical data | CIFRE, Aldebaran.care |
+| Eric Béhar | 2022 – 2025 (defended) | 50% | Graph recommender systems for professional recruiters | CIFRE, EasyPartner |
+
+Incoming: one PhD student on the European project Plenergy.AI (CETPartnership), 75% supervision.
+
+### Other supervision and committees
+
+- Supervision and co-supervision of **17 internships** (Master and engineering students), 2022 – 2026.
+- PhD follow-up committees (CSI): Wided Meflah (2025), Jules Risse (2025).
+- PhD jury: Shwetha Salimath (2026).
+- Training *Formation Encadrement des doctorants* (2026).
+
+## Grants & funded projects
+
+- **Principal Investigator:** Hi! PARIS Fellowship 2026 (GRAIL); IMT Futur, Ruptures & Impacts 2024.
+- **Co-PI:** CIFRE Aldebaran.care (2024); CIFRE EasyPartner (2022); Hi! PARIS collaboration with Inria (2023).
+- **Participant:** CETPartnership European project Plenergy.AI (2026).
+
+## Teaching & institutional responsibilities
+
+- Director of the **MAIA** apprenticeship program (Télécom SudParis) and co-director of the **DataAI** research master (IP Paris).
+- Courses: Deep Learning, Advanced Concepts in Deep Learning, Language Models, Natural Language Processing,
+  Machine Learning Systems, Big Data, Java & Algorithms, Toolbox for Data Scientists, OS and Bash
+  (details on the [Teaching]({{ '/en/teaching/' | relative_url }}) page).
+- Elected member of the *Conseil d'école* and *Conseil de discipline*, Télécom SudParis (2023 – 2024).
+- Member of two hiring committees (*Comités de sélection*), Télécom SudParis.
+
+## Scientific service & outreach
+
+- **Reviewer (conferences):** ACL Rolling Review (ARR), NeurIPS, AAAI, WWW, SIGIR, RecSys, CIKM, ICDM, ISWC, ESWC, BDA.
+- **Reviewer (journals):** IEEE Transactions on Knowledge and Data Engineering (TKDE).
+- **Seminars:** invited participant, Dagstuhl Seminar 26411 (October 2026).
+- **Outreach:** AI training for Radio France journalists (2026); two articles in *The Conversation France* (2024, 2025);
+  Hi! PARIS reading group on generative AI (2024); Cité des sciences et de l'industrie (2024); podcast (2022).
+  See [Media & Talks]({{ '/en/media/' | relative_url }}).
+
+## Software
+
+- **Pyformlang** (lead developer): Python library for formal language manipulation, used in teaching and research.
+  <https://github.com/Aunsiels/pyformlang>
+
+## Publications
+
+1 international journal article, 8 international conference papers (EMNLP ×2, RecSys, WI-IAT, ISWC, SIGCSE, ESWC, CIKM),
+4 demonstration, workshop and symposium papers, and a PhD thesis. Full list on the
+[Publications]({{ '/en/publications/' | relative_url }}) page.
 
 ## Languages
 
-- **French** — native  
-- **English** — fluent  
-
----
-
-## Contact
-
-- 📍 Paris, France  
-- ✉️ <a href="mailto:julien [DOT] romero [AT] telecom-sudparis.eu">julien [DOT] romero [AT] telecom-sudparis.eu</a>  
-- LinkedIn: <https://linkedin.com/in/romerojulien>
-- GitHub: <https://github.com/Aunsiels>
-- Hugging Face: <https://huggingface.co/Aunsiels>
-
+French (native), English (fluent).

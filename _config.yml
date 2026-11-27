@@ -13,4 +13,5 @@ theme: null
 # Build settings
 exclude:
   - README.md
+  - documents
 

@@ -2,3 +2,9 @@ _site/
 .jekyll-cache/
 .sass-cache/
 .jekyll-metadata
+documents/*.aux
+documents/*.log
+documents/*.out
+documents/*.fls
+documents/*.fdb_latexmk
+documents/*.pdf
