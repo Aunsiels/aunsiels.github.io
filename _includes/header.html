@@ -1,50 +1,63 @@
+{%- comment -%}
+  Language is detected from the URL (/en/... or /fr/...) or from `lang` (posts).
+  Each page declares a `ref` in its front matter (home, research, students, ...):
+  it is used to highlight the current menu entry and to link to the same page
+  in the other language.
+{%- endcomment -%}
+{%- assign is_fr = false -%}
+{%- if page.lang == "fr" or page.url == '/fr/' or page.url contains '/fr/' -%}
+  {%- assign is_fr = true -%}
+{%- endif -%}
+
+{%- if is_fr -%}
+  {%- assign other_lang = "en" -%}
+  {%- assign other_url = '/en/' -%}
+{%- else -%}
+  {%- assign other_lang = "fr" -%}
+  {%- assign other_url = '/fr/' -%}
+{%- endif -%}
+
+{%- if page.ref -%}
+  {%- assign counterparts = site.pages | where: "ref", page.ref -%}
+  {%- for p in counterparts -%}
+    {%- assign prefix = '/' | append: other_lang | append: '/' -%}
+    {%- if p.url contains prefix -%}{%- assign other_url = p.url -%}{%- endif -%}
+  {%- endfor -%}
+{%- elsif page.layout == "post" -%}
+  {%- assign other_post = site.posts | where: "lang", other_lang | where: "slug", page.slug | first -%}
+  {%- if other_post -%}{%- assign other_url = other_post.url -%}{%- endif -%}
+{%- endif -%}
+
+{%- if is_fr -%}{%- assign lang_prefix = '/fr/' -%}{%- else -%}{%- assign lang_prefix = '/en/' -%}{%- endif -%}
+{%- assign current = page.ref -%}
+{%- if page.layout == "post" -%}{%- assign current = "blog" -%}{%- endif -%}
+
+{%- if is_fr -%}
+  {%- assign nav = "home|Accueil;research|Recherche;publications|Publications;students|Étudiants;teaching|Enseignement;media|Médias;blog|Blog;extras|Extras;cv|CV" | split: ";" -%}
+{%- else -%}
+  {%- assign nav = "home|Home;research|Research;publications|Publications;students|Students;teaching|Teaching;media|Media & Talks;blog|Blog;extras|Extras;cv|CV" | split: ";" -%}
+{%- endif -%}
+
 <header class="header">
-  {% comment %}
-    Detect if we are on a French page by looking at the URL.
-    Example URLs:
-      /en/...
-      /fr/...
-  {% endcomment %}
-  {% assign is_fr = false %}
-  {% if page.url == '/fr/' or page.url contains '/fr/' %}
-    {% assign is_fr = true %}
-  {% endif %}
+  <div class="header-inner">
+    <a class="site-title" href="{% if is_fr %}{{ '/fr/' | relative_url }}{% else %}{{ '/en/' | relative_url }}{% endif %}">
+      <span class="site-mark" aria-hidden="true">JR</span>
+      <span>Julien Romero</span>
+    </a>
 
-  <div class="nav-left">
-    {% if is_fr %}
-      <a class="site-title" href="{{ '/fr/' | relative_url }}">Julien Romero</a>
-    {% else %}
-      <a class="site-title" href="{{ '/en/' | relative_url }}">Julien Romero</a>
-    {% endif %}
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="{% if is_fr %}Afficher le menu{% else %}Toggle menu{% endif %}">
+    <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true"><span></span></label>
+
+    <nav class="nav-right" aria-label="{% if is_fr %}Navigation principale{% else %}Main navigation{% endif %}">
+      {%- for item in nav -%}
+        {%- assign parts = item | split: "|" -%}
+        {%- assign target = site.pages | where: "ref", parts[0] -%}
+        {%- assign href = nil -%}
+        {%- for p in target -%}{%- if p.url contains lang_prefix -%}{%- assign href = p.url -%}{%- endif -%}{%- endfor -%}
+        <a href="{{ href | relative_url }}"{% if current == parts[0] %} class="active" aria-current="page"{% endif %}>{{ parts[1] }}</a>
+      {%- endfor -%}
+      <a class="lang-switch" href="{{ other_url | relative_url }}" hreflang="{{ other_lang }}" lang="{{ other_lang }}"
+         title="{% if is_fr %}Read in English{% else %}Lire en français{% endif %}">{{ other_lang | upcase }}</a>
+    </nav>
   </div>
-
-  <nav class="nav-right">
-    {% if is_fr %}
-      <a href="{{ '/fr/' | relative_url }}">Accueil</a>
-      <a href="{{ '/fr/recherche' | relative_url }}">Recherche</a>
-      <a href="{{ '/fr/etudiants' | relative_url }}">Étudiants</a>
-      <a href="{{ '/fr/enseignement' | relative_url }}">Enseignement</a>
-      <a href="{{ '/fr/publications' | relative_url }}">Publications</a>
-      <a href="{{ '/fr/medias' | relative_url }}">Médias & Interventions</a>
-      <a href="{{ '/fr/blog' | relative_url }}">Blog</a>
-      <a href="{{ '/fr/extras' | relative_url }}">Extras</a>
-      <a href="{{ '/fr/cv' | relative_url }}">CV</a>
-    {% else %}
-      <a href="{{ '/en/' | relative_url }}">Home</a>
-      <a href="{{ '/en/research' | relative_url }}">Research</a>
-      <a href="{{ '/en/students' | relative_url }}">Students</a>
-      <a href="{{ '/en/teaching' | relative_url }}">Teaching</a>
-      <a href="{{ '/en/publications' | relative_url }}">Publications</a>
-      <a href="{{ '/en/media' | relative_url }}">Media & Talks</a>
-      <a href="{{ '/en/blog' | relative_url }}">Blog</a>
-      <a href="{{ '/en/extras' | relative_url }}">Extras</a>
-      <a href="{{ '/en/cv' | relative_url }}">CV</a>
-    {% endif %}
-
-    <span class="lang-switch">
-      <a href="{{ '/en/' | relative_url }}">EN</a> ·
-      <a href="{{ '/fr/' | relative_url }}">FR</a>
-    </span>
-  </nav>
 </header>
-

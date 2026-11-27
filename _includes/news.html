@@ -1,0 +1,23 @@
+{%- comment -%}
+  Renders _data/news.yml. Usage: {% include news.html lang="en" limit=8 %}
+{%- endcomment -%}
+{%- assign limit = include.limit | default: 100 -%}
+{%- assign base_href = 'href="' | append: site.baseurl | append: '/' -%}
+<ul class="news-list">
+  {%- for item in site.data.news limit: limit -%}
+    {%- if include.lang == "fr" -%}
+      {%- assign text = item.fr -%}
+      {%- assign date = item.date_fr | default: item.date -%}
+    {%- else -%}
+      {%- assign text = item.en -%}
+      {%- assign date = item.date -%}
+    {%- endif -%}
+    <li>
+      <span class="news-icon" aria-hidden="true">{{ item.icon }}</span>
+      <div class="news-body">
+        {%- if date -%}<span class="news-date">{{ date }}</span>{%- endif -%}
+        <span class="news-text">{{ text | replace: 'href="/', base_href }}</span>
+      </div>
+    </li>
+  {%- endfor -%}
+</ul>

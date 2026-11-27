@@ -1,4 +1,5 @@
 ---
+ref: research
 layout: page
 title: "Recherche"
 ---
@@ -36,6 +37,24 @@ Un axe important est la recommandation dans des contextes où les données sont 
 
 ## Projets sélectionnés
 
+### GRAIL : Grounded Recommendation with Auditable Inference Links <span class="tag">Nouveau</span>
+
+Projet financé par une **bourse de recherche (Fellowship Grant) [Hi! PARIS](https://hi-paris.fr/)** (France 2030), avec une doctorante (Zeinab Ghamlouch, depuis novembre 2026).
+GRAIL étudie des systèmes de recommandation dont les suggestions sont **ancrées** dans des connaissances explicites et accompagnées de **chemins d’inférence** que les utilisateurs, les praticiens et les auditeurs peuvent inspecter.
+
+- Recommandation ancrée dans des graphes de connaissances et des sources textuelles
+- Chemins de raisonnement explicites et auditables pour chaque recommandation
+- Combinaison d’apprentissage sur graphes et de LLMs pour des explications fidèles
+
+---
+
+### Plenergy.AI (projet européen, CETPartnership)
+
+*A Federated, Explainable, and Semantic Aware Assistant for Planning and Operation of Distributed Digital Energy Services.*
+Une collaboration européenne sur des assistants d’IA sémantiques, explicables et fédérés pour le secteur de l’énergie.
+
+---
+
 ### Recommandation d’emploi avec données hétérogènes
 
 J'ai dirigé une collaboration avec une entreprise, dans le cadre de laquelle je co-encadrais un **doctorant CIFRE**.
@@ -48,7 +67,8 @@ Nous avons conçu un système de recommandation basé sur un **graphe hétérog�
 **Publications associées (sélection) :**
 
 - *Tackling cold start for job recommendation with heterogeneous graphs*
-- *TIMBRE: Efficient job recommendation on heterogeneous graphs for professional recruiters*
+- *TIMBRE: Efficient job recommendation on heterogeneous graphs for professional recruiters* (WI-IAT 2024, prix du meilleur article)
+- *JTH: A Dataset for Evaluating Cold-Start and Temporal Dynamics in Job Recommendation* (RecSys 2026)
 
 Les références complètes sont disponibles sur la page [Publications]({{ '/fr/publications/' | relative_url }}).
 
@@ -63,7 +83,7 @@ Nous étudions comment intégrer la **dimension temporelle** des données médic
 - Raisonnement avec des LLMs sur l’historique des patients
 - Aide à la décision pour les professionnels de santé
 
-_Les premières publications liées à ce projet sont en préparation._
+**Publication associée :** *TEMPS: Temporal Sentence Embeddings for Temporal Information Retrieval* (EMNLP 2026).
 
 ---
 
@@ -89,6 +109,31 @@ Quelques principes guident ma façon de faire de la recherche :
 - **La qualité avant la quantité.** Dans un contexte où le nombre de soumissions et de publications en IA explose, je pense qu’il est important de résister à la tentation de soumettre des travaux inachevés, peu reproductibles ou à faible impact uniquement pour augmenter un compteur de publications.
 
 Ces valeurs influencent fortement ma manière d’encadrer, de choisir des projets et de collaborer.
+
+---
+
+## Service à la communauté
+
+**Relectures.** Je suis régulièrement relecteur pour des conférences et revues en IA, TAL, Web sémantique, fouille de données et systèmes de recommandation :
+
+<ul class="venue-list">
+  <li><span>ACL Rolling Review (ARR)</span></li>
+  <li><span>NeurIPS</span></li>
+  <li><span>AAAI</span></li>
+  <li><span>The Web Conference (WWW)</span></li>
+  <li><span>SIGIR</span></li>
+  <li><span>RecSys</span></li>
+  <li><span>CIKM</span></li>
+  <li><span>ICDM</span></li>
+  <li><span>ISWC</span></li>
+  <li><span>ESWC</span></li>
+  <li><span>BDA</span></li>
+  <li><span>IEEE TKDE (revue)</span></li>
+</ul>
+
+**Séminaires.** Participant invité au [séminaire Dagstuhl 26411](https://www.dagstuhl.de/26411) *Large Language Models Meet Knowledge Graphs* (octobre 2026).
+
+**Médiation scientifique.** Articles dans *The Conversation*, podcast et formation à l’IA des journalistes de Radio France : voir [Médias & Interventions]({{ '/fr/medias' | relative_url }}).
 
 ---
 

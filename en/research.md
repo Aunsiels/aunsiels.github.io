@@ -1,4 +1,5 @@
 ---
+ref: research
 layout: page
 title: "Research"
 ---
@@ -36,6 +37,24 @@ A current focus is on recommendation scenarios where data is heterogeneous, temp
 
 ## Selected projects
 
+### GRAIL: Grounded Recommendation with Auditable Inference Links <span class="tag">New</span>
+
+Funded by a **[Hi! PARIS](https://hi-paris.fr/) Fellowship Grant** (France 2030), with one PhD student (Zeinab Ghamlouch, started November 2026).
+GRAIL studies recommender systems whose suggestions are **grounded** in explicit knowledge and come with **inference links** that users, practitioners, and auditors can inspect.
+
+- Recommendation grounded in knowledge graphs and textual evidence
+- Explicit, auditable reasoning paths behind each recommendation
+- Combination of graph learning and LLMs for faithful explanations
+
+---
+
+### Plenergy.AI (European project, CETPartnership)
+
+*A Federated, Explainable, and Semantic Aware Assistant for Planning and Operation of Distributed Digital Energy Services.*
+A European collaboration on semantic, explainable, and federated AI assistants for the energy sector.
+
+---
+
 ### Job recommendation with heterogeneous data
 
 I led a collaboration with a company, with whom I supervised a **CIFRE PhD student**.  
@@ -48,7 +67,8 @@ We built a recommender system using a **temporal heterogeneous graph** and **LLM
 **Related publications (selection):**
 
 - *Tackling cold start for job recommendation with heterogeneous graphs*
-- *TIMBRE: Efficient job recommendation on heterogeneous graphs for professional recruiters*
+- *TIMBRE: Efficient job recommendation on heterogeneous graphs for professional recruiters* (WI-IAT 2024, best paper award)
+- *JTH: A Dataset for Evaluating Cold-Start and Temporal Dynamics in Job Recommendation* (RecSys 2026)
 
 You can find the full references on the [Publications]({{ '/en/publications/' | relative_url }}) page.
 
@@ -63,7 +83,7 @@ We study how to integrate **temporal medical data** into reasoning with LLMs to 
 - Reasoning with LLMs over patient histories
 - Decision support for medical professionals
 
-_Publications are in preparation for this project._
+**Related publication:** *TEMPS: Temporal Sentence Embeddings for Temporal Information Retrieval* (EMNLP 2026).
 
 ---
 
@@ -89,6 +109,31 @@ A few principles guide the way I do research:
 - **Quality over quantity.** In a context where the number of AI submissions and publications is exploding, I believe we should resist the pressure to submit unfinished, non-reproducible, or low-impact work just to increase publication counts.
 
 These values strongly influence how I supervise students, choose projects, and collaborate.
+
+---
+
+## Academic service
+
+**Reviewing.** I regularly review for conferences and journals in AI, NLP, the Semantic Web, data mining, and recommender systems:
+
+<ul class="venue-list">
+  <li><span>ACL Rolling Review (ARR)</span></li>
+  <li><span>NeurIPS</span></li>
+  <li><span>AAAI</span></li>
+  <li><span>The Web Conference (WWW)</span></li>
+  <li><span>SIGIR</span></li>
+  <li><span>RecSys</span></li>
+  <li><span>CIKM</span></li>
+  <li><span>ICDM</span></li>
+  <li><span>ISWC</span></li>
+  <li><span>ESWC</span></li>
+  <li><span>BDA</span></li>
+  <li><span>IEEE TKDE (journal)</span></li>
+</ul>
+
+**Seminars.** Invited participant to [Dagstuhl Seminar 26411](https://www.dagstuhl.de/26411) *Large Language Models Meet Knowledge Graphs* (October 2026).
+
+**Outreach.** Articles in *The Conversation*, a podcast, and AI training for journalists at Radio France: see [Media & Talks]({{ '/en/media' | relative_url }}).
 
 ---
 

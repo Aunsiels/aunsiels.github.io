@@ -1,4 +1,20 @@
+{%- assign is_fr = false -%}
+{%- if page.lang == "fr" or page.url == '/fr/' or page.url contains '/fr/' -%}
+  {%- assign is_fr = true -%}
+{%- endif -%}
 <footer class="footer">
-  <p>© {{ site.title }} – {{ site.time | date: '%Y' }}</p>
+  <div class="footer-inner">
+    <div>
+      <strong>Julien Romero</strong><br>
+      {% if is_fr %}Maître de conférences, Télécom SudParis<br>Institut Polytechnique de Paris{% else %}Associate Professor, Télécom SudParis<br>Institut Polytechnique de Paris{% endif %}
+    </div>
+    <div class="footer-contact">
+      julien [DOT] romero [AT] telecom-sudparis [DOT] eu<br>
+      <a href="https://scholar.google.com/citations?user=nCgiv6YAAAAJ" target="_blank" rel="noopener">Scholar</a> ·
+      <a href="https://github.com/Aunsiels" target="_blank" rel="noopener">GitHub</a> ·
+      <a href="https://linkedin.com/in/romerojulien" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://orcid.org/0000-0002-7382-9077" target="_blank" rel="noopener">ORCID</a>
+    </div>
+  </div>
+  <p class="footer-copy">© {{ site.time | date: '%Y' }} {{ site.title }}</p>
 </footer>
-

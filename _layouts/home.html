@@ -2,70 +2,57 @@
 layout: default
 ---
 
-{% assign is_fr = false %}
-{% if page.url == '/fr/' or page.url contains '/fr/' %}
-  {% assign is_fr = true %}
-{% endif %}
+{%- assign is_fr = false -%}
+{%- if page.url == '/fr/' or page.url contains '/fr/' -%}
+  {%- assign is_fr = true -%}
+{%- endif -%}
 
 <section class="hero">
   <div class="hero-text">
+    <p class="hero-kicker">
+      {% if is_fr %}Maître de conférences · Télécom SudParis · Institut Polytechnique de Paris{% else %}Associate Professor · Télécom SudParis · Institut Polytechnique de Paris{% endif %}
+    </p>
     <h1>{{ page.title }}</h1>
     <p class="hero-tagline">{{ page.tagline }}</p>
-
-    {% if is_fr %}
-      <p class="hero-institution">
-        Maître de conférences à Télécom SudParis (Institut Polytechnique de Paris).
-      </p>
-    {% else %}
-      <p class="hero-institution">
-        Associate Professor at Télécom SudParis (Institut Polytechnique de Paris).
-      </p>
-    {% endif %}
 
     {% if page.hero_intro %}
       <p class="hero-intro">{{ page.hero_intro }}</p>
     {% endif %}
-	<div class="hero-buttons">
-	  <div class="hero-logos">
-	    <img src="{{ '/assets/img/logo-hi-paris.png' | relative_url }}" alt="Logo Hi! PARIS">
-	    <img src="{{ '/assets/img/france2030.png' | relative_url }}" alt="Logo France 2030">
-	  </div>
 
-	  {% if is_fr %}
-	    <a class="btn" href="{{ '/assets/pdf/cv-en.pdf' | relative_url }}">Télécharger mon CV (PDF)</a>
-	  {% else %}
-	    <a class="btn" href="{{ '/assets/pdf/cv-en.pdf' | relative_url }}">Download CV (PDF)</a>
-	  {% endif %}
-	</div>
+    <div class="hero-buttons">
+      <a class="btn" href="{{ '/assets/pdf/cv-en.pdf' | relative_url }}">{% if is_fr %}CV (PDF){% else %}Download CV (PDF){% endif %}</a>
+      <a class="btn btn-ghost" href="{% if is_fr %}{{ '/fr/publications/' | relative_url }}{% else %}{{ '/en/publications/' | relative_url }}{% endif %}">Publications</a>
+      <a class="btn btn-ghost" href="#contact">Contact</a>
+    </div>
   </div>
 
   <div class="hero-image">
-    <img src="{{ '/assets/img/profile.jpg' | relative_url }}" alt="Portrait of {{ site.title | default: 'Julien Romero' }}">
+    <img src="{{ '/assets/img/profile.jpg' | relative_url }}" alt="{% if is_fr %}Portrait de Julien Romero{% else %}Portrait of Julien Romero{% endif %}" width="220" height="220">
   </div>
 </section>
 
-<section class="links-pills">
-  <span class="links-label">
-    {% if is_fr %}
-      Profils &amp; liens :
-    {% else %}
-      Profiles &amp; links:
-    {% endif %}
-  </span>
-  <div class="links-list">
-    <a class="pill" href="https://github.com/Aunsiels" target="_blank" rel="noopener">GitHub</a>
-    <a class="pill" href="https://gitlab.com/aunsiels" target="_blank" rel="noopener">GitLab</a>
-    <a class="pill" href="https://twitter.com/Julien_romero" target="_blank" rel="noopener">Twitter</a>
-    <a class="pill" href="https://scholar.google.com/citations?user=nCgiv6YAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
-    <a class="pill" href="https://dblp.org/pid/241/9678.html" target="_blank" rel="noopener">DBLP</a>
-    <a class="pill" href="https://orcid.org/0000-0002-7382-9077" target="_blank" rel="noopener">ORCID</a>
-    <a class="pill" href="https://www.semanticscholar.org/author/Julien-Romero/119889381" target="_blank" rel="noopener">Semantic Scholar</a>
-    <a class="pill" href="https://www.researchgate.net/profile/Julien_Romero" target="_blank" rel="noopener">ResearchGate</a>
-    <a class="pill" href="https://www.wikidata.org/wiki/Q99529363" target="_blank" rel="noopener">Wikidata</a>
-  </div>
+<section class="links-pills" aria-label="{% if is_fr %}Profils et liens{% else %}Profiles and links{% endif %}">
+  <a class="pill" href="https://scholar.google.com/citations?user=nCgiv6YAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+  <a class="pill" href="https://dblp.org/pid/241/9678.html" target="_blank" rel="noopener">DBLP</a>
+  <a class="pill" href="https://orcid.org/0000-0002-7382-9077" target="_blank" rel="noopener">ORCID</a>
+  <a class="pill" href="https://www.semanticscholar.org/author/Julien-Romero/119889381" target="_blank" rel="noopener">Semantic Scholar</a>
+  <a class="pill" href="https://github.com/Aunsiels" target="_blank" rel="noopener">GitHub</a>
+  <a class="pill" href="https://huggingface.co/Aunsiels" target="_blank" rel="noopener">Hugging Face</a>
+  <a class="pill" href="https://linkedin.com/in/romerojulien" target="_blank" rel="noopener">LinkedIn</a>
+  <a class="pill" href="https://gitlab.com/aunsiels" target="_blank" rel="noopener">GitLab</a>
+  <a class="pill" href="https://twitter.com/Julien_romero" target="_blank" rel="noopener">Twitter</a>
+  <a class="pill" href="https://www.researchgate.net/profile/Julien_Romero" target="_blank" rel="noopener">ResearchGate</a>
+  <a class="pill" href="https://www.wikidata.org/wiki/Q99529363" target="_blank" rel="noopener">Wikidata</a>
 </section>
 
 <section class="home-main">
   {{ content }}
 </section>
 
+<section class="home-section funding">
+  <p class="funding-label">{% if is_fr %}Recherche soutenue notamment par{% else %}Research supported by{% endif %}</p>
+  <div class="hero-logos">
+    <img src="{{ '/assets/img/logo-hi-paris.png' | relative_url }}" alt="Hi! PARIS">
+    <img src="{{ '/assets/img/france2030.png' | relative_url }}" alt="France 2030">
+  </div>
+</section>

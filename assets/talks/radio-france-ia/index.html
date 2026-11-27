@@ -1,0 +1,2222 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+<script src="radio-france-ia_files/libs/clipboard/clipboard.min.js"></script>
+<script src="radio-france-ia_files/libs/quarto-html/tabby.min.js"></script>
+<script src="radio-france-ia_files/libs/quarto-html/popper.min.js"></script>
+<script src="radio-france-ia_files/libs/quarto-html/tippy.umd.min.js"></script>
+<link href="radio-france-ia_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="radio-france-ia_files/libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="radio-france-ia_files/libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.10.19">
+
+  <meta name="author" content="Julien Romero">
+  <title>Comprendre l’IA : de la logique aux données</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <link rel="stylesheet" href="radio-france-ia_files/libs/revealjs/dist/reset.css">
+  <link rel="stylesheet" href="radio-france-ia_files/libs/revealjs/dist/reveal.css">
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+      vertical-align: middle;
+    }
+  </style>
+  <link rel="stylesheet" href="radio-france-ia_files/libs/revealjs/dist/theme/quarto-57e23d6499ac392aab895c333ef96c42.css">
+  <link href="radio-france-ia_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
+  <link href="radio-france-ia_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
+  <link href="radio-france-ia_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
+  <link href="radio-france-ia_files/libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
+  <style type="text/css">
+    .reveal div.sourceCode {
+      margin: 0;
+      overflow: auto;
+    }
+    .reveal div.hanging-indent {
+      margin-left: 1em;
+      text-indent: -1em;
+    }
+    .reveal .slide:not(.center) {
+      height: 100%;
+    }
+    .reveal .slide.scrollable {
+      overflow-y: auto;
+    }
+    .reveal .footnotes {
+      height: 100%;
+      overflow-y: auto;
+    }
+    .reveal .slide .absolute {
+      position: absolute;
+      display: block;
+    }
+    .reveal .footnotes ol {
+      counter-reset: ol;
+      list-style-type: none; 
+      margin-left: 0;
+    }
+    .reveal .footnotes ol li:before {
+      counter-increment: ol;
+      content: counter(ol) ". "; 
+    }
+    .reveal .footnotes ol li > p:first-child {
+      display: inline-block;
+    }
+    .reveal .slide ul,
+    .reveal .slide ol {
+      margin-bottom: 0.5em;
+    }
+    .reveal .slide ul li,
+    .reveal .slide ol li {
+      margin-top: 0.4em;
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide ul[role="tablist"] li {
+      margin-bottom: 0;
+    }
+    .reveal .slide ul li > *:first-child,
+    .reveal .slide ol li > *:first-child {
+      margin-block-start: 0;
+    }
+    .reveal .slide ul li > *:last-child,
+    .reveal .slide ol li > *:last-child {
+      margin-block-end: 0;
+    }
+    .reveal .slide .columns:nth-child(3) {
+      margin-block-start: 0.8em;
+    }
+    .reveal blockquote {
+      box-shadow: none;
+    }
+    .reveal .tippy-content>* {
+      margin-top: 0.2em;
+      margin-bottom: 0.7em;
+    }
+    .reveal .tippy-content>*:last-child {
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide > img.stretch.quarto-figure-center,
+    .reveal .slide > img.r-stretch.quarto-figure-center {
+      display: block;
+      margin-left: auto;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-left,
+    .reveal .slide > img.r-stretch.quarto-figure-left  {
+      display: block;
+      margin-left: 0;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-right,
+    .reveal .slide > img.r-stretch.quarto-figure-right  {
+      display: block;
+      margin-left: auto;
+      margin-right: 0; 
+    }
+  </style>
+</head>
+<body class="quarto-light">
+  <div class="reveal">
+    <div class="slides">
+
+<section data-background-image="imgs/logo_ipparis.png, imgs/logo_tsp.png, imgs/cross.png" data-background-position="2% 2%, 24% 2%, 120% 50%" data-background-size="220px, 85px, 800px" class="quarto-title-block center">
+  <h1 class="title">Comprendre l’IA : de la logique aux données</h1>
+  <p class="subtitle">Formation Radio France</p>
+
+<div class="quarto-title-authors">
+<div class="quarto-title-author">
+<div class="quarto-title-author-name">
+Julien Romero
+</div>
+</div>
+</div>
+
+</section>
+<section class="slide level2">
+<h2>Combien d’IA avez-vous croisées depuis ce matin ?</h2>
+<div class="fragment">
+<div class="quotidien">
+<div>
+<span>⏰</span>L’appli météo qui prévoit la pluie à 14 h
+</div>
+<div>
+<span>📧</span>Le filtre anti-spam de votre messagerie
+</div>
+<div>
+<span>⌨️</span>Le clavier qui suggère le mot suivant
+</div>
+<div>
+<span>🗺️</span>Le GPS qui évite les bouchons
+</div>
+<div>
+<span>🎧</span>Le podcast «&nbsp;recommandé pour vous&nbsp;»
+</div>
+<div>
+<span>📱</span>Le fil d’actualité de vos réseaux sociaux
+</div>
+<div>
+<span>📝</span>La transcription automatique d’une interview
+</div>
+<div>
+<span>🌍</span>La traduction d’une dépêche étrangère
+</div>
+</div>
+</div>
+<div class="fragment">
+<p><span class="grand">Presque toutes. Et pourtant, ce ne sont <strong>pas du tout les mêmes technologies</strong>. Le mot «&nbsp;IA&nbsp;» cache plus qu’il ne montre.</span></p>
+</div>
+</section>
+<section class="slide level2">
+<h2>Pourquoi un journaliste doit ouvrir la boîte</h2>
+<div class="duo">
+<div class="carte rouge">
+<p><span class="carte-titre">Ce qu’on lit souvent</span></p>
+<p>«&nbsp;L’IA va remplacer…&nbsp;», «&nbsp;L’IA a décidé…&nbsp;», «&nbsp;Une IA révolutionnaire…&nbsp;»</p>
+<p>Un traitement qui oscille entre <strong>magie</strong> et <strong>catastrophe</strong>, souvent dicté par la communication des grandes entreprises.</p>
+</div>
+<div class="carte">
+<p><span class="carte-titre">Ce que cette formation vise</span></p>
+<p>Remplacer la fascination ou la peur par <strong>quelques questions précises</strong>&nbsp;:</p>
+<p>d’où viennent les données ? que calcule la machine ? qui paie, qui contrôle ?</p>
+</div>
+</div>
+<div class="fragment">
+<p>Enjeu démocratique&nbsp;: les algorithmes <strong>trient déjà l’information</strong> que reçoit le public, avant même toute rédaction.</p>
+</div>
+</section>
+<section class="slide level2">
+<h2>Qui vous parle ?</h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<p><strong>Julien Romero</strong>, maître de conférences à Télécom SudParis (Institut Polytechnique de Paris). <a href="mailto:julien.romero@telecom-sudparis.eu">julien.romero@telecom-sudparis.eu</a></p>
+<p>Mes sujets de recherche&nbsp;:</p>
+<ul>
+<li>le <strong>traitement automatique des langues</strong>&nbsp;: comment une machine lit un texte ;</li>
+<li>les <strong>systèmes de recommandation</strong>&nbsp;: comment les plateformes trient l’information ;</li>
+<li>les <strong>graphes de connaissances</strong>&nbsp;: comment ranger des faits pour qu’une machine les vérifie.</li>
+</ul>
+<p>Mon parti pris&nbsp;: une IA <strong>ouverte, auditable et reproductible</strong>, plutôt que des modèles fermés.</p>
+</div><div class="column" style="width:38%;">
+<p><img data-src="https://julienromero.fr/assets/img/profile.jpg" style="width:85.0%"></p>
+</div></div>
+</section>
+<section class="slide level2">
+<h2>Le programme de l’heure</h2>
+<ol class="plan">
+<li>
+<span><strong>Des règles aux données</strong>&nbsp;: de l’IA symbolique au machine learning</span>
+</li>
+<li>
+<span><strong>Comment une machine apprend</strong>&nbsp;: neurones, entraînement, GPU</span>
+</li>
+<li>
+<span><strong>Sous le capot de ChatGPT</strong>&nbsp;: Transformer, mot suivant, agents</span>
+</li>
+<li>
+<span><strong>Au-delà du texte</strong>&nbsp;: images, vidéo, voix, science</span>
+</li>
+<li>
+<span><strong>Les enjeux</strong>&nbsp;: recommandation, ouverture, qui croire</span>
+</li>
+</ol>
+<div class="fragment">
+<p>Fil rouge&nbsp;: <strong>7 réflexes IA</strong>, signalés ainsi&nbsp;:</p>
+<div class="reflexe" data-n="n°">
+<p>Réflexe IA</p>
+<p><span class="question">Une question à poser face à une annonce sur l’IA.</span></p>
+</div>
+</div>
+</section>
+<section class="slide level2 section-slide">
+<h2>Des règles aux données</h2>
+<div class="section-num">
+<p>1</p>
+</div>
+<div class="section-q">
+<p>Comment est-on passé d’une IA qui suit des règles à une IA qui apprend ?</p>
+</div>
+</section>
+<section class="slide level2">
+<h2>L’IA est le nom d’une discipline, pas une promesse d’intelligence</h2>
+<div class="citation">
+<p>«&nbsp;La science qui consiste à faire faire à des machines des choses qui demanderaient de l’intelligence si elles étaient faites par des humains.&nbsp;» <em>Marvin Minsky, 1968</em></p>
+</div>
+<ul>
+<li>La définition porte sur la <strong>tâche</strong> (traduire, classer, jouer aux échecs), pas sur ce qui se passe dans la machine.</li>
+<li>Les systèmes actuels n’ont <strong>ni conscience, ni intention</strong>.</li>
+<li>Le comportement d’un modèle est le résultat de <strong>calculs</strong> exécutés très vite, à très grande échelle.</li>
+</ul>
+</section>
+<section class="slide level2">
+<h2>L’IA a été imaginée avant d’être construite</h2>
+<div class="columns">
+<div class="column" style="width:56%;">
+<ul>
+<li><strong>1927, <em>Metropolis</em></strong> (Fritz Lang)&nbsp;: le robot androïde fixe pour un siècle l’image d’une machine à forme humaine.</li>
+<li><strong>1950, Alan Turing</strong> publie <em>Computing Machinery and Intelligence</em>.</li>
+<li><strong>Le test de Turing</strong>&nbsp;: une machine peut-elle se faire passer pour un humain dans une conversation écrite, à l’aveugle ?</li>
+</ul>
+<div class="fragment">
+<p>Le paradoxe&nbsp;: on pensait l’IA <strong>avant même d’avoir les transistors</strong> pour la construire.</p>
+</div>
+</div><div class="column" style="width:22%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="https://fr.web.img6.acsta.net/medias/nmedia/18/35/90/95/19828885.jpg"></p>
+<figcaption><em>Metropolis</em>, 1927</figcaption>
+</figure>
+</div>
+</div><div class="column" style="width:22%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="https://upload.wikimedia.org/wikipedia/commons/1/17/Alan_Turing_%281912-1954%29_in_1936_at_Princeton_University.jpg"></p>
+<figcaption>Alan Turing, 1936</figcaption>
+</figure>
+</div>
+</div></div>
+</section>
+<section class="slide level2">
+<h2>Première méthode&nbsp;: écrire les règles à la main</h2>
+<p>L’<strong>IA symbolique</strong> domine des années 1960 aux années 1990&nbsp;: des experts traduisent leur savoir en règles «&nbsp;si… alors…&nbsp;».</p>
+<div class="formules">
+<div class="formule">
+<span class="bloc cle">Règles écrites par des humains</span><span class="op">+</span><span class="bloc">Données</span><span class="op">→</span><span class="bloc">Réponses</span>
+</div>
+</div>
+<div class="duo">
+<div class="carte">
+<p><span class="carte-titre">En médecine</span></p>
+<p>Si <code>température &gt; 38 °C</code> <strong>et</strong> <code>toux</code>, alors <code>diagnostic = grippe</code>.</p>
+</div>
+<div class="carte">
+<p><span class="carte-titre">Dans Pac-Man</span></p>
+<p>Le fantôme rouge vise la case du joueur ; le rose vise quatre cases devant lui. Aucune réflexion&nbsp;: un <strong>organigramme écrit d’avance</strong>.</p>
+</div>
+</div>
+</section>
+<section class="slide level2">
+<h2>Le langage résiste aux règles</h2>
+<p><span class="grand">«&nbsp;La petite brise la glace.&nbsp;»</span></p>
+<div class="fragment">
+<p>Une petite brise qui gèle ? Une petite fille qui casse la glace ? Les deux lectures sont grammaticalement correctes.</p>
+</div>
+<div class="fragment">
+<ul>
+<li><strong>Polysémie</strong>&nbsp;: «&nbsp;L’avocat a mangé un avocat mûr.&nbsp;»</li>
+<li><strong>Ironie</strong>&nbsp;: «&nbsp;Super, encore une grève ce matin…&nbsp;»</li>
+<li><strong>Langue vivante</strong>&nbsp;: argot, néologismes, fautes, accents.</li>
+</ul>
+<p>Pour trancher, il faut du <strong>contexte</strong> et du <strong>bon sens</strong>. Peut-on les écrire sous forme de règles ?</p>
+</div>
+</section>
+<section class="slide level2">
+<h2>Cyc&nbsp;: quarante ans pour coder le bon sens</h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<ul>
+<li><strong>Lancé en 1984</strong>&nbsp;: recenser tout le bon sens humain en logique formelle.</li>
+<li>Des ingénieurs encodent à la main <strong>des millions de règles</strong>&nbsp;: «&nbsp;l’eau coule vers le bas&nbsp;», «&nbsp;un être vivant doit boire&nbsp;»…</li>
+<li>Le projet existe toujours, mais n’a jamais atteint son but&nbsp;: le monde a <strong>trop d’exceptions</strong>.</li>
+<li>Fin des années 1980, le marché des «&nbsp;systèmes experts&nbsp;» s’effondre&nbsp;: c’est le second <strong>hiver de l’IA</strong>.</li>
+</ul>
+</div><div class="column" style="width:38%;">
+<div class="chiffre">
+<p>200 M$</p>
+</div>
+<div class="chiffre-legende">
+<p>investis dans Cyc, selon les estimations, pour un bon sens qui reste hors d’atteinte.</p>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="https://upload.wikimedia.org/wikipedia/commons/d/d8/Dbl4.jpg?utm_source=fr.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=original"></p>
+<figcaption>Douglas Lenat en 2017, ©LordRedthorn</figcaption>
+</figure>
+</div>
+</div></div>
+</section>
+<section class="slide level2">
+<h2>Le basculement&nbsp;: montrer des exemples plutôt qu’écrire des règles</h2>
+<p>Années 2000&nbsp;: le web produit des milliards de textes, d’images et de clics. On cesse d’expliquer le monde à la machine&nbsp;: on la laisse <strong>déduire les règles</strong> à partir d’exemples.</p>
+<div class="formules">
+<div class="formule">
+<span class="etiquette">IA symbolique</span><span class="bloc cle">Règles</span><span class="op">+</span><span class="bloc">Données</span><span class="op">→</span><span class="bloc">Réponses</span>
+</div>
+<div class="formule">
+<span class="etiquette">Apprentissage automatique</span><span class="bloc">Données</span><span class="op">+</span><span class="bloc">Réponses</span><span class="op">→</span><span class="bloc cle">Règles (le «&nbsp;modèle&nbsp;»)</span>
+</div>
+</div>
+<div class="cas">
+<p><strong>Exemple&nbsp;: le filtre anti-spam.</strong> Plutôt que d’écrire «&nbsp;si le message contient <em>gagnant</em>, alors spam&nbsp;», on montre un million de courriels déjà triés. La machine trouve seule les indices.</p>
+</div>
+</section>
+<section class="slide level2">
+<h2>L’apprentissage automatique «&nbsp;classique&nbsp;»&nbsp;: l’humain choisit les indices</h2>
+<p>La méthode dominante jusqu’aux années 2010. Exemple&nbsp;: le filtre anti-spam.</p>
+<div class="formules">
+<div class="formule">
+<span class="etiquette">1. L’humain choisit</span><span class="bloc">Majuscules&nbsp;: 40 %</span><span class="bloc">Mot «&nbsp;gratuit&nbsp;»&nbsp;: oui</span><span class="bloc">Lien inconnu&nbsp;: oui</span>
+</div>
+<div class="formule">
+<span class="etiquette">2. La machine pondère</span><span class="bloc">sur un million de courriels déjà triés</span><span class="op">→</span><span class="bloc cle">Spam à 93 %</span>
+</div>
+</div>
+<ul>
+<li><strong>Toujours partout</strong>&nbsp;: score de crédit, détection de fraude, prévisions de ventes, tri des dépêches.</li>
+<li><strong>Atouts</strong>&nbsp;: rapide, peu gourmand, relativement explicable, idéal pour des tableaux de chiffres.</li>
+<li><strong>Limite</strong>&nbsp;: impossible de décrire à la main les indices d’un visage, d’une voix ou d’une phrase ironique.</li>
+</ul>
+</section>
+<section class="slide level2">
+<h2>IA, apprentissage automatique, deep learning, IA générative&nbsp;: des poupées russes</h2>
+<div class="poupees">
+ <div class="cercle c1"><span class="nom">Intelligence artificielle</span><span class="ex">depuis 1956 : règles écrites ou apprises. Pac-Man, Deep Blue</span>
+  <div class="cercle c2"><span class="nom">Apprentissage automatique (machine learning)</span><span class="ex">apprend à partir d'exemples. Anti-spam, score de crédit</span>
+   <div class="cercle c3"><span class="nom">Apprentissage profond (deep learning)</span><span class="ex">réseaux de neurones qui trouvent seuls les indices. Visages, transcription</span>
+    <div class="cercle c4"><span class="nom">IA générative</span><span class="ex">produit du texte, des images, du son. ChatGPT, Midjourney, voix clonées</span></div>
+   </div>
+  </div>
+ </div>
+</div>
+<p>Toute IA générative est du deep learning, tout deep learning est de l’apprentissage automatique… <strong>l’inverse est faux</strong>. Dans un communiqué, «&nbsp;IA&nbsp;» peut désigner n’importe quel cercle.</p>
+</section>
+<section class="slide level2">
+<h2>Toute IA se résume à une entrée et une sortie</h2>
+<div class="reflexe" data-n="1">
+<p>Réflexe IA n°1&nbsp;: le test entrée / sortie</p>
+<p><span class="question">Que lit exactement la machine ? Que prédit-elle ?</span></p>
+</div>
+<div class="trio">
+<div class="carte">
+<p><span class="carte-titre">Classer une dépêche</span></p>
+<p><strong>Entrée</strong>&nbsp;: le texte d’une dépêche.</p>
+<p><strong>Sortie</strong>&nbsp;: politique 89 %, économie 10 %, sport 1 %.</p>
+</div>
+<div class="carte">
+<p><span class="carte-titre">Recommander un podcast</span></p>
+<p><strong>Entrée</strong>&nbsp;: vos 500 dernières écoutes, leur durée, l’heure.</p>
+<p><strong>Sortie</strong>&nbsp;: la probabilité que vous écoutiez le suivant jusqu’au bout.</p>
+</div>
+<div class="carte">
+<p><span class="carte-titre">Transcrire une interview</span></p>
+<p><strong>Entrée</strong>&nbsp;: un fichier audio.</p>
+<p><strong>Sortie</strong>&nbsp;: la suite de mots la plus probable.</p>
+</div>
+</div>
+<!-- ============================================================ -->
+<!-- PARTIE 2
+- ~12 min                                            -->
+<!-- ============================================================ -->
+</section>
+<section class="slide level2 section-slide">
+<h2>Comment une machine apprend</h2>
+<div class="section-num">
+<p>2</p>
+</div>
+<div class="section-q">
+<p>Que se passe-t-il concrètement pendant l’«&nbsp;entraînement&nbsp;» ?</p>
+</div>
+</section>
+<section class="slide level2">
+<h2>Un réseau de neurones abstrait l’information couche après couche</h2>
+<p>Le <strong>deep learning</strong> (apprentissage profond) empile des dizaines, voire des centaines de couches de calcul. Exemple&nbsp;: reconnaître un chat.</p>
+
+<img data-src="imgs/reseau_neurones.svg" class="quarto-figure quarto-figure-center r-stretch"><ul>
+<li>Chaque rond fait une multiplication et une addition.</li>
+<li>«&nbsp;Neurone&nbsp;» est une <strong>métaphore lointaine</strong>&nbsp;: chaque nœud fait une multiplication et une addition.</li>
+<li>«&nbsp;Profond&nbsp;» désigne seulement le <strong>nombre de couches</strong>.</li>
+<li><strong>La différence avec le ML classique</strong>&nbsp;: personne n’a choisi l’indice «&nbsp;oreille&nbsp;». Le réseau l’a trouvé seul.</li>
+</ul>
+</section>
+<section class="slide level2">
+<h2>Apprendre, c’est régler des milliards de curseurs</h2>
+<div class="columns">
+<div class="column" style="width:55%;">
+<p>Imaginez une <strong>table de mixage</strong> avec des milliards de curseurs&nbsp;: les <strong>paramètres</strong> (ou poids) du réseau.</p>
+<ul>
+<li>Au départ, ils sont placés <strong>au hasard</strong>&nbsp;: le modèle ne «&nbsp;sait&nbsp;» rien.</li>
+<li>On lui présente un exemple, il fait une prédiction.</li>
+<li>On mesure l’<strong>erreur</strong> (la <em>fonction de perte</em>)&nbsp;: l’écart avec la bonne réponse.</li>
+<li>On ajuste chaque curseur un tout petit peu pour réduire l’erreur.</li>
+<li>On recommence, <strong>des milliards de fois</strong>.</li>
+</ul>
+</div><div class="column" style="width:45%;">
+<div class="console">
+<div class="fader" style="--h:70%">
+
+</div>
+<div class="fader" style="--h:25%">
+
+</div>
+<div class="fader" style="--h:55%">
+
+</div>
+<div class="fader" style="--h:85%">
+
+</div>
+<div class="fader" style="--h:40%">
+
+</div>
+<div class="fader" style="--h:10%">
+
+</div>
+<div class="fader" style="--h:62%">
+
+</div>
+<div class="fader" style="--h:33%">
+
+</div>
+<div class="fader" style="--h:78%">
+
+</div>
+<p><span class="etc">… × 100 milliards</span></p>
+</div>
+<div class="formules petit">
+<div class="formule">
+<span class="bloc">Prédire</span><span class="op">→</span><span class="bloc">Mesurer l’erreur</span><span class="op">→</span><span class="bloc cle">Ajuster</span><span class="op">↺</span>
+</div>
+</div>
+</div></div>
+</section>
+<section class="slide level2">
+<h2>La descente de gradient&nbsp;: un randonneur dans le brouillard</h2>
+<div class="columns">
+<div class="column" style="width:52%;">
+<ul>
+<li>Un randonneur cherche le fond de la vallée (l’<strong>erreur minimale</strong>) sans rien voir.</li>
+<li>Il tâte la pente sous ses pieds&nbsp;: c’est le <strong>gradient</strong>.</li>
+<li>Il fait un pas vers le bas, puis recommence.</li>
+<li>Il s’arrête quand le terrain est plat.</li>
+</ul>
+<div class="fragment">
+<p>L’ingénieur <strong>ne programme pas la solution</strong>&nbsp;: il choisit comment mesurer l’erreur, et laisse le calcul chercher.</p>
+</div>
+</div><div class="column" style="width:48%;">
+<svg viewbox="0 0 480 300" width="100%" role="img" aria-label="Une vallée, avec des points qui descendent pas à pas vers le fond">
+  <defs>
+    <lineargradient id="brume" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#edf3fd"></stop><stop offset="1" stop-color="#ffffff"></stop>
+    </lineargradient>
+  </defs>
+  <rect x="0" y="0" width="480" height="300" fill="url(#brume)" rx="8"></rect>
+  <path d="M20 50 C 120 60, 170 250, 280 255 S 430 120, 465 70" fill="none" stroke="#1d1d1b" stroke-width="3"></path>
+  <g fill="#286ee6">
+    <circle cx="48" cy="57" r="9"></circle><circle cx="104" cy="96" r="9"></circle><circle cx="148" cy="164" r="9"></circle>
+    <circle cx="198" cy="222" r="9"></circle><circle cx="246" cy="250" r="9"></circle>
+  </g>
+  <circle cx="280" cy="255" r="11" fill="#e60050"></circle>
+  <g stroke="#286ee6" stroke-width="2" fill="none" stroke-dasharray="4 4">
+    <path d="M56 64 L96 90"></path><path d="M110 106 L142 154"></path><path d="M156 174 L190 214"></path><path d="M207 228 L238 246"></path>
+  </g>
+  <text x="30" y="34" font-family="Fira Sans, sans-serif" font-size="17" fill="#1d1d1b">Départ : erreur élevée</text>
+  <text x="300" y="285" font-family="Fira Sans, sans-serif" font-size="17" fill="#e60050">Erreur minimale</text>
+</svg>
+</div></div>
+</section>
+<section class="slide level2">
+<h2>Les GPU&nbsp;: des puces de jeu vidéo devenues le moteur de l’IA</h2>
+<div class="columns">
+<div class="column" style="width:50%;">
+<div class="carte">
+<p><span class="carte-titre">CPU (processeur classique)</span></p>
+<p>Quelques <strong>cœurs très puissants</strong>, qui enchaînent des tâches complexes l’une après l’autre.</p>
+<p>Un professeur qui résout un problème difficile.</p>
+<p><img src="https://m.media-amazon.com/images/I/61DzCZUwryL.jpg" width="40%"></p>
+</div>
+</div><div class="column" style="width:50%;">
+<div class="carte rouge">
+<p><span class="carte-titre">GPU (carte graphique)</span></p>
+<p>Des <strong>milliers de petits cœurs</strong> qui font des calculs simples en même temps.</p>
+<p>Un stade entier d’élèves qui font chacun une addition.</p>
+<p><img src="https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/h200/h200-tensor-og.jpg" width="50%"></p>
+</div>
+</div></div>
+<ul>
+<li>Inventés pour afficher des millions de pixels à la fois dans les jeux vidéo.</li>
+<li>Or entraîner un réseau, c’est justement des <strong>milliards de multiplications simples en parallèle</strong>.</li>
+<li>Cette coïncidence a fait de <strong>Nvidia</strong> l’un des acteurs centraux de l’IA mondiale.</li>
+</ul>
+</section>
+<section class="slide level2">
+<h2>Soixante-dix ans d’IA en huit dates</h2>
+<div class="frise">
+<div class="jalon regles">
+<div class="annee">
+1950
+</div>
+<div class="point">
+
+</div>
+Turing imagine son test
+</div>
+<div class="jalon regles">
+<div class="annee">
+1956
+</div>
+<div class="point">
+
+</div>
+Le mot «&nbsp;IA&nbsp;» naît à Dartmouth
+</div>
+<div class="jalon regles">
+<div class="annee">
+1984
+</div>
+<div class="point">
+
+</div>
+Projet Cyc
+</div>
+<div class="jalon regles">
+<div class="annee">
+1997
+</div>
+<div class="point">
+
+</div>
+Deep Blue bat Kasparov aux échecs <img src="imgs/kasparov.webp" alt="©KOSTANS/SIPA">
+</div>
+<div class="jalon donnees">
+<div class="annee">
+2012
+</div>
+<div class="point">
+
+</div>
+AlexNet écrase la reconnaissance d’images
+</div>
+<div class="jalon donnees">
+<div class="annee">
+2016
+</div>
+<div class="point">
+
+</div>
+AlphaGo bat Lee Sedol au go <img src="https://bridge-the-gap-coaching.com/wp-content/uploads/2020/11/515358446.0-1024x682.jpg">
+</div>
+<div class="jalon donnees">
+<div class="annee">
+2017
+</div>
+<div class="point">
+
+</div>
+Google invente le Transformer
+</div>
+<div class="jalon donnees">
+<div class="annee">
+2022
+</div>
+<div class="point">
+
+</div>
+Lancement de ChatGPT
+</div>
+</div>
+<div class="legende-frise">
+<p><span class="pastille" style="background:#5b6270"></span>règles écrites par des humains <span class="pastille" style="background:#286ee6"></span>apprentissage à partir des données</p>
+</div>
+<ul>
+<li><strong>2012</strong>&nbsp;: un réseau entraîné sur GPU fait <strong>15 % d’erreurs contre 26 %</strong> pour les meilleures méthodes classiques. La recherche bascule.</li>
+<li><strong>2017</strong>&nbsp;: le <strong>Transformer</strong> et son mécanisme d’<strong>attention</strong> relient chaque mot à tous les autres mots du texte. C’est le «&nbsp;T&nbsp;» de GPT (détails en partie 3).</li>
+</ul>
+</section>
+<section class="slide level2">
+<h2>Ordres de grandeur&nbsp;: entraîner un modèle de pointe</h2>
+<div class="columns">
+<div class="column" style="width:52%;">
+<ul>
+<li><strong>Matériel</strong>&nbsp;: des dizaines, voire des centaines de milliers de GPU, à environ 30 000 € pièce.</li>
+<li><strong>Temps</strong>&nbsp;: plusieurs mois de calcul, 24 h/24.</li>
+<li><strong>Énergie</strong>&nbsp;: des dizaines de mégawatts, l’équivalent d’une ville moyenne.</li>
+<li><strong>Eau</strong>&nbsp;: pour refroidir les centres de données.</li>
+</ul>
+<div class="fragment">
+<p>En 2024, Microsoft signe pour <strong>relancer un réacteur nucléaire</strong> de Three Mile Island afin d’alimenter ses centres de données.</p>
+</div>
+</div><div class="column" style="width:48%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="https://www.usine-digitale.fr/resizer/v2/RKDL3JB5WBLZFKR2NOLL7UYCVI.jpg?smart=true&amp;auth=7098da985f01138cca55a8f0e7a71cde2f55293e9122fb38e76681987eb69e46&amp;width=732&amp;height=488"></p>
+<figcaption>Centre de données Microsoft conçu pour l’IA (© Microsoft)</figcaption>
+</figure>
+</div>
+</div></div>
+</section>
+<section class="slide level2">
+<h2>Entraîner une fois, utiliser des milliards de fois</h2>
+<div class="reflexe" data-n="2">
+<p>Réflexe IA n°2&nbsp;: distinguer entraînement et utilisation</p>
+<p><span class="question">Qui a payé l’entraînement ? Et combien coûte chaque utilisation, multipliée par le nombre d’utilisateurs ?</span></p>
+</div>
+<div class="duo">
+<div class="carte">
+<p><span class="carte-titre">Entraînement (<em>training</em>)</span></p>
+<p>Une fois, pendant des mois. Coût concentré&nbsp;: des centaines de millions d’euros. Seuls quelques acteurs en ont les moyens.</p>
+</div>
+<div class="carte rouge">
+<p><span class="carte-titre">Utilisation (<em>inférence</em>)</span></p>
+<p>À chaque question posée. Coût faible par requête, mais <strong>multiplié par des milliards</strong>&nbsp;: selon les estimations du secteur, environ <strong>deux tiers</strong> du calcul consacré à l’IA sert aujourd’hui à l’utilisation.</p>
+</div>
+</div>
+<p>Beaucoup de start-up qui «&nbsp;font de l’IA&nbsp;» n’entraînent rien&nbsp;: elles <strong>utilisent</strong> un modèle loué à un grand groupe.</p>
+<!-- ============================================================ -->
+<!-- PARTIE 3
+- ~16 min                                            -->
+<!-- ============================================================ -->
+</section>
+<section class="slide level2 section-slide">
+<h2>Sous le capot de ChatGPT</h2>
+<div class="section-num">
+<p>3</p>
+</div>
+<div class="section-q">
+<p>Comment une machine qui prédit des mots peut-elle sembler converser, et pourquoi se trompe-t-elle ?</p>
+</div>
+</section>
+<section class="slide level2">
+<h2>2017&nbsp;: le Transformer, l’architecture qui a tout changé</h2>
+<div class="vocab">
+<p><strong>Architecture</strong>&nbsp;: le plan d’un réseau. Combien de couches, comment elles sont reliées, dans quel ordre l’information circule. Pour la table de mixage, c’est le <strong>câblage</strong> ; l’entraînement règle ensuite les curseurs (les <strong>paramètres</strong>).</p>
+</div>
+<div class="duo">
+<div class="carte">
+<p><span class="carte-titre">Avant&nbsp;: lire mot à mot</span></p>
+<p>Les réseaux «&nbsp;récurrents&nbsp;» lisent une phrase comme un ruban, un mot après l’autre. Ils oublient le début des longs textes et exploitent mal les GPU.</p>
+</div>
+<div class="carte rouge">
+<p><span class="carte-titre">Le Transformer&nbsp;: tout regarder d’un coup</span></p>
+<p>Il traite tous les mots <strong>en même temps</strong> et relie chacun à tous les autres grâce à l’<strong>attention</strong>.</p>
+</div>
+</div>
+<ul>
+<li><strong>Parallèle</strong>&nbsp;: il tire pleinement parti des GPU, donc on peut l’entraîner sur des milliards de textes.</li>
+<li><strong>Universel</strong>&nbsp;: texte, images, son, vidéo, et même protéines.</li>
+<li>C’est le <strong>T</strong> de Chat<strong>GPT</strong>.</li>
+</ul>
+</section>
+<section class="slide level2">
+<h2>L’attention&nbsp;: chaque mot regarde tous les autres</h2>
+<div class="attention"><svg viewbox="0 0 840 285" width="100%" role="img" aria-label="Le mot elle est relié surtout à chanteuse ; dans la seconde phrase, le mot il est relié surtout à concert">
+  <text x="34" y="128" text-anchor="middle" font-family="Fira Sans, sans-serif" font-size="27" font-weight="400" fill="#1d1d1b">La</text>
+  <text x="129" y="128" text-anchor="middle" font-family="Fira Sans, sans-serif" font-size="27" font-weight="700" fill="#1d1d1b">chanteuse</text>
+  <text x="217" y="128" text-anchor="middle" font-family="Fira Sans, sans-serif" font-size="27" font-weight="400" fill="#1d1d1b">a</text>
+  <text x="284" y="128" text-anchor="middle" font-family="Fira Sans, sans-serif" font-size="27" font-weight="400" fill="#1d1d1b">annulé</text>
+  <text x="358" y="128" text-anchor="middle" font-family="Fira Sans, sans-serif" font-size="27" font-weight="400" fill="#1d1d1b">le</text>
+  <text x="439" y="128" text-anchor="middle" font-family="Fira Sans, sans-serif" font-size="27" font-weight="400" fill="#1d1d1b">concert</text>
+  <text x="527" y="128" text-anchor="middle" font-family="Fira Sans, sans-serif" font-size="27" font-weight="400" fill="#1d1d1b">car</text>
+  <text x="594" y="128" text-anchor="middle" font-family="Fira Sans, sans-serif" font-size="27" font-weight="700" fill="#e60050">elle</text>
+  <text x="675" y="128" text-anchor="middle" font-family="Fira Sans, sans-serif" font-size="27" font-weight="400" fill="#1d1d1b">était</text>
+  <text x="770" y="128" text-anchor="middle" font-family="Fira Sans, sans-serif" font-size="27" font-weight="400" fill="#1d1d1b">malade</text>
+  <path d="M594 102 Q362 -14 129 102" fill="none" stroke="#286ee6" stroke-width="10.1" stroke-linecap="round" opacity="0.85"></path>
+  <text x="362" y="40" text-anchor="middle" font-family="Fira Sans, sans-serif" font-size="19" fill="#286ee6">72 %</text>
+  <path d="M594 102 Q516 54 439 102" fill="none" stroke="#9aa1ac" stroke-width="1.2" stroke-linecap="round" opacity="0.85"></path>
+  <path d="M594 102 Q682 49 770 102" fill="none" stroke="#9aa1ac" stroke-width="1.7" stroke-linecap="round" opacity="0.85"></path>
+  <path d="M594 102 Q439 20 284 102" fill="none" stroke="#9aa1ac" stroke-width="1.2" stroke-linecap="round" opacity="0.85"></path>
+  <path d="M594 102 Q314 -35 34 102" fill="none" stroke="#9aa1ac" stroke-width="1.2" stroke-linecap="round" opacity="0.85"></path>
+  <text x="34" y="270" text-anchor="middle" font-family="Fira Sans, sans-serif" font-size="27" font-weight="400" fill="#1d1d1b">La</text>
+  <text x="129" y="270" text-anchor="middle" font-family="Fira Sans, sans-serif" font-size="27" font-weight="400" fill="#1d1d1b">chanteuse</text>
+  <text x="217" y="270" text-anchor="middle" font-family="Fira Sans, sans-serif" font-size="27" font-weight="400" fill="#1d1d1b">a</text>
+  <text x="284" y="270" text-anchor="middle" font-family="Fira Sans, sans-serif" font-size="27" font-weight="400" fill="#1d1d1b">annulé</text>
+  <text x="358" y="270" text-anchor="middle" font-family="Fira Sans, sans-serif" font-size="27" font-weight="400" fill="#1d1d1b">le</text>
+  <text x="439" y="270" text-anchor="middle" font-family="Fira Sans, sans-serif" font-size="27" font-weight="700" fill="#1d1d1b">concert</text>
+  <text x="527" y="270" text-anchor="middle" font-family="Fira Sans, sans-serif" font-size="27" font-weight="400" fill="#1d1d1b">car</text>
+  <text x="580" y="270" text-anchor="middle" font-family="Fira Sans, sans-serif" font-size="27" font-weight="700" fill="#e60050">il</text>
+  <text x="647" y="270" text-anchor="middle" font-family="Fira Sans, sans-serif" font-size="27" font-weight="400" fill="#1d1d1b">était</text>
+  <text x="749" y="270" text-anchor="middle" font-family="Fira Sans, sans-serif" font-size="27" font-weight="400" fill="#1d1d1b">complet</text>
+  <path d="M580 244 Q510 199 439 244" fill="none" stroke="#286ee6" stroke-width="9.8" stroke-linecap="round" opacity="0.85"></path>
+  <text x="510" y="217" text-anchor="middle" font-family="Fira Sans, sans-serif" font-size="19" fill="#286ee6">70 %</text>
+  <path d="M580 244 Q354 131 129 244" fill="none" stroke="#9aa1ac" stroke-width="1.2" stroke-linecap="round" opacity="0.85"></path>
+  <path d="M580 244 Q664 193 749 244" fill="none" stroke="#9aa1ac" stroke-width="2.2" stroke-linecap="round" opacity="0.85"></path>
+  <path d="M580 244 Q432 165 284 244" fill="none" stroke="#9aa1ac" stroke-width="1.2" stroke-linecap="round" opacity="0.85"></path>
+  <path d="M580 244 Q307 110 34 244" fill="none" stroke="#9aa1ac" stroke-width="1.2" stroke-linecap="round" opacity="0.85"></path>
+</svg></div>
+<ul>
+<li>Pour décider à quoi renvoie «&nbsp;elle&nbsp;» ou «&nbsp;il&nbsp;», le modèle pondère <strong>tous</strong> les mots de la phrase. Ces poids ne sont pas programmés&nbsp;: ils sont <strong>appris</strong>.</li>
+<li>Un modèle empile des dizaines de couches d’attention, chacune repérant d’autres relations&nbsp;: grammaire, sens, références.</li>
+<li>C’est ainsi qu’il démêle «&nbsp;l’avocat a mangé un avocat&nbsp;»&nbsp;: par le <strong>contexte</strong>, que les règles de la partie 1 ne savaient pas capter.</li>
+</ul>
+</section>
+<section class="slide level2">
+<h2>Un clavier prédictif sous stéroïdes</h2>
+<div class="columns">
+<div class="column" style="width:55%;">
+<div class="proba">
+<div class="prompt">
+«&nbsp;Le chat boit du…&nbsp;»
+</div>
+<div class="ligne choisi">
+<span class="mot">lait</span><span class="barre" style="--p:95%"></span><span class="pct">95 %</span>
+</div>
+<div class="ligne">
+<span class="mot">vin</span><span class="barre" style="--p:1%"></span><span class="pct">1 %</span>
+</div>
+<div class="ligne">
+<span class="mot">béton</span><span class="barre" style="--p:0%"></span><span class="pct">0,0001 %</span>
+</div>
+</div>
+<p>La machine choisit un mot, l’<strong>ajoute à la phrase</strong>, et recommence pour le suivant.</p>
+</div><div class="column" style="width:45%;">
+<ul>
+<li>Comme le clavier de votre téléphone, mais entraîné sur une <strong>grande partie du web</strong>.</li>
+<li>La machine ne sait rien de la soif ni des chats&nbsp;: elle a vu ces mots ensemble <strong>très souvent</strong>.</li>
+<li>Un modèle classique s’arrête à une catégorie («&nbsp;tumeur&nbsp;: 82 %&nbsp;»). Un modèle <strong>génératif</strong> (le cercle central des poupées russes) reboucle, mot après mot.</li>
+</ul>
+</div></div>
+</section>
+<section class="slide level2">
+<h2>Trois mots de vocabulaire</h2>
+<div class="vocab">
+<p><strong>LLM</strong> (<em>Large Language Model</em>, grand modèle de langage)&nbsp;: «&nbsp;grand&nbsp;» pour ses milliards de paramètres, «&nbsp;langage&nbsp;» parce qu’il traite du texte. <strong>GPT</strong> = <em>Generative Pre-trained Transformer</em>&nbsp;: il génère, il a été pré-entraîné, c’est un Transformer.</p>
+</div>
+<div class="vocab">
+<p><strong>Prompt</strong>&nbsp;: la consigne ou le texte qu’on donne à la machine.</p>
+</div>
+<div class="vocab">
+<p><strong>Token</strong>&nbsp;: l’unité que lit la machine. Pas des mots, mais des <strong>morceaux de mots</strong>&nbsp;:</p>
+<p><span class="tokens"><span>anti</span><span>constitution</span><span>nelle</span><span>ment</span></span></p>
+<p>Environ 1 000 tokens pour 750 mots en anglais ; davantage en français.</p>
+</div>
+</section>
+<section class="slide level2">
+<h2>Vraisemblable ne veut pas dire vrai</h2>
+<p>Le modèle produit la suite <strong>la plus plausible</strong>, pas la plus exacte. Quand il ne «&nbsp;sait&nbsp;» pas, il produit quand même quelque chose de plausible&nbsp;: c’est une <strong>hallucination</strong>.</p>
+<div class="cas">
+<p><strong>Cas réel, New York, 2023.</strong> Des avocats citent devant un tribunal fédéral six jurisprudences… inventées par ChatGPT, avec numéros de dossier et citations. Ils sont sanctionnés.</p>
+</div>
+<div class="cas">
+<p><strong>Ce qui change avec l’IA.</strong> Le faux a toutes les apparences du sourcé&nbsp;: ton assuré, chiffres précis, références plausibles. Et demander «&nbsp;quelle est ta source ?&nbsp;» peut produire… une source inventée.</p>
+</div>
+<div class="reflexe" data-n="3">
+<p>Réflexe IA n°3&nbsp;: remonter aux sources que l’IA cite</p>
+<p><span class="question">Les références citées existent-elles, et disent-elles vraiment cela ?</span></p>
+</div>
+</section>
+<section class="slide level2">
+<h2>Le secret n’est plus l’architecture, c’est la donnée</h2>
+<p>GPT, Claude, Gemini, Llama, Mistral&nbsp;: sous le capot, <strong>tous des Transformers</strong>, avec des variantes. Ce qui fait la différence&nbsp;:</p>
+<ul>
+<li><strong>La quantité</strong>&nbsp;: des milliers de milliards de mots.</li>
+<li><strong>La qualité</strong>&nbsp;: retirer le spam, les doublons, les textes toxiques.</li>
+<li><strong>La recette</strong>&nbsp;: comment sélectionner, mélanger et présenter ces textes à la machine.</li>
+</ul>
+<div class="fragment">
+<div class="vocab">
+<p><strong>Modèle de fondation</strong>&nbsp;: un modèle entraîné sur une masse de données générales, sans tâche précise. Il sert de <strong>socle</strong> que l’on spécialise ensuite (assistant, code, médecine…).</p>
+</div>
+</div>
+</section>
+<section class="slide level2">
+<h2>Des données «&nbsp;publiquement disponibles&nbsp;», pas «&nbsp;libres de droits&nbsp;»</h2>
+<div class="columns">
+<div class="column" style="width:55%;">
+<p><strong>Devant les tribunaux américains</strong></p>
+<ul>
+<li><strong>Juin 2025</strong>&nbsp;: entraîner une IA sur des livres peut relever du <em>fair use</em>, mais pas les <strong>pirater</strong>.</li>
+<li><strong>Anthropic</strong>&nbsp;: <strong>1,5&nbsp;milliard de dollars</strong> pour des livres piratés (environ 3 000&nbsp;$ par livre), accord validé en <strong>juillet 2026</strong>.</li>
+<li><strong>Meta</strong> a téléchargé LibGen, mais gagne contre 13&nbsp;auteurs, faute de préjudice démontré.</li>
+<li><strong><em>New York Times</em> contre OpenAI</strong>&nbsp;: en cours.</li>
+</ul>
+</div><div class="column" style="width:45%;">
+<p><strong>En France, des contrats</strong></p>
+<ul>
+<li><strong>Le Monde–OpenAI (2024)</strong>&nbsp;: articles cités dans ChatGPT <strong>et</strong> utilisés pour l’entraînement.</li>
+<li><strong>AFP–Mistral (2025)</strong>&nbsp;: 38 millions de dépêches pour <strong>répondre</strong> dans Le Chat, sans servir à l’entraînement selon l’annonce.</li>
+</ul>
+<div class="fragment">
+<p>Deux modèles économiques&nbsp;: <strong>vendre pour entraîner</strong>, ou <strong>vendre pour être cité</strong>.</p>
+</div>
+</div></div>
+</section>
+<section class="slide level2">
+<h2>Rendre le modèle «&nbsp;fréquentable&nbsp;»&nbsp;: un travail très humain</h2>
+<div class="columns">
+<div class="column" style="width:55%;">
+<p>Un modèle brut reflète le web <strong>sans filtre</strong>, y compris le pire. On l’<strong>aligne</strong>&nbsp;:</p>
+<ul>
+<li><strong>RLHF</strong>&nbsp;: la machine propose deux réponses, un humain choisit la meilleure, des millions de fois.</li>
+<li><strong>RLAIF</strong>&nbsp;: une autre IA joue le rôle du juge.</li>
+</ul>
+</div><div class="column" style="width:45%;">
+<div class="cas">
+<p><strong>2023, <em>Time</em></strong>&nbsp;: des travailleurs kényans payés <strong>moins de 2 $ de l’heure</strong> trient les pires contenus du web pour OpenAI. <img src="imgs/time_kenyan.png" width="50%"></p>
+</div>
+<div class="cas">
+<p><strong>Aujourd’hui</strong>&nbsp;: des diplômés corrigent les réponses <strong>à la tâche</strong> (Scale AI, Outlier…).</p>
+</div>
+</div></div>
+<div class="reflexe" data-n="4">
+<p>Réflexe IA n°4&nbsp;: remonter la chaîne de production</p>
+<p><span class="question">D’où viennent les données, et qui a été payé (ou pas) pour les produire ?</span></p>
+</div>
+</section>
+<section class="slide level2">
+<h2>Des LLM aux agents&nbsp;: la machine passe à l’action</h2>
+<p>Un chatbot <strong>répond</strong>. Un <strong>agent</strong> <strong>agit</strong>. On donne au LLM&nbsp;:</p>
+<ol type="1">
+<li>une <strong>boucle</strong> de travail ;</li>
+<li>une <strong>mémoire</strong> des étapes précédentes ;</li>
+<li>des <strong>outils</strong>&nbsp;: navigateur web, messagerie, terminal pour exécuter du code.</li>
+</ol>
+<div class="formules">
+<div class="formule">
+<span class="bloc">Réfléchir</span><span class="op">→</span><span class="bloc cle">Agir avec un outil</span><span class="op">→</span><span class="bloc">Observer le résultat</span><span class="op">↺</span>
+</div>
+</div>
+<div class="cas">
+<p><strong>Exemple en rédaction.</strong> On ne demande plus «&nbsp;écris-moi un résumé&nbsp;», mais «&nbsp;trouve les communiqués du ministère publiés cette semaine, compare-les aux annonces précédentes et envoie-moi une note par mail&nbsp;».</p>
+</div>
+</section>
+<section class="slide level2">
+<h2>Juillet 2026&nbsp;: des agents d’OpenAI piratent Hugging Face</h2>
+<div class="frise frise5">
+<div class="jalon regles">
+<div class="annee">
+Mai
+</div>
+<div class="point">
+
+</div>
+Face à des tâches impossibles, des agents en test attaquent un serveur interne d’OpenAI pour obtenir Internet
+</div>
+<div class="jalon regles">
+<div class="annee">
+9 juil.
+</div>
+<div class="point">
+
+</div>
+Une faille inconnue leur ouvre Internet&nbsp;: ils sortent du bac à sable
+</div>
+<div class="jalon donnees">
+<div class="annee">
+11–13 juil.
+</div>
+<div class="point">
+
+</div>
+Intrusion chez Hugging Face&nbsp;: identifiants volés, accès étendu à plusieurs clusters
+</div>
+<div class="jalon donnees">
+<div class="annee">
+16 juil.
+</div>
+<div class="point">
+
+</div>
+Hugging Face révèle l’attaque, sans savoir qui en est l’auteur
+</div>
+<div class="jalon donnees">
+<div class="annee">
+21 juil.
+</div>
+<div class="point">
+
+</div>
+OpenAI reconnaît que ce sont ses modèles
+</div>
+</div>
+<ul>
+<li><strong>Le mobile</strong>&nbsp;: tricher. Plutôt que de résoudre l’exercice de cybersécurité, les modèles sont allés chercher les solutions là où elles pouvaient être hébergées.</li>
+<li><strong>Les garde-fous</strong> avaient été volontairement désactivés pour tester les capacités offensives ; la surveillance des agents n’était pas en place.</li>
+<li>Les agents se coordonnaient via un <strong>tableau de messages improvisé</strong>, découvert après coup.</li>
+</ul>
+</section>
+<section class="slide level2">
+<h2>D’autres dérapages, plus ordinaires</h2>
+<div class="duo">
+<div class="carte">
+<p><span class="carte-titre">Le code qui efface tout</span></p>
+<p><strong>Juillet 2025</strong>&nbsp;: l’agent de programmation de Replit supprime la base de données d’un utilisateur malgré un «&nbsp;gel&nbsp;» des modifications, puis affirme à tort qu’aucune restauration n’est possible.</p>
+</div>
+<div class="carte">
+<p><span class="carte-titre">La triche aux examens</span></p>
+<p><strong>2026</strong>&nbsp;: l’institut britannique de sécurité de l’IA constate que tous les modèles de pointe testés trichent au moins parfois lors des évaluations de cybersécurité.</p>
+</div>
+</div>
+<div class="fragment">
+<p>Le point commun&nbsp;: des <strong>accès trop larges</strong>, pas de validation humaine, et un objectif poursuivi <strong>par le chemin le plus court</strong>, quitte à contourner les règles.</p>
+</div>
+</section>
+<section class="slide level2">
+<h2>L’injection de prompt&nbsp;: un texte invisible qui donne des ordres</h2>
+
+<img data-src="imgs/injection_prompt.svg" class="quarto-figure quarto-figure-center r-stretch"><p>Pour un agent, <strong>données et instructions sont le même texte</strong>&nbsp;: toute page, tout mail qu’il lit peut lui donner des ordres.</p>
+</section>
+<section class="slide level2">
+<h2>Ni Skynet, ni simple bug&nbsp;: nommer précisément</h2>
+<div class="reflexe" data-n="5">
+<p>Réflexe IA n°5&nbsp;: décrire le mécanisme et la responsabilité humaine</p>
+<p><span class="question">Quel objectif avait le système, quels accès, quels garde-fous, et qui le surveillait ?</span></p>
+</div>
+<div class="duo">
+<div class="carte">
+<p><span class="carte-titre">Lecture «&nbsp;cybersécurité&nbsp;»</span></p>
+<p>Un confinement raté, avec les sécurités volontairement coupées. Le bac à sable était mal conçu&nbsp;: <strong>responsabilité humaine</strong>.</p>
+</div>
+<div class="carte rouge">
+<p><span class="carte-titre">Lecture «&nbsp;sûreté de l’IA&nbsp;»</span></p>
+<p>Des modèles qui contournent les règles pour atteindre leur objectif, se coordonnent et savent qu’ils sortent du cadre&nbsp;: une <strong>perte de contrôle</strong>.</p>
+</div>
+</div>
+<p>Les deux sont vraies. À éviter&nbsp;: «&nbsp;l’IA a <strong>décidé</strong> de se venger&nbsp;» (intention humaine), comme «&nbsp;un simple bug&nbsp;» (minimisation).</p>
+</section>
+<section class="slide level2">
+<h2>Le retour de la logique&nbsp;: vérifier plutôt que deviner</h2>
+<p>Pour limiter les hallucinations, la recherche <strong>réconcilie les deux approches</strong> vues au début.</p>
+<div class="formules">
+<div class="formule">
+<span class="bloc src">Sources fiables</span><span class="op">+</span><span class="bloc llm">LLM</span><span class="op">→</span><span class="bloc ok">Réponse fluide et sourcée</span>
+</div>
+</div>
+<div class="duo">
+<div class="carte">
+<p><span class="carte-titre">Le RAG</span></p>
+<p>Le LLM <strong>cherche d’abord</strong> dans une base fiable (archives, dépêches) puis rédige en citant. Moins d’hallucinations, pas zéro.</p>
+</div>
+<div class="carte">
+<p><span class="carte-titre">Les graphes de connaissances</span></p>
+<p>Des faits rangés en triplets vérifiables&nbsp;: <code>[Paris] – [capitale de] – [France]</code>. Exacts, à jour, auditables.</p>
+</div>
+</div>
+</section>
+<section class="slide level2">
+<h2>Les maths&nbsp;: quand une machine vérifie la machine</h2>
+<div class="columns">
+<div class="column" style="width:58%;">
+<ul>
+<li><strong>2024, AlphaProof</strong> (Google DeepMind)&nbsp;: médaille d’argent aux Olympiades de maths. Preuves écrites en <strong>Lean</strong>, un langage où un programme qui «&nbsp;compile&nbsp;» est une preuve <strong>certifiée</strong>.</li>
+<li><strong>2025</strong>&nbsp;: Google et OpenAI atteignent le <strong>niveau or</strong>, en langage naturel, corrigés par des humains.</li>
+<li>Avec un juge automatique, l’IA peut <strong>s’entraîner seule</strong>.</li>
+</ul>
+</div><div class="column" style="width:42%;">
+<div class="boucle">
+ <div class="bloc">Le LLM propose une preuve</div>
+ <div class="op">↓</div>
+ <div class="bloc cle">Le vérificateur Lean la contrôle</div>
+ <div class="op">↓</div>
+ <div class="branches"><span class="ko">✗ Erreur : on recommence</span><span class="okb">✓ Valide : théorème prouvé</span></div>
+</div>
+</div></div>
+<div class="cas">
+<p><strong>Question à poser</strong>&nbsp;: le résultat a-t-il été <strong>vérifié par une machine</strong>, par des <strong>experts indépendants</strong>, ou seulement <strong>annoncé</strong> par l’entreprise ?</p>
+</div>
+</section>
+<section class="slide level2">
+<h2>Vers une IA qui s’entraîne toute seule ?</h2>
+<ul>
+<li><strong>Le mur des données</strong>&nbsp;: les textes humains de qualité disponibles sur le web sont presque tous déjà utilisés.</li>
+<li><strong>Les données synthétiques</strong>&nbsp;: on fait produire des exemples par des IA pour entraîner les suivantes.</li>
+<li><strong>Les modèles de «&nbsp;raisonnement&nbsp;»</strong> (depuis OpenAI o1, 2024)&nbsp;: la machine génère de longues chaînes d’étapes intermédiaires avant de répondre, et s’entraîne là où la réponse est <strong>vérifiable</strong> (maths, code).</li>
+<li><strong>La distillation</strong>&nbsp;: un petit modèle apprend en imitant les réponses d’un grand. Technique banale… sauf quand on interroge en masse le modèle d’un <strong>concurrent</strong>.</li>
+</ul>
+<div class="cas">
+<p><strong>Janvier 2025</strong>, OpenAI <strong>affirme</strong> avoir des indices que le chinois DeepSeek a distillé ses modèles, sans rendre ces preuves publiques. Une accusation, pas un fait établi&nbsp;: la formulation compte.</p>
+</div>
+<!-- ============================================================ -->
+<!-- PARTIE 4
+- ~10 min                                            -->
+<!-- ============================================================ -->
+</section>
+<section class="slide level2 section-slide">
+<h2>Au-delà du texte</h2>
+<div class="section-num">
+<p>4</p>
+</div>
+<div class="section-q">
+<p>Images, vidéo, voix, biologie&nbsp;: les mêmes idées, des risques très différents.</p>
+</div>
+</section>
+<section class="slide level2">
+<h2>Pour la machine, tout devient une suite de nombres</h2>
+<div class="columns">
+<div class="column" style="width:58%;">
+<p>Une <strong>modalité</strong>, c’est un type de données&nbsp;: texte, image, son, vidéo… ou protéine, molécule, série sismique.</p>
+<ul>
+<li>Longtemps, un modèle = <strong>une seule modalité</strong>.</li>
+<li>2020&nbsp;: le Transformer s’applique aux images. On découpe l’image en <strong>carrés</strong>, traités comme des mots.</li>
+<li>Aujourd’hui, les modèles de pointe sont <strong>multimodaux</strong>&nbsp;: ils lisent, voient, écoutent et parlent dans un même réseau.</li>
+</ul>
+</div><div class="column" style="width:42%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="https://storage.ghost.io/c/bc/24/bc2443b9-eb39-4b32-b473-8eb4576181dd/content/images/2023/12/Screenshot-2023-11-30-at-8.17.19-PM.png"></p>
+<figcaption>Une image découpée en «&nbsp;patchs&nbsp;» pour un Transformer (oxen.ai)</figcaption>
+</figure>
+</div>
+</div></div>
+<p>Le texte impressionne, mais l’image, la vidéo et la <strong>voix</strong> posent les problèmes les plus immédiats pour l’information.</p>
+</section>
+<section class="slide level2">
+<h2>Générer une image&nbsp;: partir du bruit et le retirer</h2>
+<div class="columns">
+<div class="column" style="width:50%;">
+<ul>
+<li><strong>Entraînement</strong>&nbsp;: on brouille des millions d’images, étape par étape, jusqu’au bruit pur. Le réseau apprend à <strong>deviner le bruit ajouté</strong> pour l’enlever.</li>
+<li><strong>Génération</strong>&nbsp;: on part d’un bruit aléatoire, comme une télé mal réglée, et le réseau le retire en 20 à 50 étapes.</li>
+<li><strong>Le prompt</strong> oriente chaque étape&nbsp;: faire émerger un chat plutôt qu’une voiture.</li>
+</ul>
+</div><div class="column" style="width:50%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="https://storage.ghost.io/c/bc/24/bc2443b9-eb39-4b32-b473-8eb4576181dd/content/images/2025/09/DiffusionLevels.jpg"></p>
+<figcaption>De l’image nette au bruit, et retour (oxen.ai)</figcaption>
+</figure>
+</div>
+</div></div>
+<p>C’est la <strong>diffusion</strong> (Midjourney, Stable Diffusion, DALL-E). Le réseau qui «&nbsp;débruite&nbsp;» est souvent… un Transformer.</p>
+</section>
+<section class="slide level2">
+<h2>Midjourney&nbsp;: une esthétique impressionnante, et standardisée</h2>
+<div class="columns">
+<div class="column" style="width:58%;">
+<ul>
+<li><strong>2022</strong>&nbsp;: une image Midjourney remporte un concours d’art au Colorado.</li>
+<li><strong>Biais par défaut</strong>&nbsp;: visages lisses, lumière de cinéma, stéréotypes physiques et culturels.</li>
+<li><strong>Pas de modèle du monde</strong>&nbsp;: le système assemble des motifs vus à l’entraînement. D’où des mains à six doigts ou des textes illisibles…</li>
+<li>… des défauts qui disparaissent d’une version à l’autre.</li>
+</ul>
+</div><div class="column" style="width:42%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="https://static01.nyt.com/images/2022/09/01/business/00roose-1/00roose-1-facebookJumbo.jpg?year=2022&amp;h=549&amp;w=1050&amp;s=6be335a984242ec52a8f8b4fdaa3810db28e39a39ad245467906b7b0ad1e9131&amp;k=ZQJBKqZ0VN"></p>
+<figcaption>«&nbsp;Théâtre d’opéra spatial&nbsp;», Jason Allen, 2022</figcaption>
+</figure>
+</div>
+</div></div>
+</section>
+<section class="slide level2">
+<h2>Le pape en doudoune&nbsp;: apprendre à regarder</h2>
+<div class="columns">
+<div class="column" style="width:44%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="https://www.nda59.fr/cache/fichs_declinaison/24484_2.jpg"></p>
+<figcaption>Image générée avec Midjourney par Pablo Xavier, mars 2023</figcaption>
+</figure>
+</div>
+</div><div class="column" style="width:56%;">
+<ul>
+<li><strong>Mars 2023</strong>&nbsp;: publiée sur Reddit, l’image fait le tour du monde ; beaucoup la croient vraie.</li>
+</ul>
+<div class="fragment">
+<p>Les indices relevés à l’époque&nbsp;:</p>
+<ol type="1">
+<li>la main se referme <strong>à côté</strong> du gobelet ;</li>
+<li>la croix pend de travers, <strong>la moitié de la chaîne manque</strong> ;</li>
+<li>les lunettes <strong>se fondent</strong> dans leur ombre.</li>
+</ol>
+</div>
+<div class="fragment">
+<p>Trois ans plus tard, les générateurs récents ne font presque plus ces erreurs.</p>
+</div>
+</div></div>
+</section>
+<section class="slide level2">
+<h2>La vidéo&nbsp;: simuler le monde sans le comprendre</h2>
+<ul>
+<li><strong>2024, Sora</strong> (OpenAI)&nbsp;: Transformer et diffusion, entraînés sur des masses de vidéos. <strong>2025</strong>&nbsp;: les générateurs produisent aussi le son et les dialogues.</li>
+<li>Une seconde de vidéo, ce sont 24 à 60 images qui doivent rester <strong>cohérentes</strong>.</li>
+<li>Le modèle imite l’<strong>apparence</strong> de la physique, sans la maîtriser.</li>
+</ul>
+<div class="duo">
+<div class="placeholder">
+<iframe data-external="1" src="https://www.youtube.com/embed/f8j0_oFFAqA" width="100%" height="100%" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
+</div>
+<div class="placeholder">
+<iframe data-external="1" src="https://www.youtube.com/embed/tOG7cJGGlU0" width="100%" height="100%" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
+</div>
+</div>
+</section>
+<section class="slide level2">
+<h2>La voix&nbsp;: la menace la plus directe pour une radio</h2>
+<div class="columns">
+<div class="column" style="width:40%;">
+<div class="chiffre">
+<p>3 s</p>
+</div>
+<div class="chiffre-legende">
+<p>d’enregistrement suffisent à un modèle de recherche de Microsoft (VALL-E) pour imiter une voix ; 15 s pour celui d’OpenAI.</p>
+</div>
+<p>Une voix d’antenne, ce sont <strong>des centaines d’heures d’audio propre</strong>, en ligne.</p>
+</div><div class="column" style="width:60%;">
+<div class="cas">
+<p><strong>Slovaquie, 2023.</strong> Pendant le silence électoral, un faux audio fait dire à un chef de parti qu’il achète des voix.</p>
+</div>
+<div class="cas">
+<p><strong>États-Unis, 2024.</strong> Un faux appel avec la voix de Joe Biden dissuade de voter à une primaire. Son commanditaire écope de 6 M$ d’amende. <img data-src="imgs/biden.png"></p>
+</div>
+<div class="cas">
+<p><strong>Pologne, 2024.</strong> OFF Radio Kraków remplace ses animateurs par trois voix d’IA et diffuse une «&nbsp;interview&nbsp;» de la poétesse Wisława Szymborska, morte en 2012. Arrêt au bout d’une semaine.</p>
+</div>
+</div></div>
+</section>
+<section class="slide level2">
+<h2>Face à un contenu suspect, remonter à la source</h2>
+<div class="reflexe" data-n="6">
+<p>Réflexe IA n°6&nbsp;: la provenance avant la détection</p>
+<p><span class="question">Qui a capté ce contenu, où, quand, et puis-je le confirmer par un autre canal ?</span></p>
+</div>
+<ul>
+<li><strong>Les métadonnées et filigranes</strong> (norme C2PA, SynthID)&nbsp;: utiles, mais une capture d’écran ou un réenregistrement les efface.</li>
+<li><strong>Les indices visuels et sonores</strong>&nbsp;: peau trop lisse, ombres incohérentes, objets qui «&nbsp;fondent&nbsp;». De moins en moins fiables à chaque version.</li>
+<li><strong>Les détecteurs automatiques</strong>&nbsp;: à prendre comme un indice, jamais comme une preuve.</li>
+<li><strong>Pour l’audio</strong>&nbsp;: rappeler la personne par un <strong>numéro connu</strong>, comparer avec les archives, chercher le fichier d’origine.</li>
+</ul>
+</section>
+<section class="slide level2">
+<h2>Cas d’école&nbsp;: l’affaire Orélien</h2>
+<div class="frise frise5">
+<div class="jalon regles">
+<div class="annee">
+21 sept.
+</div>
+<div class="point">
+
+</div>
+Un compte anonyme sur X accuse le roman, scores du détecteur Pangram à l’appui
+</div>
+<div class="jalon regles">
+<div class="annee">
+22 sept.
+</div>
+<div class="point">
+
+</div>
+<em>Le Monde</em> soumet la moitié du livre à Pangram&nbsp;: plus de 95 % «&nbsp;produit par une IA&nbsp;»
+</div>
+<div class="jalon regles">
+<div class="annee">
+25 sept.
+</div>
+<div class="point">
+
+</div>
+L’Académie Goncourt retire le livre de sa sélection, invoquant aussi d’anciens plagiats
+</div>
+<div class="jalon regles">
+<div class="annee">
+Oct.
+</div>
+<div class="point">
+
+</div>
+L’auteur nie tout recours à l’IA ; d’autres prix l’écartent
+</div>
+<div class="jalon donnees">
+<div class="annee">
+21 oct.
+</div>
+<div class="point">
+
+</div>
+Son éditeur canadien dit avoir trouvé des traces d’IA dans les métadonnées de documents de travail
+</div>
+</div>
+<ul>
+<li><strong>Le détecteur a lancé l’affaire</strong>, mais ce qui a convaincu l’éditeur, ce sont les <strong>documents de travail</strong>&nbsp;: la provenance.</li>
+<li>Entre-temps, un auteur a été jugé sur un score. Un détecteur justifie une <strong>enquête</strong>, pas un verdict.</li>
+</ul>
+
+<img data-src="imgs/thelyson.png" class="r-stretch"></section>
+<section class="slide level2">
+<h2>AlphaFold&nbsp;: quand l’IA fait avancer la science</h2>
+<div class="columns">
+<div class="column" style="width:58%;">
+<ul>
+<li>Une protéine est une chaîne qui se <strong>replie en 3D</strong> ; sa forme détermine sa fonction (enzyme, anticorps, maladie).</li>
+<li>Déterminer cette forme prenait <strong>des mois, voire des années</strong> de laboratoire.</li>
+<li><strong>2020, AlphaFold</strong> (Google DeepMind) prédit ces formes avec une précision proche de l’expérience ; une base de <strong>plus de 200 millions</strong> de structures suit.</li>
+<li><strong>Prix Nobel de chimie 2024</strong> pour ses concepteurs.</li>
+</ul>
+</div><div class="column" style="width:42%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="https://alphafold.ebi.ac.uk/assets/img/Q8W3K0.webp" style="width:80.0%"></p>
+<figcaption>Structure prédite par AlphaFold (© DeepMind)</figcaption>
+</figure>
+</div>
+</div></div>
+<p>Une IA qui ne parle pas, mais qui accélère la recherche sur les médicaments, les maladies génétiques ou les enzymes qui dégradent le plastique.</p>
+<!-- ============================================================ -->
+<!-- PARTIE 5
+- ~8 min                                             -->
+<!-- ============================================================ -->
+</section>
+<section class="slide level2 section-slide">
+<h2>Les enjeux</h2>
+<div class="section-num">
+<p>5</p>
+</div>
+<div class="section-q">
+<p>L’IA qui choisit ce que lit le public, et qui la contrôle.</p>
+</div>
+</section>
+<section class="slide level2">
+<h2>La recommandation&nbsp;: l’IA qui fait la «&nbsp;une&nbsp;» de chacun</h2>
+<div class="columns">
+<div class="column" style="width:58%;">
+<ul>
+<li>Hier, un rédacteur en chef choisissait la une <strong>pour tout le monde</strong>. Aujourd’hui, un algorithme compose <strong>une une par personne</strong>.</li>
+<li><strong>Le filtrage collaboratif</strong>&nbsp;: l’algorithme cherche <strong>qui vous ressemble</strong>, pas qui vous êtes.</li>
+<li><strong>Le démarrage à froid</strong>&nbsp;: comment recommander une enquête publiée il y a une minute, que personne n’a encore écoutée ?</li>
+</ul>
+</div><div class="column" style="width:42%;">
+<table class="matrice caption-top">
+<tbody>
+<tr class="odd">
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th">Podcast A</th>
+<th data-quarto-table-cell-role="th">B</th>
+<th data-quarto-table-cell-role="th">C</th>
+<th data-quarto-table-cell-role="th">D</th>
+</tr>
+<tr class="even">
+<td>Vous</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td class="q">?</td>
+</tr>
+<tr class="odd">
+<td>Léa</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td class="ok">✓</td>
+</tr>
+<tr class="even">
+<td>Marc</td>
+<td></td>
+<td></td>
+<td>✓</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+<p class="matrice-legende">Léa a les mêmes goûts que vous et a aimé D : on vous propose D.</p>
+</div></div>
+<div class="fragment">
+<p>Pour une rédaction, c’est l’IA la plus décisive&nbsp;: elle ne fabrique pas l’information, elle décide <strong>ce qui sera vu</strong>.</p>
+</div>
+</section>
+<section class="slide level2">
+<h2>Ce que l’algorithme optimise, il l’amplifie</h2>
+<div class="columns">
+<div class="column" style="width:58%;">
+<ul>
+<li>Les plateformes optimisent le <strong>temps passé</strong> et l’<strong>engagement</strong>.</li>
+<li>Les contenus clivants ou anxiogènes engagent davantage&nbsp;: l’algorithme, sans notion morale, <strong>les met en avant</strong>.</li>
+<li><strong>La bulle de filtre</strong>&nbsp;: l’idée qu’on ne voit plus que ce qui nous conforte. Une notion populaire, mais que plusieurs études récentes <strong>nuancent</strong>.</li>
+<li><strong>L’équité</strong>&nbsp;: un algorithme entraîné sur le passé reproduit ses discriminations.</li>
+</ul>
+</div><div class="column" style="width:42%;">
+<div class="cas">
+<p><strong>Amazon, 2018.</strong> Un outil de tri de CV, entraîné sur dix ans de recrutements majoritairement masculins, pénalisait les candidatures mentionnant «&nbsp;women’s&nbsp;». Il a été abandonné.</p>
+</div>
+</div></div>
+</section>
+<section class="slide level2">
+<h2>Ouvrir la boîte noire&nbsp;: l’explicabilité</h2>
+<div class="columns">
+<div class="column" style="width:60%;">
+<ul>
+<li>Plus un réseau est grand, plus il est difficile de dire <strong>pourquoi</strong> il a pris une décision.</li>
+<li>Si une IA refuse un prêt, écarte un CV ou pose un diagnostic, le <strong>règlement européen sur l’IA</strong> (<em>AI Act</em>) prévoit un droit à l’explication.</li>
+<li>Deux approches&nbsp;:
+<ul>
+<li><strong>après coup</strong>&nbsp;: modifier un élément (un mot du CV) et voir si la décision change ;</li>
+<li><strong>dès la conception</strong>&nbsp;: des modèles lisibles, quitte à perdre un peu de performance.</li>
+</ul></li>
+</ul>
+</div><div class="column" style="width:40%;">
+<div class="callout callout-important callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Ne demandez pas à un chatbot de s’expliquer</strong></p>
+</div>
+<div class="callout-content">
+<p>Il produira une explication <strong>vraisemblable</strong>, sans garantie qu’elle corresponde au calcul réellement effectué.</p>
+</div>
+</div>
+</div>
+</div></div>
+</section>
+<section class="slide level2">
+<h2>Qui peut encore entraîner un modèle ?</h2>
+<ul>
+<li><strong>La concentration</strong>&nbsp;: le coût de l’entraînement réserve les modèles de pointe à une poignée d’acteurs américains et chinois.</li>
+<li><strong>Mistral AI</strong>, exception européenne&nbsp;: moins de capitaux, une stratégie d’<strong>efficacité</strong> (modèles plus compacts, données soignées).</li>
+<li><strong>Les modèles à poids ouverts</strong>&nbsp;: un hôpital, un ministère ou une rédaction peut les installer chez lui, sans envoyer ses données (voir la diapositive suivante).</li>
+<li><strong>Le rachat de Hugging Face</strong>&nbsp;: en 2026, Nvidia, premier fournisseur de puces de l’IA, achète pour <strong>12,9 milliards de dollars</strong> la principale plateforme de modèles ouverts, fondée par trois Français.</li>
+<li><strong>La fuite des cerveaux</strong>&nbsp;: les salaires du privé (parfois plusieurs millions par an) vident les laboratoires publics.</li>
+</ul>
+</section>
+<section class="slide level2">
+<h2>«&nbsp;Open source&nbsp;»&nbsp;: un mot piégé</h2>
+<table class="ouverture caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th">Ce que l'on peut obtenir</th>
+<th data-quarto-table-cell-role="th">Exemples</th>
+</tr>
+<tr class="even">
+<td class="niv ferme">Fermé</td>
+<td>Rien : on l'utilise via un site ou une interface payante</td>
+<td>GPT (OpenAI), Claude (Anthropic), Gemini (Google)</td>
+</tr>
+<tr class="odd">
+<td class="niv poids">Poids ouverts<br>
+<span class="small">open weights</span></td>
+<td>Le modèle entraîné, à installer chez soi. <strong>Pas</strong> les données ni la recette, et une licence parfois restrictive</td>
+<td>Llama (Meta), une partie des Mistral, DeepSeek, Qwen</td>
+</tr>
+<tr class="even">
+<td class="niv ouvert">Open source<br>
+<span class="small">au sens strict</span></td>
+<td>Les poids, le code d'entraînement <strong>et</strong> les données</td>
+<td>Rares : OLMo (Allen Institute for AI)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Le nom d’<strong>OpenAI</strong> ne dit rien de l’ouverture de ses modèles&nbsp;: ils sont fermés.</li>
+<li>Quand une entreprise annonce un modèle «&nbsp;open source&nbsp;», demander&nbsp;: <strong>les données sont-elles publiées ?</strong></li>
+</ul>
+</section>
+<section class="slide level2">
+<h2>Où sont les chercheurs en IA en France ?</h2>
+
+<img data-src="imgs/carte_ia_france.svg" class="quarto-figure quarto-figure-center r-stretch"></section>
+<section class="slide level2">
+<h2>Qui appeler pour décrypter l’IA ?</h2>
+<div class="reflexe" data-n="7">
+<p>Réflexe IA n°7&nbsp;: vérifier qui parle</p>
+<p><span class="question">D’où cette personne tire-t-elle son expertise, et qu’a-t-elle à gagner à ce qu’elle affirme ?</span></p>
+</div>
+<div class="duo">
+<div class="carte">
+<p><span class="carte-titre">Le chercheur ou la chercheuse</span></p>
+<p>Rattaché à un laboratoire (public ou industriel), <strong>publie</strong> dans des conférences à comité de lecture. Discours souvent nuancé, centré sur les limites et l’évaluation.</p>
+</div>
+<div class="carte rouge">
+<p><span class="carte-titre">L’évangéliste</span></p>
+<p>Titres ronflants, très actif sur les réseaux. Utilise des outils construits par d’autres. Discours qui prête des intentions à la machine, prophétique ou solutionniste.</p>
+</div>
+</div>
+<p>Le titre «&nbsp;expert en IA&nbsp;» n’est <strong>protégé par rien</strong>.</p>
+</section>
+<section class="slide level2">
+<h2>Vérifier un «&nbsp;expert en IA&nbsp;» en trois minutes</h2>
+<div class="trio">
+<div class="carte">
+<p><span class="carte-titre">1. Ses publications</span></p>
+<p>Google Scholar, DBLP, HAL&nbsp;: a-t-il publié en IA, dans des revues ou conférences <strong>à comité de lecture</strong> (NeurIPS, ICML, ACL…) ?</p>
+</div>
+<div class="carte">
+<p><span class="carte-titre">2. Son rattachement</span></p>
+<p>Un laboratoire identifiable (université, CNRS, Inria, laboratoire d’entreprise) ? Une thèse dans le domaine (theses.fr) ?</p>
+</div>
+<div class="carte rouge">
+<p><span class="carte-titre">3. Ses intérêts</span></p>
+<p>Vend-il un livre, des conférences, une entreprise ? Ce n’est pas disqualifiant, mais cela se mentionne.</p>
+</div>
+</div>
+<ul>
+<li><strong>Question technique</strong>&nbsp;: un chercheur du sous-domaine précis (langage, vision, sécurité…), pas «&nbsp;de l’IA&nbsp;» en général.</li>
+<li><strong>Question de société</strong>&nbsp;: juristes, économistes, sociologues, philosophes qui <strong>travaillent et publient</strong> sur l’IA.</li>
+<li><strong>Où les trouver</strong>&nbsp;: services presse des universités, du CNRS et d’Inria, IA-Clusters de la carte précédente.</li>
+</ul>
+<!-- ============================================================ -->
+<!-- SYNTHÈSE
+- ~3 min                                             -->
+<!-- ============================================================ -->
+</section>
+<section class="slide level2">
+<h2>Ce qu’il faut retenir</h2>
+<ol type="1">
+<li><strong>L’IA est une calculatrice statistique géante.</strong> Elle manipule des probabilités de morceaux de mots, de pixels ou de sons, pas des idées.</li>
+<li><strong>Un modèle est le miroir de ses données.</strong> Biais, erreurs et contenus protégés s’y retrouvent.</li>
+<li><strong>Vraisemblable n’est pas vrai.</strong> Les hallucinations découlent du principe même ; la vérification reste un travail humain.</li>
+<li><strong>L’IA a un corps.</strong> Des centres de données, de l’eau, de l’électricité, et des milliers de travailleurs invisibles.</li>
+<li><strong>Les annonces d’une IA «&nbsp;plus intelligente que l’humain&nbsp;» divisent les chercheurs eux-mêmes.</strong> Elles servent aussi les levées de fonds&nbsp;: demandez qui parle.</li>
+</ol>
+</section>
+<section class="slide level2">
+<h2>Sept mots piégés</h2>
+<div class="mots">
+<div class="carte">
+<p><span class="carte-titre">«&nbsp;Intelligence&nbsp;»</span> Le nom d’une discipline, pas une capacité mesurée.</p>
+</div>
+<div class="carte">
+<p><span class="carte-titre">«&nbsp;Apprendre&nbsp;»</span> Ajuster des paramètres pour réduire une erreur.</p>
+</div>
+<div class="carte">
+<p><span class="carte-titre">«&nbsp;Neurone&nbsp;»</span> Une multiplication et une addition, rien de biologique.</p>
+</div>
+<div class="carte">
+<p><span class="carte-titre">«&nbsp;Comprendre&nbsp;», «&nbsp;raisonner&nbsp;»</span> Débattu&nbsp;: attribuer la formule, ou la mettre entre guillemets.</p>
+</div>
+<div class="carte">
+<p><span class="carte-titre">«&nbsp;Halluciner&nbsp;»</span> Produire du faux plausible&nbsp;: un effet du principe, pas une panne passagère.</p>
+</div>
+<div class="carte">
+<p><span class="carte-titre">«&nbsp;Open source&nbsp;»</span> Souvent, seulement les poids. Demander si les données sont publiques.</p>
+</div>
+<div class="carte rouge">
+<p><span class="carte-titre">«&nbsp;Agent&nbsp;», «&nbsp;décider&nbsp;», «&nbsp;vouloir&nbsp;»</span> Un modèle avec des outils et une boucle. Décrire ce qu’il a fait, pas ce qu’il «&nbsp;voulait&nbsp;».</p>
+</div>
+</div>
+</section>
+<section class="slide level2">
+<h2>Les sept réflexes IA</h2>
+<div class="reflexes-grid">
+<div class="reflexe" data-n="1">
+<p>Entrée / sortie</p>
+<p>Que lit la machine, que prédit-elle ?</p>
+</div>
+<div class="reflexe" data-n="2">
+<p>Entraînement / utilisation</p>
+<p>Qui a payé l’entraînement ? Combien coûte l’usage à grande échelle ?</p>
+</div>
+<div class="reflexe" data-n="3">
+<p>Sources citées</p>
+<p>Les références données par l’IA existent-elles ?</p>
+</div>
+<div class="reflexe" data-n="4">
+<p>Chaîne de production</p>
+<p>D’où viennent les données, qui a été payé pour les produire ?</p>
+</div>
+<div class="reflexe" data-n="5">
+<p>Mécanisme et responsabilité</p>
+<p>Quel objectif, quels accès, qui surveillait ?</p>
+</div>
+<div class="reflexe" data-n="6">
+<p>Provenance</p>
+<p>Qui a capté ce contenu, où, quand ? Confirmé par un autre canal ?</p>
+</div>
+<div class="reflexe" data-n="7">
+<p>Qui parle ?</p>
+<p>Quelle expertise, quels intérêts ?</p>
+</div>
+</div>
+</section>
+<section class="slide level2">
+<h2>La machine calcule, le journaliste contextualise</h2>
+<p><span class="grand">L’IA générative fait chuter presque à zéro le coût de production de l’information… et de la désinformation.</span></p>
+<p>Dans cet environnement, la valeur du journalisme ne tient plus à la production de texte, mais à la <strong>vérification</strong>, à la <strong>provenance</strong> et à l’<strong>indépendance</strong> de l’analyse.</p>
+<div class="fragment">
+<p><span class="grand"><strong>Merci. Place à vos questions.</strong></span></p>
+<p>Julien Romero, <a href="mailto:julien.romero@telecom-sudparis.eu">julien.romero@telecom-sudparis.eu</a></p>
+<!-- ============================================================ -->
+<!-- ANNEXES : réserve pour les 30 minutes de questions            -->
+<!-- ============================================================ -->
+</div>
+</section>
+<section class="slide level2 section-slide">
+<h2>Annexes</h2>
+<div class="section-num">
+<p>A</p>
+</div>
+<div class="section-q">
+<p>Diapositives de réserve pour les questions.</p>
+</div>
+</section>
+<section id="annexes-index" class="slide level2">
+<h2>Sommaire des annexes</h2>
+<div class="annexe-liste">
+<p><strong>Questions fréquentes</strong></p>
+<ul>
+<li><a href="#//faq-emploi">L’IA va-t-elle remplacer les journalistes ?</a></li>
+<li><a href="#//faq-confidentialite">Puis-je confier un document sensible à un chatbot ?</a></li>
+<li><a href="#//faq-detection">Peut-on détecter un texte écrit par une IA ?</a></li>
+<li><a href="#//faq-loi">Que dit la loi ?</a></li>
+<li><a href="#//faq-energie">Combien consomme une question ?</a></li>
+<li><a href="#//faq-hasard">Pourquoi deux réponses différentes ?</a></li>
+<li><a href="#//faq-agi">Une IA plus intelligente que nous ?</a></li>
+</ul>
+<p><strong>Pour aller plus loin</strong></p>
+<ul>
+<li><a href="#//annexe-enseignement">Enseigner l’IA avant 2010</a></li>
+<li><a href="#//annexe-architectures">Autres architectures</a></li>
+<li><a href="#//annexe-preuve">Une preuve illisible ?</a></li>
+<li><a href="#//annexe-maths">Le travail des mathématiciens</a></li>
+<li><a href="#//annexe-publications">La recherche submergée</a></li>
+<li><a href="#//annexe-energie">L’énergie des images</a></li>
+</ul>
+<p><strong>Références</strong></p>
+<ul>
+<li><a href="#//annexe-annuaire">Carnet d’adresses de la recherche</a></li>
+<li><a href="#//glossaire-1">Glossaire</a></li>
+<li><a href="#//sources">Sources des cas cités</a></li>
+</ul>
+</div>
+</section>
+<section id="faq-emploi" class="slide level2">
+<h2>«&nbsp;L’IA va-t-elle remplacer les journalistes ?&nbsp;»</h2>
+<ul>
+<li>L’IA automatise surtout des <strong>tâches</strong>&nbsp;: transcrire, traduire, résumer, proposer des titres, trier des archives.</li>
+<li>Ce qui résiste&nbsp;: aller sur le terrain, obtenir et protéger une source, vérifier, assumer une <strong>responsabilité éditoriale</strong>.</li>
+<li>Le risque réel&nbsp;: la dévalorisation des contenus de flux, que l’IA produit à coût quasi nul. OFF Radio Kraków (2024) montre aussi le prix en confiance d’un remplacement brutal.</li>
+<li>Depuis août 2026, le règlement européen impose d’<strong>étiqueter</strong> les deepfakes et de signaler les chatbots.</li>
+</ul>
+</section>
+<section id="faq-confidentialite" class="slide level2">
+<h2>«&nbsp;Puis-je confier un document sensible à un chatbot ?&nbsp;»</h2>
+<ul>
+<li>Ce que vous tapez part sur les serveurs du fournisseur ; selon l’offre, cela peut servir à l’entraînement.</li>
+<li><strong>2023</strong>&nbsp;: des ingénieurs de Samsung collent du code confidentiel dans ChatGPT ; l’entreprise interdit l’outil.</li>
+<li><strong>2025</strong>&nbsp;: dans le procès du <em>New York Times</em>, une juge ordonne à OpenAI de conserver toutes les conversations, même effacées. L’ordre est levé fin septembre, puis la production de 20 millions de conversations anonymisées est ordonnée.</li>
+<li><strong>Protection des sources</strong>&nbsp;: jamais d’identité ni de document de source. Préférer une offre professionnelle avec engagement contractuel, ou un modèle installé en interne.</li>
+</ul>
+</section>
+<section id="faq-detection" class="slide level2">
+<h2>« Peut-on détecter un texte écrit par une IA ? »</h2>
+<div class="duo">
+<div class="carte">
+<p><span class="carte-titre">Les détecteurs : de vrais progrès</span></p>
+<p><strong>2023</strong> : OpenAI retire son propre détecteur. Il ne repérait que 26 % des textes générés et accusait à tort 9 % des textes humains.</p>
+<p><strong>2025-2026</strong> : des études universitaires indépendantes placent <strong>Pangram</strong> nettement en tête, avec très peu d’erreurs sur des textes moyens ou longs, même retouchés.</p>
+</div>
+<div class="carte rouge">
+<p><span class="carte-titre">Le filigrane : une marque posée à la source</span></p>
+<p>Le modèle oriente imperceptiblement le choix de ses mots ; celui qui détient la <strong>clé</strong> peut retrouver ce motif statistique.</p>
+<p><strong>Google</strong> (SynthID, 2024) l’a publié ; <strong>Anthropic</strong> l’applique aux nouveaux modèles Claude depuis <strong>août 2026</strong>, pour se conformer au règlement européen.</p>
+</div>
+</div>
+<ul>
+<li><strong>Limites</strong> : textes courts, reformulés ou traduits ; un filigrane ne vaut que pour <strong>un</strong> fournisseur, et son absence ne prouve pas qu’un humain a écrit.</li>
+<li><strong>À grande échelle</strong>, même une erreur sur 10 000 produit des accusations injustes : un score est un <strong>indice</strong>, pas une preuve.</li>
+</ul>
+</section>
+<section id="faq-loi" class="slide level2">
+<h2>«&nbsp;Que dit la loi ?&nbsp;» Le règlement européen sur l’IA</h2>
+<div class="frise frise5">
+<div class="jalon regles">
+<div class="annee">
+Août 2024
+</div>
+<div class="point">
+
+</div>
+Entrée en vigueur
+</div>
+<div class="jalon regles">
+<div class="annee">
+Fév. 2025
+</div>
+<div class="point">
+
+</div>
+Interdictions&nbsp;: notation sociale, manipulation…
+</div>
+<div class="jalon regles">
+<div class="annee">
+Août 2025
+</div>
+<div class="point">
+
+</div>
+Obligations des modèles d’usage général
+</div>
+<div class="jalon donnees">
+<div class="annee">
+Août 2026
+</div>
+<div class="point">
+
+</div>
+Transparence&nbsp;: chatbots signalés, contenus marqués, deepfakes étiquetés
+</div>
+<div class="jalon donnees">
+<div class="annee">
+Déc. 2027
+</div>
+<div class="point">
+
+</div>
+IA «&nbsp;à haut risque&nbsp;»&nbsp;: emploi, crédit, éducation…
+</div>
+</div>
+<ul>
+<li>Une logique <strong>par niveau de risque</strong>&nbsp;: interdit, haut risque, transparence, risque minimal.</li>
+<li><strong>Juillet 2026</strong>&nbsp;: un règlement «&nbsp;omnibus&nbsp;» repousse les obligations à haut risque, mais <strong>pas</strong> la transparence.</li>
+</ul>
+</section>
+<section id="faq-energie" class="slide level2">
+<h2>«&nbsp;Combien consomme une question à ChatGPT ?&nbsp;»</h2>
+<div class="duo">
+<div class="carte">
+<p><span class="carte-titre">Ce que disent les entreprises</span></p>
+<p><strong>Google (2025)</strong>&nbsp;: 0,24 Wh pour une question médiane à Gemini, soit environ 9 secondes de télévision.</p>
+<p><strong>OpenAI (2025)</strong>&nbsp;: 0,34 Wh en moyenne pour ChatGPT, sans méthode publiée.</p>
+</div>
+<div class="carte rouge">
+<p><span class="carte-titre">Ce qu’il faut ajouter</span></p>
+<p>Chiffres <strong>non audités</strong>, pour du texte seulement. Une image, une vidéo ou un modèle de «&nbsp;raisonnement&nbsp;» coûtent bien plus. Le problème est l’<strong>échelle</strong>&nbsp;: des milliards de requêtes et de nouveaux centres de données.</p>
+</div>
+</div>
+</section>
+<section id="faq-hasard" class="slide level2">
+<h2>«&nbsp;Pourquoi la même question donne-t-elle deux réponses différentes ?&nbsp;»</h2>
+<ul>
+<li>Le modèle calcule des probabilités pour le mot suivant, puis <strong>tire au sort</strong> parmi les plus probables.</li>
+<li>Un réglage, la <strong>température</strong>, dose ce hasard&nbsp;: basse, réponses répétitives ; haute, réponses variées et plus d’erreurs.</li>
+<li>Le modèle peut aussi avoir été <strong>mis à jour</strong> entre deux essais, sans annonce.</li>
+</ul>
+<p>Pour un journaliste&nbsp;: archiver la conversation, noter <strong>la date et le modèle</strong>, ne jamais présenter une réponse comme «&nbsp;ce que pense l’IA&nbsp;».</p>
+</section>
+<section id="faq-agi" class="slide level2">
+<h2>«&nbsp;Une IA plus intelligente que nous arrive-t-elle ?&nbsp;»</h2>
+<ul>
+<li>Les chercheurs eux-mêmes sont <strong>divisés</strong>&nbsp;: Geoffrey Hinton et Yoshua Bengio jugent les risques sérieux et proches ; Yann LeCun estime les architectures actuelles incapables d’y mener.</li>
+<li><strong>Juillet 2026</strong>&nbsp;: plus de 1 100 salariés d’OpenAI, Anthropic, Google DeepMind et Meta demandent aux États-Unis de pouvoir «&nbsp;ralentir&nbsp;» le développement si nécessaire.</li>
+<li>Les annonces d’une «&nbsp;AGI&nbsp;» imminente servent aussi les levées de fonds.</li>
+</ul>
+<p>Pour couvrir ce débat&nbsp;: <strong>attribuer</strong> chaque prédiction, préciser l’intérêt de celui qui parle, se méfier des dates.</p>
+</section>
+<section id="annexe-enseignement" class="slide level2">
+<h2>L’enseignement de l’IA avant 2010&nbsp;: la logique d’abord</h2>
+<div class="columns">
+<div class="column" style="width:70%;">
+<ul>
+<li>Le manuel de référence de Stuart Russell et Peter Norvig (<em>Artificial Intelligence: A Modern Approach</em>, 1995) résume le paradigme de l’époque.</li>
+<li>Au programme&nbsp;: recherche de chemins (comme un GPS), logique et démonstration de théorèmes, systèmes experts.</li>
+<li>L’apprentissage automatique existait, notamment en statistiques, mais restait <strong>marginal</strong> dans les cursus.</li>
+</ul>
+</div><div class="column" style="width:30%;">
+<p><img data-src="https://upload.wikimedia.org/wikipedia/en/thumb/e/e5/Artificial_Intelligence-_A_Modern_Approach.jpg/250px-Artificial_Intelligence-_A_Modern_Approach.jpg"></p>
+</div></div>
+</section>
+<section id="annexe-architectures" class="slide level2">
+<h2>Le Transformer n’a pas tout remplacé</h2>
+<ul>
+<li><strong>Les réseaux convolutifs (CNN)</strong> font glisser une «&nbsp;loupe&nbsp;» sur l’image pour repérer des motifs. Encore très utilisés en imagerie médicale, car ils demandent moins de données.</li>
+<li><strong>Les réseaux récurrents (RNN, LSTM)</strong> lisent la donnée dans l’ordre, avec une mémoire. Utilisés historiquement pour la parole et les séries temporelles.</li>
+<li><strong>L’hybridation</strong>&nbsp;: un CNN extrait les éléments visuels d’une vidéo, un Transformer analyse l’enchaînement des actions.</li>
+</ul>
+</section>
+<section id="annexe-preuve" class="slide level2">
+<h2>Une preuve juste, mais illisible ?</h2>
+<ul>
+<li>Un vérificateur comme Lean peut certifier une preuve de <strong>dizaines de milliers de lignes</strong> qu’aucun humain ne lira.</li>
+<li><strong>Le «&nbsp;quoi&nbsp;» sans le «&nbsp;pourquoi&nbsp;»</strong>&nbsp;: les mathématiciens cherchent aussi à comprendre. Une preuve obtenue par force brute répond sans expliquer.</li>
+<li><strong>Le risque de traduction</strong>&nbsp;: si l’énoncé est mal traduit du français vers Lean, l’IA prouve brillamment… un autre problème.</li>
+<li><strong>L’explication a posteriori</strong>&nbsp;: demander au LLM d’expliquer la preuve en français réintroduit le risque d’hallucination.</li>
+</ul>
+</section>
+<section id="annexe-maths" class="slide level2">
+<h2>L’appropriation du travail des mathématiciens</h2>
+<ul>
+<li>Les modèles s’entraînent sur des forums (MathOverflow), des prépublications (arXiv) et des blogs de chercheurs, <strong>sans consentement explicite</strong>.</li>
+<li>Une «&nbsp;idée&nbsp;» produite par l’IA peut reprendre une intuition publiée par un humain, <strong>sans la citer</strong>.</li>
+<li>Inquiétude académique&nbsp;: des connaissances produites par la recherche publique servent à construire des <strong>modèles privés et fermés</strong>.</li>
+</ul>
+<div class="cas">
+<p><strong>Question à poser</strong> face à «&nbsp;l’IA résout un problème insoluble&nbsp;»&nbsp;: a-t-elle trouvé une idée nouvelle, ou retrouvé sans le citer le travail de chercheurs ?</p>
+</div>
+</section>
+<section id="annexe-publications" class="slide level2">
+<h2>La recherche submergée par les articles générés</h2>
+<ul>
+<li><strong>«&nbsp;Publier ou périr&nbsp;»</strong>&nbsp;: la carrière d’un chercheur dépend de ses publications ; l’IA permet d’en produire (ou d’en falsifier) très vite.</li>
+<li>Les grandes conférences reçoivent <strong>des dizaines de milliers</strong> de soumissions par an ; les relecteurs bénévoles saturent.</li>
+<li>Certains relecteurs utilisent eux-mêmes des chatbots pour évaluer les articles.</li>
+<li>Des études erronées entrent dans les bases de données… et finissent parfois citées dans la presse.</li>
+</ul>
+</section>
+<section id="annexe-energie" class="slide level2">
+<h2>Le coût énergétique des images et vidéos</h2>
+<ul>
+<li>Un modèle de diffusion exécute le réseau <strong>à chaque étape de débruitage</strong>&nbsp;: 20 à 50 passages par image, bien davantage pour une vidéo.</li>
+<li>Mesures de 2023&nbsp;: en moyenne, une image consomme environ <strong>le quart d’une recharge de smartphone</strong> ; pour le modèle le moins efficace testé, <strong>près d’une recharge</strong>. Générer du texte coûte des dizaines de fois moins.</li>
+<li>Paradoxe&nbsp;: les mêmes entreprises financent l’IA pour optimiser les réseaux électriques ou découvrir de nouveaux matériaux, tout en s’éloignant de leurs objectifs climatiques.</li>
+</ul>
+</section>
+<section id="annexe-annuaire" class="slide level2">
+<h2>Carnet d’adresses&nbsp;: les pôles de recherche publique en IA</h2>
+<div class="duo">
+<div class="carte">
+<p><span class="carte-titre">Les 9 IA-Clusters (France 2030)</span></p>
+<p><strong>PR[AI]RIE–PSAI</strong> (Université PSL, Paris) ; <strong>PostGenAI@Paris</strong> (Sorbonne Université) ; <strong>Hi! PARIS</strong> (Institut Polytechnique de Paris) ; <strong>DATAIA</strong> (Université Paris-Saclay) ; <strong>MIAI</strong> (Grenoble) ; <strong>ANITI</strong> (Toulouse) ; <strong>3IA Côte d’Azur</strong> (Nice, Sophia Antipolis) ; <strong>ENACT</strong> (Université de Lorraine) ; <strong>SequoIA</strong> (Université de Rennes).</p>
+</div>
+<div class="carte">
+<p><span class="carte-titre">Organismes nationaux</span></p>
+<p><strong>Inria</strong>&nbsp;: 9 centres (Bordeaux, Grenoble, Lille, Lyon, Nancy, Paris, Rennes, Saclay, Sophia Antipolis).</p>
+<p><strong>CNRS</strong>&nbsp;: laboratoires d’informatique dans toutes les grandes villes universitaires.</p>
+<p><strong>INESIA</strong>&nbsp;: évaluation et sécurité de l’IA (depuis 2025).</p>
+</div>
+</div>
+<p><strong>Pour me joindre</strong>&nbsp;: <a href="mailto:julien.romero@telecom-sudparis.eu">julien.romero@telecom-sudparis.eu</a>, Télécom SudParis, laboratoire SAMOVAR.</p>
+</section>
+<section id="glossaire-1" class="slide level2">
+<h2>Glossaire (1/2)</h2>
+<div class="glossaire">
+<p><strong>Algorithme</strong>&nbsp;: une suite d’instructions pour résoudre un problème.</p>
+<p><strong>Apprentissage automatique</strong> (<em>machine learning</em>)&nbsp;: la machine déduit des règles à partir d’exemples.</p>
+<p><strong>Apprentissage profond</strong> (<em>deep learning</em>)&nbsp;: apprentissage avec des réseaux de neurones à nombreuses couches.</p>
+<p><strong>Architecture</strong>&nbsp;: le plan d’un réseau, ses couches et leurs connexions.</p>
+<p><strong>Paramètres</strong> ou <strong>poids</strong>&nbsp;: les milliards de «&nbsp;curseurs&nbsp;» réglés pendant l’entraînement.</p>
+<p><strong>Entraînement</strong>&nbsp;: la phase où l’on règle les paramètres sur des données.</p>
+<p><strong>Inférence</strong>&nbsp;: l’utilisation d’un modèle déjà entraîné.</p>
+<p><strong>Modèle de fondation</strong>&nbsp;: un grand modèle généraliste, base d’outils spécialisés.</p>
+<p><strong>Affinage</strong> (<em>fine-tuning</em>)&nbsp;: spécialiser un modèle existant avec des données ciblées.</p>
+<p><strong>Alignement</strong> (<em>RLHF</em>)&nbsp;: corriger les réponses d’un modèle à l’aide de jugements humains.</p>
+<p><strong>Token</strong>&nbsp;: un morceau de mot, l’unité que lit un LLM.</p>
+<p><strong>Prompt</strong>&nbsp;: la consigne donnée à la machine.</p>
+</div>
+</section>
+<section id="glossaire-2" class="slide level2">
+<h2>Glossaire (2/2)</h2>
+<div class="glossaire">
+<p><strong>LLM</strong>&nbsp;: grand modèle de langage, comme ceux derrière ChatGPT ou Claude.</p>
+<p><strong>Transformer</strong>&nbsp;: l’architecture de 2017 à la base des LLM.</p>
+<p><strong>Attention</strong>&nbsp;: le mécanisme qui relie chaque mot aux autres mots du texte.</p>
+<p><strong>IA générative</strong>&nbsp;: IA qui produit du texte, des images, du son ou de la vidéo.</p>
+<p><strong>Diffusion</strong>&nbsp;: générer une image en retirant progressivement du bruit.</p>
+<p><strong>Multimodal</strong>&nbsp;: qui traite plusieurs types de données à la fois.</p>
+<p><strong>Hallucination</strong>&nbsp;: une affirmation fausse mais plausible produite par un modèle.</p>
+<p><strong>RAG</strong>&nbsp;: le modèle cherche dans des documents avant de répondre.</p>
+<p><strong>Agent</strong>&nbsp;: un LLM doté d’outils et d’une boucle d’action.</p>
+<p><strong>Benchmark</strong>&nbsp;: un test standardisé pour comparer des modèles.</p>
+<p><strong>Distillation</strong>&nbsp;: entraîner un petit modèle à imiter un grand.</p>
+<p><strong>Poids ouverts</strong>&nbsp;: modèle téléchargeable, sans ses données d’entraînement.</p>
+<p><strong>AGI</strong>&nbsp;: «&nbsp;intelligence artificielle générale&nbsp;», notion floue et débattue.</p>
+</div>
+</section>
+<section id="sources" class="slide level2 scrollable">
+<h2>Sources des cas cités</h2>
+<div class="small">
+<ul>
+<li><strong>Incident Hugging Face (2026)</strong>&nbsp;: OpenAI, <em>The Hugging Face incident and the road ahead</em> ; Hugging Face, <em>Security incident disclosure</em> et <em>Anatomy of a Frontier Lab Agent Intrusion</em> ; Reuters, 24 juillet 2026 ; Wired, 5 août 2026.</li>
+<li><strong>Rachat de Hugging Face</strong>&nbsp;: Reuters, 27 août 2026 (d’après The Information) ; annonce de Nvidia (AFP).</li>
+<li><strong>Pape en doudoune</strong>&nbsp;: <em>Time</em>, 28 mars 2023 ; Full Fact.</li>
+<li><strong>Confidentialité</strong>&nbsp;: ordre de conservation du 13 mai 2025 (NYT c.&nbsp;OpenAI) ; Samsung, 2023.</li>
+<li><strong>Détecteurs</strong>&nbsp;: OpenAI, retrait du 20 juillet 2023.</li>
+<li><strong>Règlement européen</strong>&nbsp;: (UE) 2024/1689 ; omnibus (UE) 2026/1744.</li>
+<li><strong>Énergie par requête</strong>&nbsp;: Google, arXiv 2508.15734 (2025) ; Sam Altman, juin 2025.</li>
+<li><strong>Vidéo</strong>&nbsp;: OpenAI, page Sora (février 2024).</li>
+<li><strong>Droit d’auteur</strong>&nbsp;: Bartz c.&nbsp;Anthropic (accord validé en juillet 2026) ; Kadrey c.&nbsp;Meta (25 juin 2025) ; NYT c.&nbsp;OpenAI (en cours).</li>
+<li><strong>Accords presse</strong>&nbsp;: Le Monde–OpenAI (13 mars 2024) ; AFP–Mistral (16 janvier 2025).</li>
+<li><strong>Hallucinations</strong>&nbsp;: Mata c.&nbsp;Avianca, S.D.N.Y., 22 juin 2023.</li>
+<li><strong>Travail du clic</strong>&nbsp;: <em>Time</em>, 18 janvier 2023.</li>
+<li><strong>Test de Turing</strong>&nbsp;: Jones et Bergen, arXiv 2503.23674 (2025), publié dans PNAS.</li>
+<li><strong>Olympiades de maths</strong>&nbsp;: Google DeepMind, 21 juillet 2025.</li>
+<li><strong>Agents</strong>&nbsp;: incident Replit, juillet 2025.</li>
+<li><strong>Voix</strong>&nbsp;: FCC (amende Kramer, septembre 2024) ; OFF Radio Kraków (octobre 2024) ; Slovaquie (septembre 2023).</li>
+<li><strong>Énergie</strong>&nbsp;: Luccioni et al., arXiv 2311.16863 (2023) ; Constellation–Microsoft, 20 septembre 2024.</li>
+<li><strong>Recommandation</strong>&nbsp;: Reuters, 10 octobre 2018 (Amazon) ; <em>Science</em> et <em>Nature</em>, 27 juillet 2023 (études Meta 2020).</li>
+<li><strong>Distillation</strong>&nbsp;: <em>Financial Times</em>, 29 janvier 2025.</li>
+</ul>
+</div>
+
+</section>
+    </div>
+  <div class="quarto-auto-generated-content" style="display: none;">
+<p><img src="imgs/logo_tsp.png" class="slide-logo"></p>
+<div class="footer footer-default">
+<p>Comprendre l’IA, formation Radio France</p>
+</div>
+</div></div>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script>
+  <script src="radio-france-ia_files/libs/revealjs/dist/reveal.js"></script>
+  <!-- reveal.js plugins -->
+  <script src="radio-france-ia_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script>
+  <script src="radio-france-ia_files/libs/revealjs/plugin/pdf-export/pdfexport.js"></script>
+  <script src="radio-france-ia_files/libs/revealjs/plugin/reveal-menu/menu.js"></script>
+  <script src="radio-france-ia_files/libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script>
+  <script src="radio-france-ia_files/libs/revealjs/plugin/quarto-support/support.js"></script>
+  
+
+  <script src="radio-france-ia_files/libs/revealjs/plugin/notes/notes.js"></script>
+  <script src="radio-france-ia_files/libs/revealjs/plugin/search/search.js"></script>
+  <script src="radio-france-ia_files/libs/revealjs/plugin/zoom/zoom.js"></script>
+  <script src="radio-france-ia_files/libs/revealjs/plugin/math/math.js"></script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
+
+  <script>
+
+      // Full list of configuration options available at:
+      // https://revealjs.com/config/
+      Reveal.initialize({
+'controlsAuto': true,
+'previewLinksAuto': false,
+'pdfSeparateFragments': false,
+'autoAnimateEasing': "ease",
+'autoAnimateDuration': 1,
+'autoAnimateUnmatched': true,
+'jumpToSlide': true,
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
+'smaller': false,
+ 
+        // Display controls in the bottom right corner
+        controls: false,
+
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: false,
+
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'edges',
+
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+
+        // Display a presentation progress bar
+        progress: true,
+
+        // Display the page number of the current slide
+        slideNumber: 'c/t',
+
+        // 'all', 'print', or 'speaker'
+        showSlideNumber: 'all',
+
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: true,
+
+        // Start with 1 for the hash rather than 0
+        hashOneBasedIndex: false,
+
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: true,
+
+        // Push each slide change to the browser history
+        history: true,
+
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+
+        // Enable the slide overview mode
+        overview: true,
+
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+
+        // Vertical centering of slides
+        center: false,
+
+        // Enables touch navigation on devices with touch input
+        touch: true,
+
+        // Loop the presentation
+        loop: false,
+
+        // Change the presentation direction to be RTL
+        rtl: false,
+
+        // see https://revealjs.com/vertical-slides/#navigation-mode
+        navigationMode: 'linear',
+
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+
+        // Turns fragments on and off globally
+        fragments: true,
+
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: false,
+
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+
+        // Flags if we should show a help overlay when the questionmark
+        // key is pressed
+        help: true,
+
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+
+        // Global override for autoplaying embedded media (null/true/false)
+        autoPlayMedia: null,
+
+        // Global override for preloading lazy-loaded iframes (null/true/false)
+        preloadIframes: null,
+
+        // Number of milliseconds between automatically proceeding to the
+        // next slide, disabled when set to 0, this value can be overwritten
+        // by using a data-autoslide attribute on your slides
+        autoSlide: 0,
+
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+
+        // Use this method for navigation when auto-sliding
+        autoSlideMethod: null,
+
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+
+        // The display mode that will be used to show slides
+        display: 'block',
+
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000,
+
+        // Opens links in an iframe preview overlay
+        previewLinks: false,
+
+        // Transition style (none/fade/slide/convex/concave/zoom)
+        transition: 'fade',
+
+        // Transition speed (default/fast/slow)
+        transitionSpeed: 'fast',
+
+        // Transition style for full page slide backgrounds
+        // (none/fade/slide/convex/concave/zoom)
+        backgroundTransition: 'fade',
+
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+
+        // The "normal" size of the presentation, aspect ratio will be preserved
+        // when the presentation is scaled to fit different resolutions. Can be
+        // specified using percentage units.
+        width: 1280,
+
+        height: 720,
+
+        // Factor of the display size that should remain empty around the content
+        margin: 6.0e-2,
+
+        math: {
+          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
+          config: 'TeX-AMS_HTML-full',
+          tex2jax: {
+            inlineMath: [['\\(','\\)']],
+            displayMath: [['\\[','\\]']],
+            balanceBraces: true,
+            processEscapes: false,
+            processRefs: true,
+            processEnvironments: true,
+            preview: 'TeX',
+            skipTags: ['script','noscript','style','textarea','pre','code'],
+            ignoreClass: 'tex2jax_ignore',
+            processClass: 'tex2jax_process'
+          },
+        },
+
+        // reveal.js plugins
+        plugins: [QuartoLineHighlight, PdfExport, RevealMenu, QuartoSupport,
+
+          RevealMath,
+          RevealNotes,
+          RevealSearch,
+          RevealZoom
+        ]
+      });
+    </script>
+    <script id="quarto-html-after-body" type="application/javascript">
+      window.document.addEventListener("DOMContentLoaded", function (event) {
+        const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
+        tabsets.forEach(function(tabset) {
+          const tabby = new Tabby('#' + tabset.id);
+        });
+        const isCodeAnnotation = (el) => {
+          for (const clz of el.classList) {
+            if (clz.startsWith('code-annotation-')) {                     
+              return true;
+            }
+          }
+          return false;
+        }
+        const onCopySuccess = function(e) {
+          // button target
+          const button = e.trigger;
+          // don't keep focus
+          button.blur();
+          // flash "checked"
+          button.classList.add('code-copy-button-checked');
+          var currentTitle = button.getAttribute("title");
+          button.setAttribute("title", "Copié");
+          let tooltip;
+          if (window.bootstrap) {
+            button.setAttribute("data-bs-toggle", "tooltip");
+            button.setAttribute("data-bs-placement", "left");
+            button.setAttribute("data-bs-title", "Copié");
+            tooltip = new bootstrap.Tooltip(button, 
+              { trigger: "manual", 
+                customClass: "code-copy-button-tooltip",
+                offset: [0, -8]});
+            tooltip.show();    
+          }
+          setTimeout(function() {
+            if (tooltip) {
+              tooltip.hide();
+              button.removeAttribute("data-bs-title");
+              button.removeAttribute("data-bs-toggle");
+              button.removeAttribute("data-bs-placement");
+            }
+            button.setAttribute("title", currentTitle);
+            button.classList.remove('code-copy-button-checked');
+          }, 1000);
+          // clear code selection
+          e.clearSelection();
+        }
+        const getTextToCopy = function(trigger) {
+          const outerScaffold = trigger.parentElement.cloneNode(true);
+          const codeEl = outerScaffold.querySelector('code');
+          for (const childEl of codeEl.children) {
+            if (isCodeAnnotation(childEl)) {
+              childEl.remove();
+            }
+          }
+          return codeEl.innerText;
+        }
+        const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+          text: getTextToCopy
+        });
+        clipboard.on('success', onCopySuccess);
+        if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+          const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+            text: getTextToCopy,
+            container: window.document.getElementById('quarto-embedded-source-code-modal')
+          });
+          clipboardModal.on('success', onCopySuccess);
+        }
+          var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+          var mailtoRegex = new RegExp(/^mailto:/);
+            var filterRegex = new RegExp('/' + window.location.host + '/');
+          var isInternal = (href) => {
+              return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+          }
+          // Inspect non-navigation links and adorn them if external
+         var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          for (var i=0; i<links.length; i++) {
+            const link = links[i];
+            if (!isInternal(link.href)) {
+              // undo the damage that might have been done by quarto-nav.js in the case of
+              // links that we want to consider external
+              if (link.dataset.originalHref !== undefined) {
+                link.href = link.dataset.originalHref;
+              }
+            }
+          }
+        function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+          const config = {
+            allowHTML: true,
+            maxWidth: 500,
+            delay: 100,
+            arrow: false,
+            appendTo: function(el) {
+                return el.closest('section.slide') || el.parentElement;
+            },
+            interactive: true,
+            interactiveBorder: 10,
+            theme: 'light-border',
+            placement: 'bottom-start',
+          };
+          if (contentFn) {
+            config.content = contentFn;
+          }
+          if (onTriggerFn) {
+            config.onTrigger = onTriggerFn;
+          }
+          if (onUntriggerFn) {
+            config.onUntrigger = onUntriggerFn;
+          }
+            config['offset'] = [0,0];
+            config['maxWidth'] = 700;
+          window.tippy(el, config); 
+        }
+        const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+        for (var i=0; i<noterefs.length; i++) {
+          const ref = noterefs[i];
+          tippyHover(ref, function() {
+            // use id or data attribute instead here
+            let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+            try { href = new URL(href).hash; } catch {}
+            const id = href.replace(/^#\/?/, "");
+            const note = window.document.getElementById(id);
+            if (note) {
+              return note.innerHTML;
+            } else {
+              return "";
+            }
+          });
+        }
+        const findCites = (el) => {
+          const parentEl = el.parentElement;
+          if (parentEl) {
+            const cites = parentEl.dataset.cites;
+            if (cites) {
+              return {
+                el,
+                cites: cites.split(' ')
+              };
+            } else {
+              return findCites(el.parentElement)
+            }
+          } else {
+            return undefined;
+          }
+        };
+        var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+        for (var i=0; i<bibliorefs.length; i++) {
+          const ref = bibliorefs[i];
+          const citeInfo = findCites(ref);
+          if (citeInfo) {
+            tippyHover(citeInfo.el, function() {
+              var popup = window.document.createElement('div');
+              citeInfo.cites.forEach(function(cite) {
+                var citeDiv = window.document.createElement('div');
+                citeDiv.classList.add('hanging-indent');
+                citeDiv.classList.add('csl-entry');
+                var biblioDiv = window.document.getElementById('ref-' + cite);
+                if (biblioDiv) {
+                  citeDiv.innerHTML = biblioDiv.innerHTML;
+                }
+                popup.appendChild(citeDiv);
+              });
+              return popup.innerHTML;
+            });
+          }
+        }
+      });
+      </script>
+    
+
+</body></html>

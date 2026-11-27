@@ -1,0 +1,94 @@
+# Latest news, most recent first. Shown on the EN and FR home pages.
+# Fields: date (free text, optional), date_fr (optional, defaults to date),
+# icon, en, fr (HTML allowed). Relative links should start with /.
+
+- date: "Nov. 2026"
+  date_fr: "Nov. 2026"
+  icon: "🎓"
+  en: >-
+    Welcome to <strong>Zeinab Ghamlouch</strong>, who started her PhD with me on the
+    <strong>GRAIL</strong> project, funded by <a href="https://hi-paris.fr/">Hi! PARIS</a>.
+  fr: >-
+    Bienvenue à <strong>Zeinab Ghamlouch</strong>, qui commence sa thèse avec moi sur le
+    projet <strong>GRAIL</strong>, financé par <a href="https://hi-paris.fr/">Hi! PARIS</a>.
+
+- date: "Nov. 2026"
+  date_fr: "Nov. 2026"
+  icon: "🎙️"
+  en: >-
+    Training session for journalists at <strong>Radio France</strong> on the fundamentals of AI
+    (<a href="/assets/talks/radio-france-ia/diapositives.pdf">slides, in French</a>).
+  fr: >-
+    Formation des journalistes de <strong>Radio France</strong> aux fondamentaux de l'IA
+    (<a href="/assets/talks/radio-france-ia/diapositives.pdf">diapositives</a>).
+
+- date: "Oct. 2026"
+  date_fr: "Oct. 2026"
+  icon: "🏰"
+  en: >-
+    Invited to <a href="https://www.dagstuhl.de/26411">Dagstuhl Seminar 26411</a>
+    <em>Large Language Models Meet Knowledge Graphs</em> (October 4–9, 2026).
+  fr: >-
+    Invité au <a href="https://www.dagstuhl.de/26411">séminaire Dagstuhl 26411</a>
+    <em>Large Language Models Meet Knowledge Graphs</em> (4–9 octobre 2026).
+
+- date: "2026"
+  icon: "📄"
+  en: >-
+    Paper accepted at <strong>EMNLP 2026</strong>: <em>“TEMPS: Temporal Sentence Embeddings
+    for Temporal Information Retrieval”</em>, with Mourad Hassani and Amel Bouzeghoub.
+  fr: >-
+    Article accepté à <strong>EMNLP 2026</strong> : <em>« TEMPS: Temporal Sentence Embeddings
+    for Temporal Information Retrieval »</em>, avec Mourad Hassani et Amel Bouzeghoub.
+
+- date: "2026"
+  icon: "⬆️"
+  en: >-
+    Promoted to <em>Maître de conférences 1ère classe</em> (Associate Professor, first class).
+  fr: >-
+    Promotion au grade de <strong>Maître de conférences 1ère classe</strong>.
+
+- date: "2026"
+  icon: "📄"
+  en: >-
+    Paper accepted at <strong>RecSys 2026</strong>: <em>“JTH: A Dataset for Evaluating Cold-Start
+    and Temporal Dynamics in Job Recommendation”</em> (<a href="https://github.com/Aunsiels/JTH">code &amp; dataset</a>).
+  fr: >-
+    Article accepté à <strong>RecSys 2026</strong> : <em>« JTH: A Dataset for Evaluating Cold-Start
+    and Temporal Dynamics in Job Recommendation »</em> (<a href="https://github.com/Aunsiels/JTH">code &amp; données</a>).
+
+- icon: "🏅"
+  en: >-
+    Awarded a <a href="https://hi-paris.fr/">Hi! PARIS</a> Fellowship Grant for the project
+    <strong>GRAIL</strong>: <em>Grounded Recommendation with Auditable Inference Links</em>.
+  fr: >-
+    Obtention d'une bourse de recherche (Fellowship Grant) <a href="https://hi-paris.fr/">Hi! PARIS</a>
+    pour le projet <strong>GRAIL</strong> : <em>Grounded Recommendation with Auditable Inference Links</em>.
+
+- icon: "🇪🇺"
+  en: >-
+    European project accepted (CETPartnership): <strong>Plenergy.AI</strong>, <em>A Federated,
+    Explainable, and Semantic Aware Assistant for Planning and Operation of Distributed Digital
+    Energy Services</em>.
+  fr: >-
+    Projet européen accepté (CETPartnership) : <strong>Plenergy.AI</strong>, <em>A Federated,
+    Explainable, and Semantic Aware Assistant for Planning and Operation of Distributed Digital
+    Energy Services</em>.
+
+- date: "2025"
+  icon: "📰"
+  en: >-
+    Article on adversarial learning published in
+    <a href="https://theconversation.com/quest-ce-que-lapprentissage-antagoniste-246906"><em>The Conversation</em></a>.
+  fr: >-
+    Article de vulgarisation sur l'apprentissage antagoniste publié dans
+    <a href="https://theconversation.com/quest-ce-que-lapprentissage-antagoniste-246906"><em>The Conversation</em></a>.
+
+- date: "2024"
+  icon: "🧠"
+  en: >-
+    Two PhD projects started: temporal reasoning on medical data (CIFRE with Aldebaran.care) and
+    explainable joint reasoning over financial time series and news.
+  fr: >-
+    Démarrage de deux thèses : raisonnement temporel sur données médicales (CIFRE avec
+    Aldebaran.care) et raisonnement explicable conjoint sur séries financières et articles de presse.

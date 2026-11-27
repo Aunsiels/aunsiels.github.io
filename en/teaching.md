@@ -1,4 +1,5 @@
 ---
+ref: teaching
 layout: page
 title: "Teaching"
 ---

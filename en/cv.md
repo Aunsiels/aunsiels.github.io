@@ -1,4 +1,5 @@
 ---
+ref: cv
 layout: page
 title: "Curriculum Vitae"
 ---
@@ -54,7 +55,7 @@ title: "Curriculum Vitae"
 
 Applied scientist / ML researcher with 9+ years of experience in **LLMs & NLP**, **graph learning (GNNs)**, **information extraction**, and **recommender systems**.  
 Delivered an HR recruiter assistant and a job recommender with industry partners.  
-Published research in venues such as **EMNLP**, **ISWC**, and **CIKM**.  
+Published research in venues such as **EMNLP**, **RecSys**, **ISWC**, and **CIKM**.  
 Open-source maintainer of **Pyformlang**.  
 
 Currently open to **Paris-based industry collaborations and roles** where I can turn state-of-the-art methods into reliable products.
@@ -63,13 +64,13 @@ Currently open to **Paris-based industry collaborations and roles** where I can 
 
 ## Experience
 
-### Télécom SudParis — Associate Professor (Applied ML/AI)  
+### Télécom SudParis — Associate Professor (*Maître de conférences 1ère classe*), Applied ML/AI  
 *07/2021 – Present · Paris, France*
 
 - Co-delivered with an HR partner a recruiter assistant and a job recommender; integrated into client CRM; demonstrated measurable lifts over baselines and reduced time-to-shortlist.
 - Built a resume augmenter that infers and verifies technical skills from public activity signals; improved discovery of latent skills and downstream match precision.
 - Fine-tuned and evaluated language models (Hugging Face Transformers) for temporal QA and knowledge cleaning; optimized prompts/training for latency and cost.
-- Led a team of 3 PhD students; managed two industry partnerships end-to-end (scoping → delivery); collaborated closely with engineering and product stakeholders.
+- Supervised 4 PhD students (3 ongoing), including projects funded by Hi! PARIS (GRAIL) and IMT; managed two industry partnerships end-to-end (scoping → delivery); collaborated closely with engineering and product stakeholders.
 - Head of AI programs at Télécom SudParis and Institut Polytechnique de Paris.
 
 ---
@@ -108,6 +109,15 @@ Currently open to **Paris-based industry collaborations and roles** where I can 
 
 - **Financial Time-Series with Exogenous Signals**  
   Integrated news and sentiment features into forecasting models; improved explainability and robustness on large datasets.
+
+---
+
+## Academic Service & Outreach
+
+- **Reviewer:** ACL Rolling Review (ARR), NeurIPS, AAAI, WWW, SIGIR, RecSys, CIKM, ICDM, ISWC, ESWC, BDA, IEEE TKDE.
+- **Invited participant:** Dagstuhl Seminar 26411 *Large Language Models Meet Knowledge Graphs* (2026).
+- **Training:** fundamentals of AI for Radio France journalists (2026).
+- **Outreach:** two articles in *The Conversation France*; Hi! PARIS reading group on generative AI (2024); podcast (2022).
 
 ---
 

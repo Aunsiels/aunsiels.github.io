@@ -1,4 +1,5 @@
 ---
+ref: cv
 layout: page
 title: "Curriculum Vitae"
 ---
@@ -58,7 +59,7 @@ Chercheur en machine learning / applied scientist avec plus de 9 ans d’expéri
 et **systèmes de recommandation**.  
 
 J’ai co-développé, avec des partenaires industriels, un assistant pour recruteurs et un système de recommandation d’emploi.  
-J’ai publié des travaux dépassant l’état de l’art dans des conférences telles que **EMNLP**, **ISWC** et **CIKM**.  
+J’ai publié des travaux dépassant l’état de l’art dans des conférences telles que **EMNLP**, **RecSys**, **ISWC** et **CIKM**.  
 Je suis mainteneur open source de **Pyformlang**.  
 
 Je suis ouvert à des collaborations et opportunités, notamment dans la région parisienne,  
@@ -68,13 +69,13 @@ où je peux transformer des méthodes de pointe en produits fiables.
 
 ## Expérience
 
-### Télécom SudParis — Maître de conférences (ML / IA appliquée)  
+### Télécom SudParis — Maître de conférences 1ère classe (ML / IA appliquée)  
 *07/2021 – Présent · Paris, France*
 
 - Co-développement avec un partenaire RH d’un assistant pour recruteurs et d’un système de recommandation d’emploi ; intégration dans le CRM client ; amélioration mesurable par rapport aux baselines et réduction du temps de présélection.
 - Conception d’un “resume augmenter” inférant et vérifiant des compétences techniques à partir de signaux d’activité publics ; meilleure découverte de compétences latentes et meilleure précision des matches.
 - Fine-tuning et évaluation de modèles de langue (Hugging Face Transformers) pour le question-answering temporel et le nettoyage de connaissances ; optimisation des prompts et de l’entraînement pour la latence et le coût.
-- Encadrement d’une équipe de 3 doctorants ; gestion de deux partenariats industriels de bout en bout (cadrage → livraison) ; collaboration étroite avec les équipes d’ingénierie et produit.
+- Encadrement de 4 doctorants (dont 3 en cours), notamment sur des projets financés par Hi! PARIS (GRAIL) et l’IMT ; gestion de deux partenariats industriels de bout en bout (cadrage → livraison) ; collaboration étroite avec les équipes d’ingénierie et produit.
 - Responsable de programmes en IA à Télécom SudParis et à l’Institut Polytechnique de Paris.
 
 ---
@@ -113,6 +114,15 @@ où je peux transformer des méthodes de pointe en produits fiables.
 
 - **Séries temporelles financières et signaux exogènes**  
   Intégration de news et de signaux de sentiment dans des modèles de prévision ; amélioration de l’explicabilité et de la robustesse sur des jeux de données de grande taille.
+
+---
+
+## Service à la communauté & médiation
+
+- **Relecteur :** ACL Rolling Review (ARR), NeurIPS, AAAI, WWW, SIGIR, RecSys, CIKM, ICDM, ISWC, ESWC, BDA, IEEE TKDE.
+- **Participant invité :** séminaire Dagstuhl 26411 *Large Language Models Meet Knowledge Graphs* (2026).
+- **Formation :** fondamentaux de l’IA pour les journalistes de Radio France (2026).
+- **Médiation :** deux articles dans *The Conversation France* ; groupe de lecture Hi! PARIS sur l’IA générative (2024) ; podcast (2022).
 
 ---
 

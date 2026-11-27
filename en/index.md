@@ -1,11 +1,13 @@
 ---
+ref: home
 layout: home
 title: "Hello, I'm Julien Romero"
 tagline: "AI, Knowledge Graphs, and Responsible Machine Learning"
 hero_intro: "I work on AI systems that combine knowledge graphs, LLMs, and graph learning, with a focus on responsible and open research."
 ---
 
-<div class="home-section">
+<div class="home-two-col">
+<div class="home-section about">
   <h2>About my work</h2>
 
 <p>
@@ -53,6 +55,12 @@ hero_intro: "I work on AI systems that combine knowledge graphs, LLMs, and graph
 </div>
 
 <div class="home-section">
+  <h2>Latest news</h2>
+  {% include news.html lang="en" limit=8 %}
+</div>
+</div>
+
+<div class="home-section">
   <h2>Where to start</h2>
 
   <div class="cards-grid">
@@ -70,9 +78,7 @@ hero_intro: "I work on AI systems that combine knowledge graphs, LLMs, and graph
       <h3>Publications</h3>
       <p>List of my main publications, ordered from the most recent to the oldest.</p>
     </a>
-  </div>
 
-  <div class="cards-grid">
     <a class="card" href="{{ '/en/students/' | relative_url }}">
       <h3>Students</h3>
       <p>Current and past PhD students, and how to contact me for projects or internships.</p>
@@ -91,19 +97,6 @@ hero_intro: "I work on AI systems that combine knowledge graphs, LLMs, and graph
 </div>
 
 <div class="home-section">
-  <h2>Latest news</h2>
-
-  <ul class="news-list">
-    <li>🎓 Awarded a <a href="https://hi-paris.fr/">Hi! PARIS</a> Fellowship Grant for research on the project <strong>GRAIL</strong>: <em>Grounded Recommendation with Auditable Inference Links</em>.</li>
-    <li>🇪🇺 European project accepted (CETPartnership): <strong>Plenergy.AI</strong> — <em>A Federated, Explainable, and Semantic Aware Assistant for Planning and Operation of Distributed Digital Energy Services</em>.</li>
-    <li>📄 Paper accepted at RecSys 2026: <em>"JTH: A Dataset for Evaluating Cold-Start and Temporal Dynamics in Job Recommendation"</em> (<a href="https://github.com/Aunsiels/JTH">code & dataset</a>).</li>
-    <li>🧠 New project on temporal reasoning in medical data (CIFRE with Aldebaran.care).</li>
-    <li>📈 PhD project started on explainable joint reasoning over financial time series and news.</li>
-    <li>📰 Recent article on adversarial learning published in <em>The Conversation</em>.</li>
-  </ul>
-</div>
-
-<div class="home-section">
   <h2>Outside research</h2>
 
   <p>
@@ -113,5 +106,8 @@ hero_intro: "I work on AI systems that combine knowledge graphs, LLMs, and graph
   </p>
 </div>
 
-If you’d like to get in touch, you can reach me at: **julien [DOT] romero [AT] telecom-sudparis [DOT] eu**.
-
+<div class="contact-box" id="contact">
+  <h2>Get in touch</h2>
+  <p>For research collaborations, PhD or internship applications, or media requests:
+  <span class="email">julien [DOT] romero [AT] telecom-sudparis [DOT] eu</span></p>
+</div>

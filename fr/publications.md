@@ -1,15 +1,17 @@
 ---
+ref: publications
+class: publications
 layout: page
 title: "Publications"
 ---
 
-Vous trouverez ci-dessous une liste de mes principales publications, triées de la plus récente à la plus ancienne.
+<p class="page-lead">Mes principales publications, de la plus récente à la plus ancienne. Les listes complètes et à jour sont sur <a href="https://scholar.google.com/citations?user=nCgiv6YAAAAJ">Google Scholar</a> et <a href="https://dblp.org/pid/241/9678.html">DBLP</a>.</p>
 
 ### 2026
 
-- Hassani, M., **Romero, J.**, Bouzeghoub, A., & Jacquelinet, C. (2026, octobre). *TEMPS: Temporal Sentence Embeddings for Temporal Information Retrieval*. In Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP). ACL.
+- Hassani, M., **Romero, J.**, & Bouzeghoub, A. (2026, octobre). *TEMPS: Temporal Sentence Embeddings for Temporal Information Retrieval*. In Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP). ACL.
 
-- **Romero, J.**, Millet, Y., & Behar, É. (2026, septembre). *JTH: A Dataset for Evaluating Cold-Start and Temporal Dynamics in Job Recommendation* In Proceedings of the Twentieth ACM Conference on Recommender Systems (RecSys). ACM. [[GitHub]](https://github.com/Aunsiels/JTH)
+- **Romero, J.**, Millet, Y., & Behar, É. (2026, septembre). *JTH: A Dataset for Evaluating Cold-Start and Temporal Dynamics in Job Recommendation*. In Proceedings of the Twentieth ACM Conference on Recommender Systems (RecSys). ACM. [[GitHub]](https://github.com/Aunsiels/JTH)
 
 ### 2024
 

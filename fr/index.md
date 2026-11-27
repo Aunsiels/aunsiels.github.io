@@ -1,11 +1,13 @@
 ---
+ref: home
 layout: home
 title: "Bonjour, je suis Julien Romero"
 tagline: "IA, graphes de connaissances et machine learning responsable"
 hero_intro: "Je travaille sur des systèmes d’IA qui combinent graphes de connaissances, LLMs et apprentissage sur graphes, avec une attention particulière à la recherche responsable et ouverte."
 ---
 
-<div class="home-section">
+<div class="home-two-col">
+<div class="home-section about">
   <h2>À propos de mon travail</h2>
 
   <p>
@@ -58,6 +60,12 @@ hero_intro: "Je travaille sur des systèmes d’IA qui combinent graphes de conn
 </div>
 
 <div class="home-section">
+  <h2>Dernières nouvelles</h2>
+  {% include news.html lang="fr" limit=8 %}
+</div>
+</div>
+
+<div class="home-section">
   <h2>Par où commencer ?</h2>
 
   <div class="cards-grid">
@@ -75,9 +83,7 @@ hero_intro: "Je travaille sur des systèmes d’IA qui combinent graphes de conn
       <h3>Publications</h3>
       <p>Liste de mes principales publications, de la plus récente à la plus ancienne.</p>
     </a>
-  </div>
 
-  <div class="cards-grid">
     <a class="card" href="{{ '/fr/etudiants/' | relative_url }}">
       <h3>Étudiants</h3>
       <p>Doctorants actuels et passés, et informations pour les projets ou stages.</p>
@@ -96,19 +102,6 @@ hero_intro: "Je travaille sur des systèmes d’IA qui combinent graphes de conn
 </div>
 
 <div class="home-section">
-  <h2>Dernières nouvelles</h2>
-
-  <ul class="news-list">
-    <li>🎓 Obtention d'une bourse de recherche (Fellowship Grant) de <a href="https://hi-paris.fr/">Hi! PARIS</a> pour le projet <strong>GRAIL</strong> : <em>Grounded Recommendation with Auditable Inference Links</em>.</li>
-    <li>🇪🇺 Acceptation du projet européen (CETPartnership) <strong>Plenergy.AI</strong> : <em>A Federated, Explainable, and Semantic Aware Assistant for Planning and Operation of Distributed Digital Energy Services</em>.</li>
-    <li>📄 Article accepté à RecSys 2026 : <em>« JTH: A Dataset for Evaluating Cold-Start and Temporal Dynamics in Job Recommendation »</em> (<a href="https://github.com/Aunsiels/JTH">code & données</a>).</li>
-    <li>🧠 Nouveau projet sur le raisonnement temporel en données médicales (CIFRE avec Aldebaran.care).</li>
-    <li>📈 Démarrage d’une thèse sur le raisonnement explicable conjoint sur séries financières et articles de presse.</li>
-    <li>📰 Article de vulgarisation sur l’apprentissage antagoniste publié dans <em>The Conversation</em>.</li>
-  </ul>
-</div>
-
-<div class="home-section">
   <h2>En dehors de la recherche</h2>
 
   <p>
@@ -119,5 +112,8 @@ hero_intro: "Je travaille sur des systèmes d’IA qui combinent graphes de conn
   </p>
 </div>
 
-Pour me contacter : **julien [DOT] romero [at] telecom-sudparis [DOT] eu**.
-
+<div class="contact-box" id="contact">
+  <h2>Me contacter</h2>
+  <p>Pour une collaboration de recherche, une candidature (thèse, stage) ou une demande média :
+  <span class="email">julien [DOT] romero [AT] telecom-sudparis [DOT] eu</span></p>
+</div>
