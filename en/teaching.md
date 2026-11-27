@@ -8,27 +8,11 @@ I co-direct the **DataAI Master’s program** at Institut Polytechnique de Paris
 and direct the **MAIA apprenticeship Master** at Télécom SudParis, where I help design 
 curricula that combine solid theoretical foundations with practical AI training.
 
-I teach across programming, data science, machine learning, and modern AI systems.
+I teach data science, machine learning, deep learning, and modern AI systems.
 
 ---
 
-## Programming & Algorithms
-
-### Java & Algorithms  
-*First-year engineering — Télécom SudParis*  
-I teach Java, object-oriented programming, and fundamental algorithms such as lists, trees, graphs, and heaps.  
-**Topics:** OOP, algorithmic complexity, recursion, graph traversal, data structures  
-**Course page:** <https://www-inf.telecom-sudparis.eu/COURS/CSC3101/Supports/fise/>
-
----
-
-## Big Data & Scalable Systems
-
-### Big Data  
-*Third-year engineering — Télécom SudParis / IP Paris*  
-Introduction to large-scale data processing systems and distributed computing.  
-**Topics:** Hadoop, Spark, Kafka, distributed architectures  
-**Course page:** <https://www-inf.telecom-sudparis.eu/COURS/CSC5003/Supports/>
+## MLOps & Production Systems
 
 ### Machine Learning Systems  
 *Third-year engineering — Télécom SudParis*  
@@ -80,6 +64,8 @@ I supervise hands-on projects from first to third year, including software, data
 
 ## Past courses
 
+- Java & Algorithms — Télécom SudParis  
+- Big Data — Télécom SudParis / IP Paris  
 - Introduction to OS and Bash — Télécom SudParis  
 - Databases — Télécom SudParis  
 - Introduction to software engineering for OO applications — Télécom SudParis  

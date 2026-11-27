@@ -95,7 +95,7 @@ Groupe D5 : Databases and Information Systems, avec Gerhard Weikum et Simon Razn
 
 | Doctorant·e | Période | Taux | Sujet | Financement |
 |---|---|---|---|---|
-| Zeinab Ghamlouch | 2026 – | | Recommandation ancrée avec chemins d’inférence auditables (GRAIL) | Fellowship Hi! PARIS |
+| Zeinab Ghamlouch | 2026 – | 75 % | Recommandation ancrée avec chemins d’inférence auditables (GRAIL) | Fellowship Hi! PARIS |
 | Tom Djaaleb | 2024 – | 75 % | Raisonnement explicable conjoint sur séries financières et textes | IMT Futur, Ruptures & Impacts |
 | Mourad Hassani | 2024 – | 45 % | Raisonnement temporel sur données médicales | CIFRE, Aldebaran.care |
 | Eric Béhar | 2022 – 2025 (soutenue) | 50 % | Recommandation sur graphes pour recruteurs | CIFRE, EasyPartner |
@@ -104,7 +104,7 @@ Groupe D5 : Databases and Information Systems, avec Gerhard Weikum et Simon Razn
 
 ### Autres encadrements et comités
 
-- Encadrement et co-encadrement de **17 stages** (master et cycle ingénieur), 2022 – 2026.
+- Encadrement et co-encadrement de **19 stages** (master et cycle ingénieur), 2022 – 2026.
 - Comités de suivi individuel (CSI) : Wided Meflah (2025), Jules Risse (2025).
 - Jury de thèse : Shwetha Salimath (2026).
 - Formation « Encadrement des doctorants » (2026).
@@ -118,9 +118,11 @@ Groupe D5 : Databases and Information Systems, avec Gerhard Weikum et Simon Razn
 ## Enseignement & responsabilités
 
 - Responsable du programme en apprentissage **MAIA** (Télécom SudParis) et co-responsable du master recherche **DataAI** (IP Paris).
-- Cours : Deep Learning, Advanced Concepts in Deep Learning, Language Models, Natural Language Processing,
-  Machine Learning Systems, Big Data, Java & Algorithmique, Toolbox for Data Scientists, OS et Bash
-  (détails sur la page [Enseignement]({{ '/fr/enseignement/' | relative_url }})).
+- Cours actuels : Deep Learning, Advanced Concepts in Deep Learning, Language Models, Machine Learning Systems,
+  Toolbox for Data Scientists (détails sur la page [Enseignement]({{ '/fr/enseignement/' | relative_url }})).
+- Cours passés : Java & Algorithmique, Big Data, OS et Bash, Bases de données, Génie logiciel (Télécom SudParis) ;
+  Natural Language Processing, Data on the Web, Knowledge Base Construction, Mining of Large Datasets,
+  Information Extraction (Télécom Paris).
 - Membre élu du *Conseil d'école* et du *Conseil de discipline*, Télécom SudParis (2023 – 2024).
 - Membre de deux comités de sélection, Télécom SudParis.
 

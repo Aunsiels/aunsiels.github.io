@@ -95,7 +95,7 @@ D5: Databases and Information Systems, with Gerhard Weikum and Simon Razniewski.
 
 | Student | Period | Supervision | Topic | Funding |
 |---|---|---|---|---|
-| Zeinab Ghamlouch | 2026 – | | Grounded recommendation with auditable inference links (GRAIL) | Hi! PARIS Fellowship |
+| Zeinab Ghamlouch | 2026 – | 75% | Grounded recommendation with auditable inference links (GRAIL) | Hi! PARIS Fellowship |
 | Tom Djaaleb | 2024 – | 75% | Explainable joint reasoning on financial time series and text | IMT Futur, Ruptures & Impacts |
 | Mourad Hassani | 2024 – | 45% | Temporal reasoning on medical data | CIFRE, Aldebaran.care |
 | Eric Béhar | 2022 – 2025 (defended) | 50% | Graph recommender systems for professional recruiters | CIFRE, EasyPartner |
@@ -104,7 +104,7 @@ Incoming: one PhD student on the European project Plenergy.AI (CETPartnership), 
 
 ### Other supervision and committees
 
-- Supervision and co-supervision of **17 internships** (Master and engineering students), 2022 – 2026.
+- Supervision and co-supervision of **19 internships** (Master and engineering students), 2022 – 2026.
 - PhD follow-up committees (CSI): Wided Meflah (2025), Jules Risse (2025).
 - PhD jury: Shwetha Salimath (2026).
 - Training *Formation Encadrement des doctorants* (2026).
@@ -118,9 +118,11 @@ Incoming: one PhD student on the European project Plenergy.AI (CETPartnership), 
 ## Teaching & institutional responsibilities
 
 - Director of the **MAIA** apprenticeship program (Télécom SudParis) and co-director of the **DataAI** research master (IP Paris).
-- Courses: Deep Learning, Advanced Concepts in Deep Learning, Language Models, Natural Language Processing,
-  Machine Learning Systems, Big Data, Java & Algorithms, Toolbox for Data Scientists, OS and Bash
-  (details on the [Teaching]({{ '/en/teaching/' | relative_url }}) page).
+- Current courses: Deep Learning, Advanced Concepts in Deep Learning, Language Models, Machine Learning Systems,
+  Toolbox for Data Scientists (details on the [Teaching]({{ '/en/teaching/' | relative_url }}) page).
+- Past courses: Java & Algorithms, Big Data, OS and Bash, Databases, Software Engineering (Télécom SudParis);
+  Natural Language Processing, Data on the Web, Knowledge Base Construction, Mining of Large Datasets,
+  Information Extraction (Télécom Paris).
 - Elected member of the *Conseil d'école* and *Conseil de discipline*, Télécom SudParis (2023 – 2024).
 - Member of two hiring committees (*Comités de sélection*), Télécom SudParis.
 

@@ -74,6 +74,8 @@ Anciens étudiants :
   <li>Antoine Ramel</li>
   <li>Jacques Hayotte</li>
   <li>Youssef Dhouib</li>
+  <li>Gabriel Azpitarte</li>
+  <li>Sacha Schuwer</li>
 </ul>
 
 N’hésitez pas à me contacter si vous recherchez un stage ou un projet.

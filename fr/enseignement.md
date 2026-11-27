@@ -8,27 +8,11 @@ Je co-dirige le **Master DataAI** de l’Institut Polytechnique de Paris
 et je dirige le **Master MAIA en apprentissage** à Télécom SudParis, où je conçois 
 des formations alliant bases théoriques solides et compétences pratiques en IA.
 
-J’enseigne la programmation, la data science, le machine learning et les systèmes d’IA modernes.
+J’enseigne la data science, le machine learning, le deep learning et les systèmes d’IA modernes.
 
 ---
 
-## Programmation & Algorithmes
-
-### Java & Algorithms  
-*1ère année cycle ingénieur — Télécom SudParis*  
-J’enseigne Java, la programmation orientée objet et les algorithmes fondamentaux (listes, arbres, graphes, tas…).  
-**Thèmes :** POO, complexité, récursion, parcours de graphes, structures de données  
-**Page du cours :** <https://www-inf.telecom-sudparis.eu/COURS/CSC3101/Supports/fise/>
-
----
-
-## Big Data & Systèmes Scalables
-
-### Big Data  
-*3e année cycle ingénieur — Télécom SudParis / IP Paris*  
-Introduction aux systèmes de traitement de données massives et au calcul distribué.  
-**Thèmes :** Hadoop, Spark, Kafka, architectures distribuées  
-**Page du cours :** <https://www-inf.telecom-sudparis.eu/COURS/CSC5003/Supports/>
+## MLOps & mise en production
 
 ### Machine Learning Systems  
 *3e année cycle ingénieur — Télécom SudParis*  
@@ -80,6 +64,8 @@ J’encadre différents projets logiciels, data ou IA du cycle ingénieur.
 
 ## Cours précédents
 
+- Java & Algorithmique — Télécom SudParis  
+- Big Data — Télécom SudParis / IP Paris  
 - Introduction aux systèmes d’exploitation et Bash — Télécom SudParis  
 - Bases de données — Télécom SudParis  
 - Introduction à l’ingénierie logicielle pour applications POO — Télécom SudParis  

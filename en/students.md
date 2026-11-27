@@ -72,6 +72,8 @@ Former students:
   <li>Antoine Ramel</li>
   <li>Jacques Hayotte</li>
   <li>Youssef Dhouib</li>
+  <li>Gabriel Azpitarte</li>
+  <li>Sacha Schuwer</li>
 </ul>
 
 If you are interested in an internship or project, do not hesitate to reach out.
