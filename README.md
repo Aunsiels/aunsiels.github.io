@@ -10,8 +10,10 @@ With Docker (nothing else to install):
 docker run --rm -it -p 4000:4000 \
   -e JEKYLL_UID=$(id -u) -e JEKYLL_GID=$(id -g) \
   -v "$PWD":/srv/jekyll jekyll/jekyll:4.2.2 \
-  jekyll serve --host 0.0.0.0
+  sh -c "gem install webrick --no-document && jekyll serve --host 0.0.0.0"
 ```
+
+(`webrick` is no longer bundled with Ruby 3, and `jekyll serve` needs it.)
 
 Then open <http://localhost:4000/en/> (or `/fr/`). Pages rebuild automatically when you save a file;
 refresh the browser to see changes. Changes to `_config.yml` need a restart.
