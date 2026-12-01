@@ -116,20 +116,37 @@ These values strongly influence how I supervise students, choose projects, and c
 
 **Reviewing.** I regularly review for conferences and journals in AI, NLP, the Semantic Web, data mining, and recommender systems:
 
+**Conferences** (program committee / reviewer):
+
 <ul class="venue-list">
   <li><span>ACL Rolling Review (ARR)</span></li>
+  <li><span>ACL</span></li>
+  <li><span>EMNLP</span></li>
   <li><span>NeurIPS</span></li>
+  <li><span>ICLR</span></li>
   <li><span>AAAI</span></li>
-  <li><span>The Web Conference (WWW)</span></li>
+  <li><span>IJCAI</span></li>
   <li><span>SIGIR</span></li>
-  <li><span>RecSys</span></li>
-  <li><span>CIKM</span></li>
+  <li><span>The Web Conference (WWW)</span></li>
   <li><span>ICDM</span></li>
-  <li><span>ISWC</span></li>
+  <li><span>CIKM</span></li>
   <li><span>ESWC</span></li>
   <li><span>BDA</span></li>
-  <li><span>IEEE TKDE (journal)</span></li>
 </ul>
+
+**Journals:**
+
+<ul class="venue-list">
+  <li><span>IEEE TSC</span></li>
+  <li><span>IEEE TKDE</span></li>
+  <li><span>Semantic Web Journal</span></li>
+</ul>
+
+**Workshops:** RecSys in HR @ RecSys (2026), DBML @ ICDE (2025).
+
+**Editorial.** Guest editorial board of the *Semantic Web Journal* (2021).
+
+**Prizes & committees.** Reviewer for the Prix STIC « Doctorants » du plateau de Saclay (2024 – 2025); member of admission committees at IP Paris (PhD / PhD-Track, Master DataAI, PDS).
 
 **Seminars.** Invited participant to [Dagstuhl Seminar 26411](https://www.dagstuhl.de/26411) *Large Language Models Meet Knowledge Graphs* (October 2026).
 

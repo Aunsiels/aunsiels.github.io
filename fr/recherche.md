@@ -116,20 +116,37 @@ Ces valeurs influencent fortement ma manière d’encadrer, de choisir des proje
 
 **Relectures.** Je suis régulièrement relecteur pour des conférences et revues en IA, TAL, Web sémantique, fouille de données et systèmes de recommandation :
 
+**Conférences** (comité de programme / relecteur) :
+
 <ul class="venue-list">
   <li><span>ACL Rolling Review (ARR)</span></li>
+  <li><span>ACL</span></li>
+  <li><span>EMNLP</span></li>
   <li><span>NeurIPS</span></li>
+  <li><span>ICLR</span></li>
   <li><span>AAAI</span></li>
-  <li><span>The Web Conference (WWW)</span></li>
+  <li><span>IJCAI</span></li>
   <li><span>SIGIR</span></li>
-  <li><span>RecSys</span></li>
-  <li><span>CIKM</span></li>
+  <li><span>The Web Conference (WWW)</span></li>
   <li><span>ICDM</span></li>
-  <li><span>ISWC</span></li>
+  <li><span>CIKM</span></li>
   <li><span>ESWC</span></li>
   <li><span>BDA</span></li>
-  <li><span>IEEE TKDE (revue)</span></li>
 </ul>
+
+**Revues :**
+
+<ul class="venue-list">
+  <li><span>IEEE TSC</span></li>
+  <li><span>IEEE TKDE</span></li>
+  <li><span>Semantic Web Journal</span></li>
+</ul>
+
+**Ateliers :** RecSys in HR @ RecSys (2026), DBML @ ICDE (2025).
+
+**Édition.** Comité éditorial invité du *Semantic Web Journal* (2021).
+
+**Prix & jurys.** Évaluateur pour le Prix STIC « Doctorants » du plateau de Saclay (2024 – 2025) ; membre de jurys d’admission à l’IP Paris (PhD / PhD-Track, Master DataAI, PDS).
 
 **Séminaires.** Participant invité au [séminaire Dagstuhl 26411](https://www.dagstuhl.de/26411) *Large Language Models Meet Knowledge Graphs* (octobre 2026).
 

@@ -128,8 +128,30 @@ Incoming: one PhD student on the European project Plenergy.AI (CETPartnership), 
 
 ## Scientific service & outreach
 
-- **Reviewer (conferences):** ACL Rolling Review (ARR), NeurIPS, AAAI, WWW, SIGIR, RecSys, CIKM, ICDM, ISWC, ESWC, BDA.
-- **Reviewer (journals):** IEEE Transactions on Knowledge and Data Engineering (TKDE).
+### Journals & editorial boards
+
+- **Reviewer:** IEEE Transactions on Services Computing (TSC, 2024), IEEE Transactions on Knowledge and Data Engineering (TKDE, 2023), Semantic Web Journal (SWJ, 2021, 2022, 2023).
+- **Guest editorial board:** Semantic Web Journal (SWJ, 2021).
+
+### International conferences (program committee / reviewer)
+
+- **AI & machine learning:** AAAI (2026), ICLR (2025), NeurIPS (2024), IJCAI (2021).
+- **NLP & information retrieval:** ACL Rolling Review (Oct. 2026), ACM SIGIR (2026), ACL (2023), EMNLP (2022, QA track; 2023).
+- **Web, data mining & Semantic Web:** IEEE ICDM (2026), ACM TheWebConf / WWW (2023, Web Mining & Content Analysis track; 2024), ESWC (2022, 2023, research track), ACM CIKM (2020, short research paper track).
+- **Sub-reviewer (during PhD):** PVLDB Reproducibility Track (2019 – 2020), ACM CIKM (2018).
+
+### Workshops & national conferences (program committee / reviewer)
+
+- **Workshops:** RecSys in HR @ ACM RecSys (2026), DBML @ IEEE ICDE (2025).
+- **National conferences:** BDA (2024).
+
+### Scientific prizes & institutional reviewing
+
+- **Scientific prize reviewer:** Prix STIC « Doctorants » du plateau de Saclay (2024 – 2025).
+- **Admission and selection committees (IP Paris):** PhD / PhD-Track (2022 – 2023, 2024 – 2025), Master DataAI (2022 – 2023), PDS (2022 – 2023).
+
+### Seminars & outreach
+
 - **Seminars:** invited participant, Dagstuhl Seminar 26411 (October 2026).
 - **Outreach:** AI training for Radio France journalists (2026); two articles in *The Conversation France* (2024, 2025);
   Hi! PARIS reading group on generative AI (2024); Cité des sciences et de l'industrie (2024); podcast (2022).

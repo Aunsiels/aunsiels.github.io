@@ -128,8 +128,30 @@ Groupe D5 : Databases and Information Systems, avec Gerhard Weikum et Simon Razn
 
 ## Service à la communauté & médiation
 
-- **Relecteur (conférences) :** ACL Rolling Review (ARR), NeurIPS, AAAI, WWW, SIGIR, RecSys, CIKM, ICDM, ISWC, ESWC, BDA.
-- **Relecteur (revues) :** IEEE Transactions on Knowledge and Data Engineering (TKDE).
+### Revues & comités éditoriaux
+
+- **Relecteur :** IEEE Transactions on Services Computing (TSC, 2024), IEEE Transactions on Knowledge and Data Engineering (TKDE, 2023), Semantic Web Journal (SWJ, 2021, 2022, 2023).
+- **Comité éditorial invité :** Semantic Web Journal (SWJ, 2021).
+
+### Conférences internationales (comité de programme / relecteur)
+
+- **IA & apprentissage automatique :** AAAI (2026), ICLR (2025), NeurIPS (2024), IJCAI (2021).
+- **TAL & recherche d’information :** ACL Rolling Review (oct. 2026), ACM SIGIR (2026), ACL (2023), EMNLP (2022, track QA ; 2023).
+- **Web, fouille de données & Web sémantique :** IEEE ICDM (2026), ACM TheWebConf / WWW (2023, track Web Mining & Content Analysis ; 2024), ESWC (2022, 2023, track recherche), ACM CIKM (2020, track articles courts).
+- **Sous-relecteur (pendant la thèse) :** PVLDB Reproducibility Track (2019 – 2020), ACM CIKM (2018).
+
+### Ateliers & conférences nationales (comité de programme / relecteur)
+
+- **Ateliers :** RecSys in HR @ ACM RecSys (2026), DBML @ IEEE ICDE (2025).
+- **Conférences nationales :** BDA (2024).
+
+### Prix scientifiques & évaluations institutionnelles
+
+- **Évaluateur de prix scientifique :** Prix STIC « Doctorants » du plateau de Saclay (2024 – 2025).
+- **Jurys d’admission et de sélection (IP Paris) :** PhD / PhD-Track (2022 – 2023, 2024 – 2025), Master DataAI (2022 – 2023), PDS (2022 – 2023).
+
+### Séminaires & médiation
+
 - **Séminaires :** participant invité, séminaire Dagstuhl 26411 (octobre 2026).
 - **Médiation :** formation à l’IA des journalistes de Radio France (2026) ; deux articles dans *The Conversation France*
   (2024, 2025) ; groupe de lecture Hi! PARIS sur l’IA générative (2024) ; Cité des sciences et de l'industrie (2024) ;
