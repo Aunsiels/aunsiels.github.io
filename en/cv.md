@@ -106,7 +106,7 @@ Incoming: one PhD student on the European project Plenergy.AI (CETPartnership), 
 
 - Supervision and co-supervision of **19 internships** (Master and engineering students), 2022 – 2026.
 - PhD follow-up committees (CSI): Wided Meflah (2025), Jules Risse (2025).
-- PhD jury: Shwetha Salimath (2026).
+- PhD jury: Shwetha Salimath (2026), *Automated Subsurface Interpretation: Deep Learning Systems for Well Correlation and Reservoir Characterization*, supervised by Francesca Bugiotti, Sylvain Wlodarczyk, and Frédéric Boulanger (LISN, Université Paris-Saclay).
 - Training *Formation Encadrement des doctorants* (2026).
 
 ## Grants & funded projects

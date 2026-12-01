@@ -106,7 +106,7 @@ Groupe D5 : Databases and Information Systems, avec Gerhard Weikum et Simon Razn
 
 - Encadrement et co-encadrement de **19 stages** (master et cycle ingénieur), 2022 – 2026.
 - Comités de suivi individuel (CSI) : Wided Meflah (2025), Jules Risse (2025).
-- Jury de thèse : Shwetha Salimath (2026).
+- Jury de thèse : Shwetha Salimath (2026), *Automated Subsurface Interpretation: Deep Learning Systems for Well Correlation and Reservoir Characterization*, sous la direction de Francesca Bugiotti, Sylvain Wlodarczyk et Frédéric Boulanger (LISN, Université Paris-Saclay).
 - Formation « Encadrement des doctorants » (2026).
 
 ## Financements & projets
