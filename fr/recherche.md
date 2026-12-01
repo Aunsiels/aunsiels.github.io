@@ -148,6 +148,11 @@ Ces valeurs influencent fortement ma manière d’encadrer, de choisir des proje
 
 **Prix & jurys.** Évaluateur pour le Prix STIC « Doctorants » du plateau de Saclay (2024 – 2025) ; membre de jurys d’admission à l’IP Paris (PhD / PhD-Track, Master DataAI, PDS).
 
+**Jurys de thèse & comités de suivi.**
+
+- Jury de thèse de **Shwetha Salimath** (2026), *Automated Subsurface Interpretation: Deep Learning Systems for Well Correlation and Reservoir Characterization*, sous la direction de Francesca Bugiotti, Sylvain Wlodarczyk et Frédéric Boulanger (LISN, Université Paris-Saclay).
+- Comités de suivi individuel (CSI) de **Wided Meflah** (2025, *Exploitation de LLMs pour la composition de services Cloud*) et de **Jules Risse** (2025, *Consommation énergétique de tâches pour le calcul intensif*).
+
 **Séminaires.** Participant invité au [séminaire Dagstuhl 26411](https://www.dagstuhl.de/26411) *Large Language Models Meet Knowledge Graphs* (octobre 2026).
 
 **Médiation scientifique.** Articles dans *The Conversation*, podcast et formation à l’IA des journalistes de Radio France : voir [Médias & Interventions]({{ '/fr/medias' | relative_url }}).

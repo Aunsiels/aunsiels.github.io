@@ -148,6 +148,11 @@ These values strongly influence how I supervise students, choose projects, and c
 
 **Prizes & committees.** Reviewer for the Prix STIC « Doctorants » du plateau de Saclay (2024 – 2025); member of admission committees at IP Paris (PhD / PhD-Track, Master DataAI, PDS).
 
+**PhD juries & follow-up committees.**
+
+- PhD jury of **Shwetha Salimath** (2026), *Automated Subsurface Interpretation: Deep Learning Systems for Well Correlation and Reservoir Characterization*, supervised by Francesca Bugiotti, Sylvain Wlodarczyk, and Frédéric Boulanger (LISN, Université Paris-Saclay).
+- Individual follow-up committees (CSI) of **Wided Meflah** (2025, *Exploitation de LLMs pour la composition de services Cloud*) and **Jules Risse** (2025, *Consommation énergétique de tâches pour le calcul intensif*).
+
 **Seminars.** Invited participant to [Dagstuhl Seminar 26411](https://www.dagstuhl.de/26411) *Large Language Models Meet Knowledge Graphs* (October 2026).
 
 **Outreach.** Articles in *The Conversation*, a podcast, and AI training for journalists at Radio France: see [Media & Talks]({{ '/en/media' | relative_url }}).
