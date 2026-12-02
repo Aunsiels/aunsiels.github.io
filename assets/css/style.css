@@ -511,3 +511,12 @@ th, td { border-bottom: 1px solid var(--border); padding: 8px 10px; text-align: 
   .page table { display: block; overflow-x: auto; }
 }
 th { font-size: .85rem; color: var(--muted); font-weight: 600; }
+
+/* Reviewing list (_includes/reviewing.html) */
+.reviewing-group { margin: 10px 0 4px; }
+.reviewing-label {
+  margin: 0 0 6px; font-size: .78rem; font-weight: 600;
+  letter-spacing: .05em; text-transform: uppercase; color: var(--muted);
+}
+.reviewing .venue-list { margin: 0 0 8px; }
+.venue-list small { color: var(--muted); font-size: .8em; margin-left: 4px; font-variant-numeric: tabular-nums; }

@@ -23,6 +23,8 @@ Without Docker (Ruby installed): `gem install --user-install jekyll` then `jekyl
 ## Where things are
 
 - `_data/news.yml`: "Latest news" on both home pages (EN and FR text in each entry).
+- `_data/reviewing.yml`: reviews and program committees with their years, shown on the Research and CV pages
+  (EN and FR). `documents/cv.tex` has its own copy of this list, to update by hand.
 - `en/*.md`, `fr/*.md`: pages. Each page has a `ref:` key linking it to its translation.
 - `_layouts/`, `_includes/`, `assets/css/style.css`: design.
 - `_posts/en`, `_posts/fr`: blog posts (`lang` and same file name to link translations).

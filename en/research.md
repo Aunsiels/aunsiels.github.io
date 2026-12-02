@@ -114,39 +114,11 @@ These values strongly influence how I supervise students, choose projects, and c
 
 ## Academic service
 
-**Reviewing.** I regularly review for conferences and journals in AI, NLP, the Semantic Web, data mining, and recommender systems:
+**Reviewing.** I regularly review for conferences and journals in AI, NLP, the Semantic Web, data mining, and recommender systems (program committee member or reviewer; years in grey):
 
-**Conferences** (program committee / reviewer):
+{% include reviewing.html lang="en" style="compact" %}
 
-<ul class="venue-list">
-  <li><span>ACL Rolling Review (ARR)</span></li>
-  <li><span>ACL</span></li>
-  <li><span>EMNLP</span></li>
-  <li><span>NeurIPS</span></li>
-  <li><span>ICLR</span></li>
-  <li><span>AAAI</span></li>
-  <li><span>IJCAI</span></li>
-  <li><span>SIGIR</span></li>
-  <li><span>The Web Conference (WWW)</span></li>
-  <li><span>ICDM</span></li>
-  <li><span>CIKM</span></li>
-  <li><span>ESWC</span></li>
-  <li><span>BDA</span></li>
-</ul>
-
-**Journals:**
-
-<ul class="venue-list">
-  <li><span>IEEE TSC</span></li>
-  <li><span>IEEE TKDE</span></li>
-  <li><span>Semantic Web Journal</span></li>
-</ul>
-
-**Workshops:** RecSys in HR @ RecSys (2026), DBML @ ICDE (2025).
-
-**Editorial.** Guest editorial board of the *Semantic Web Journal* (2021).
-
-**Prizes & committees.** Reviewer for the Prix STIC « Doctorants » du plateau de Saclay (2024 – 2025); member of admission committees at IP Paris (PhD / PhD-Track, Master DataAI, PDS).
+**Admission committees.** Member of admission and selection committees at IP Paris (PhD / PhD-Track, Master DataAI, PDS).
 
 **PhD juries & follow-up committees.**
 

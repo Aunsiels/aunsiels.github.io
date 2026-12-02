@@ -1,0 +1,43 @@
+{%- comment -%}
+  Renders _data/reviewing.yml.
+  {% include reviewing.html lang="en" style="full" %}   -> one line per group, venues with years and tracks (CV)
+  {% include reviewing.html lang="fr" style="compact" %} -> venue tags with years (Research page)
+{%- endcomment -%}
+{%- assign fr = false -%}{%- if include.lang == "fr" -%}{%- assign fr = true -%}{%- endif -%}
+
+{%- if include.style == "compact" -%}
+<div class="reviewing">
+  {%- for g in site.data.reviewing -%}
+  <div class="reviewing-group">
+    <p class="reviewing-label">{% if fr %}{{ g.fr }}{% else %}{{ g.en }}{% endif %}</p>
+    <ul class="venue-list">
+      {%- for v in g.venues -%}
+        {%- if fr -%}{%- assign vname = v.short_fr | default: v.short | default: v.name_fr | default: v.name -%}
+        {%- else -%}{%- assign vname = v.short | default: v.name -%}{%- endif -%}
+        <li><span>{{ vname }} <small>{% for r in v.reviews reversed %}{{ r.year }}{% unless forloop.last %}, {% endunless %}{% endfor %}</small></span></li>
+      {%- endfor -%}
+    </ul>
+  </div>
+  {%- endfor -%}
+</div>
+{%- else -%}
+<ul class="reviewing-full">
+  {%- for g in site.data.reviewing -%}
+  <li><strong>{% if fr %}{{ g.fr }}{% else %}{{ g.en }}{% endif %}{% if fr %} :{% else %}:{% endif %}</strong>
+    {% for v in g.venues -%}
+      {%- if fr -%}{%- assign vname = v.name_fr | default: v.name -%}{%- else -%}{%- assign vname = v.name -%}{%- endif -%}
+      {%- assign sep = ", " -%}
+      {%- for r in v.reviews -%}{%- if r.track or r.note -%}{%- assign sep = "; " -%}{%- endif -%}{%- endfor -%}
+      {%- assign last_char = vname | slice: -1 -%}
+      {%- if last_char == ")" -%}
+        {%- assign name_len = vname | size | minus: 1 -%}{{ vname | slice: 0, name_len }}{{ ", " }}
+      {%- else -%}{{ vname }} ({%- endif -%}
+      {%- for r in v.reviews reversed -%}
+        {%- capture extra -%}{%- if r.track -%}{{ r.track }}{%- endif -%}{%- if r.track and r.note -%}, {% endif -%}{%- if fr -%}{{ r.note_fr | default: r.note }}{%- else -%}{{ r.note }}{%- endif -%}{%- endcapture -%}
+        {{ r.year }}{% if extra != "" %} — {{ extra }}{% endif %}{% unless forloop.last %}{{ sep }}{% endunless %}
+      {%- endfor -%}){% unless forloop.last %}, {% endunless %}
+    {%- endfor -%}.
+  </li>
+  {%- endfor -%}
+</ul>
+{%- endif -%}

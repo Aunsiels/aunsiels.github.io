@@ -114,39 +114,11 @@ Ces valeurs influencent fortement ma manière d’encadrer, de choisir des proje
 
 ## Service à la communauté
 
-**Relectures.** Je suis régulièrement relecteur pour des conférences et revues en IA, TAL, Web sémantique, fouille de données et systèmes de recommandation :
+**Relectures.** Je suis régulièrement relecteur pour des conférences et revues en IA, TAL, Web sémantique, fouille de données et systèmes de recommandation (membre du comité de programme ou relecteur ; années en gris) :
 
-**Conférences** (comité de programme / relecteur) :
+{% include reviewing.html lang="fr" style="compact" %}
 
-<ul class="venue-list">
-  <li><span>ACL Rolling Review (ARR)</span></li>
-  <li><span>ACL</span></li>
-  <li><span>EMNLP</span></li>
-  <li><span>NeurIPS</span></li>
-  <li><span>ICLR</span></li>
-  <li><span>AAAI</span></li>
-  <li><span>IJCAI</span></li>
-  <li><span>SIGIR</span></li>
-  <li><span>The Web Conference (WWW)</span></li>
-  <li><span>ICDM</span></li>
-  <li><span>CIKM</span></li>
-  <li><span>ESWC</span></li>
-  <li><span>BDA</span></li>
-</ul>
-
-**Revues :**
-
-<ul class="venue-list">
-  <li><span>IEEE TSC</span></li>
-  <li><span>IEEE TKDE</span></li>
-  <li><span>Semantic Web Journal</span></li>
-</ul>
-
-**Ateliers :** RecSys in HR @ RecSys (2026), DBML @ ICDE (2025).
-
-**Édition.** Comité éditorial invité du *Semantic Web Journal* (2021).
-
-**Prix & jurys.** Évaluateur pour le Prix STIC « Doctorants » du plateau de Saclay (2024 – 2025) ; membre de jurys d’admission à l’IP Paris (PhD / PhD-Track, Master DataAI, PDS).
+**Jurys d’admission.** Membre de jurys d’admission et de sélection à l’IP Paris (PhD / PhD-Track, Master DataAI, PDS).
 
 **Jurys de thèse & comités de suivi.**
 

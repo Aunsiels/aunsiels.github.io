@@ -1,0 +1,135 @@
+# Reviewing and program committee service, used by the Research and CV pages (EN and FR).
+# To log a new review, add a line under `reviews` of the venue (or add a new venue):
+#   - year: 2027
+#     track: "Research Track"       # optional
+#     note: "October cycle"         # optional (note_fr for the French version)
+# Groups and venues are shown in this order; list reviews oldest first (they are displayed most recent first).
+# A year can also be a period in quotes, e.g. "2024–2025".
+
+- group: journals
+  en: "Journals"
+  fr: "Revues"
+  venues:
+    - name: "IEEE Transactions on Services Computing (TSC)"
+      short: "IEEE TSC"
+      reviews:
+        - year: 2024
+    - name: "IEEE Transactions on Knowledge and Data Engineering (TKDE)"
+      short: "IEEE TKDE"
+      reviews:
+        - year: 2023
+    - name: "Semantic Web Journal (SWJ)"
+      short: "Semantic Web Journal"
+      reviews:
+        - year: 2021
+        - year: 2022
+        - year: 2023
+
+- group: editorial
+  en: "Editorial boards"
+  fr: "Comités éditoriaux"
+  venues:
+    - name: "Semantic Web Journal (SWJ), guest editorial board"
+      name_fr: "Semantic Web Journal (SWJ), comité éditorial invité"
+      short: "SWJ guest editorial board"
+      short_fr: "Comité éditorial invité SWJ"
+      reviews:
+        - year: 2021
+
+- group: ai
+  en: "AI & machine learning conferences"
+  fr: "Conférences IA & apprentissage automatique"
+  venues:
+    - name: "AAAI"
+      reviews:
+        - year: 2026
+    - name: "ICLR"
+      reviews:
+        - year: 2025
+    - name: "NeurIPS"
+      reviews:
+        - year: 2024
+    - name: "IJCAI"
+      reviews:
+        - year: 2021
+
+- group: nlp
+  en: "NLP & information retrieval conferences"
+  fr: "Conférences TAL & recherche d’information"
+  venues:
+    - name: "ACL Rolling Review (ARR)"
+      reviews:
+        - year: 2026
+          note: "October cycle"
+          note_fr: "cycle d’octobre"
+    - name: "ACM SIGIR"
+      reviews:
+        - year: 2026
+    - name: "ACL"
+      reviews:
+        - year: 2023
+    - name: "EMNLP"
+      reviews:
+        - year: 2022
+          track: "QA Track"
+        - year: 2023
+
+- group: web
+  en: "Web, data mining & Semantic Web conferences"
+  fr: "Conférences Web, fouille de données & Web sémantique"
+  venues:
+    - name: "IEEE ICDM"
+      reviews:
+        - year: 2026
+    - name: "ACM TheWebConf (WWW)"
+      reviews:
+        - year: 2023
+          track: "Web Mining & Content Analysis Track"
+        - year: 2024
+    - name: "ESWC"
+      reviews:
+        - year: 2022
+        - year: 2023
+          track: "Research Track"
+    - name: "ACM CIKM"
+      reviews:
+        - year: 2020
+          track: "Short Research Paper Track"
+
+- group: workshops
+  en: "Workshops"
+  fr: "Ateliers"
+  venues:
+    - name: "RecSys in HR @ ACM RecSys"
+      reviews:
+        - year: 2026
+    - name: "DBML @ IEEE ICDE"
+      reviews:
+        - year: 2025
+
+- group: national
+  en: "National conferences"
+  fr: "Conférences nationales"
+  venues:
+    - name: "BDA"
+      reviews:
+        - year: 2024
+
+- group: subreviewer
+  en: "Sub-reviewer (during PhD)"
+  fr: "Sous-relecteur (pendant la thèse)"
+  venues:
+    - name: "PVLDB Reproducibility Track"
+      reviews:
+        - year: "2019–2020"
+    - name: "ACM CIKM"
+      reviews:
+        - year: 2018
+
+- group: prizes
+  en: "Scientific prizes"
+  fr: "Prix scientifiques"
+  venues:
+    - name: "Prix STIC « Doctorants » du plateau de Saclay"
+      reviews:
+        - year: "2024–2025"
